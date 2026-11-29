@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Rosie the Raccoon and the Shiniest Button](stories/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.md)** — A little raccoon who loves shiny things finds a lost blue button — and discovers that giving it back to the little sparrow who needs it feels warmer than keeping it. *Sleep now, little Rosie.*
+**[Elias the Shoemaker and the Midnight Elves](stories/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.md)** — A poor shoemaker finds a finished pair of shoes on his bench each morning — and discovers two tiny midnight helpers, and a way to thank them. *Sleep now, Elias.*
 
-🎬 [Watch the narrated video](videos/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.mp4) · 📜 [Narration script](narration-scripts/2026-11-28-rosie-the-raccoon-and-the-shiniest-button-script.md) · 🎵 [Lullaby](assets/music/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.mp3)
+🎬 [Watch the narrated video](videos/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.mp4) · 📜 [Narration script](narration-scripts/2026-11-29-elias-the-shoemaker-and-the-midnight-elves-script.md) · 🎵 [Lullaby](assets/music/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-11-29 | [Elias the Shoemaker and the Midnight Elves](stories/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.md) (adapted — Jacob and Wilhelm Grimm, "The Elves and the Shoemaker", Grimms' Fairy Tales, 1812, public domain) | A poor shoemaker finds a finished pair of shoes on his bench each morning — and discovers two tiny midnight helpers, and a way to thank them. |
 | 2026-11-28 | [Rosie the Raccoon and the Shiniest Button](stories/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.md) (original) | A little raccoon who loves shiny things finds a lost blue button — and discovers that giving it back to the little sparrow who needs it feels warmer than keeping it. |
 | 2026-11-27 | [Asha the Ant and the Singing Grasshopper](stories/2026-11-27-asha-the-ant-and-the-singing-grasshopper.md) (adapted — Aesop, "The Ant and the Grasshopper", Æsop's Fables, public domain) | A little red ant gathers seeds all summer while a grasshopper sings — until the first snow brings a soft knock at her door, and room by the fire for two. |
 | 2026-11-26 | [Chami the Little Chameleon and the Garden of Colours](stories/2026-11-26-chami-the-little-chameleon-and-the-garden-of-colours.md) (original) | A little chameleon whose skin changes colour with her feelings hides from Garden Singing Day — until a blue butterfly and a wobbly sparrow show her that every colour of her belongs. |
