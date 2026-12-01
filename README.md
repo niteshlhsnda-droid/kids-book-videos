@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Bao the Little Panda and the Bamboo Song](stories/2026-11-30-bao-the-little-panda-and-the-bamboo-song.md)** — A little panda cub tries to roar, sing and thump along with the forest's morning music — until Grandma Mei helps him listen, and he finds a small, round, sleepy hum that sounds just like him. *Sleep now, little Bao.*
+**[Madge the Magpie and the First Nests](stories/2026-12-01-madge-the-magpie-and-the-first-nests.md)** — Madge the Magpie teaches all the birds of the wood to build nests — one flies off after the mud, one after the twigs — until only quiet little Taffy stays to the very end. *Sleep now, little Madge.*
 
-🎬 [Watch the narrated video](videos/2026-11-30-bao-the-little-panda-and-the-bamboo-song.mp4) · 📜 [Narration script](narration-scripts/2026-11-30-bao-the-little-panda-and-the-bamboo-song-script.md) · 🎵 [Lullaby](assets/music/2026-11-30-bao-the-little-panda-and-the-bamboo-song.mp3)
+🎬 [Watch the narrated video](videos/2026-12-01-madge-the-magpie-and-the-first-nests.mp4) · 📜 [Narration script](narration-scripts/2026-12-01-madge-the-magpie-and-the-first-nests-script.md) · 🎵 [Lullaby](assets/music/2026-12-01-madge-the-magpie-and-the-first-nests.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-01 | [Madge the Magpie and the First Nests](stories/2026-12-01-madge-the-magpie-and-the-first-nests.md) (adapted — Joseph Jacobs, "The Magpie's Nest", English Fairy Tales, 1890, public domain) | Madge the Magpie teaches all the birds of the wood to build nests — one flies off after the mud, one after the twigs — until only quiet little Taffy stays to the very end. |
 | 2026-11-30 | [Bao the Little Panda and the Bamboo Song](stories/2026-11-30-bao-the-little-panda-and-the-bamboo-song.md) (original) | A little panda cub tries to roar, sing and thump along with the forest's morning music — until Grandma Mei helps him listen, and he finds a small, round, sleepy hum that sounds just like him. |
 | 2026-11-29 | [Elias the Shoemaker and the Midnight Elves](stories/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.md) (adapted — Jacob and Wilhelm Grimm, "The Elves and the Shoemaker", Grimms' Fairy Tales, 1812, public domain) | A poor shoemaker finds a finished pair of shoes on his bench each morning — and discovers two tiny midnight helpers, and a way to thank them. |
 | 2026-11-28 | [Rosie the Raccoon and the Shiniest Button](stories/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.md) (original) | A little raccoon who loves shiny things finds a lost blue button — and discovers that giving it back to the little sparrow who needs it feels warmer than keeping it. |
