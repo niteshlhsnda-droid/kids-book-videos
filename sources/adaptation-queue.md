@@ -79,6 +79,7 @@ badge on the book's own page before adapting.
 | 2026-11-27 | Asha the Ant and the Singing Grasshopper | Aesop's Fables ("The Ant and the Grasshopper"), Æsop's Fables: A Version for Young Readers, Project Gutenberg eBook #49010 — public domain |
 | 2026-11-29 | Elias the Shoemaker and the Midnight Elves | Jacob and Wilhelm Grimm, "The Elves and the Shoemaker" (1812), Project Gutenberg *Grimms' Fairy Tales* (eBook #2591) — public domain |
 | 2026-12-01 | Madge the Magpie and the First Nests | Joseph Jacobs, *English Fairy Tales* ("The Magpie's Nest", 1890), Project Gutenberg eBook #7439 — public domain |
+| 2026-12-03 | Henny-Penny and the Falling Acorn | Joseph Jacobs, "Henny-Penny" (*English Fairy Tales*, 1890), Project Gutenberg eBook #7439 — public domain |
 
 > Contributors: suggest new queue entries via pull request — include the source
 > URL and its license. See [CONTRIBUTING.md](../CONTRIBUTING.md).
