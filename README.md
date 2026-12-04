@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Henny-Penny and the Falling Acorn](stories/2026-12-03-henny-penny-and-the-falling-acorn.md)** — A little red hen is bonked on the head by an acorn and is sure the sky is falling — so she gathers her friends to tell the King, until a kind fox invites them in for tea and a closer look. *Sleep now, little Henny-Penny.*
+**[Wally the Wombat and the Rainy-Night Guest](stories/2026-12-04-wally-the-wombat-and-the-rainy-night-guest.md)** — A little wombat makes room in his tiny burrow for a shivering echidna on a rainy night — and finds his home has never felt so big, or so warm. *Sleep now, little Wally.*
 
-🎬 [Watch the narrated video](videos/2026-12-03-henny-penny-and-the-falling-acorn.mp4) · 📜 [Narration script](narration-scripts/2026-12-03-henny-penny-and-the-falling-acorn-script.md) · 🎵 [Lullaby](assets/music/2026-12-03-henny-penny-and-the-falling-acorn.mp3)
+🎬 [Watch the narrated video](videos/2026-12-04-wally-the-wombat-and-the-rainy-night-guest.mp4) · 📜 [Narration script](narration-scripts/2026-12-04-wally-the-wombat-and-the-rainy-night-guest-script.md) · 🎵 [Lullaby](assets/music/2026-12-04-wally-the-wombat-and-the-rainy-night-guest.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-04 | [Wally the Wombat and the Rainy-Night Guest](stories/2026-12-04-wally-the-wombat-and-the-rainy-night-guest.md) (original) | A little wombat makes room in his tiny burrow for a shivering echidna on a rainy night — and finds his home has never felt so big, or so warm. |
 | 2026-12-03 | [Henny-Penny and the Falling Acorn](stories/2026-12-03-henny-penny-and-the-falling-acorn.md) (adapted — Joseph Jacobs, "Henny-Penny", English Fairy Tales, 1890, public domain) | A little red hen is bonked on the head by an acorn and is sure the sky is falling — so she gathers her friends to tell the King, until a kind fox invites them in for tea and a closer look. |
 | 2026-12-02 | [Ari the Armadillo and the Best Gift](stories/2026-12-02-ari-the-armadillo-and-the-best-gift.md) (original) | A little armadillo sets out to find the shiniest birthday gift for Grandma Rosa — but gives every treasure away to friends in need, one by one. |
 | 2026-12-01 | [Madge the Magpie and the First Nests](stories/2026-12-01-madge-the-magpie-and-the-first-nests.md) (adapted — Joseph Jacobs, "The Magpie's Nest", English Fairy Tales, 1890, public domain) | Madge the Magpie teaches all the birds of the wood to build nests — one flies off after the mud, one after the twigs — until only quiet little Taffy stays to the very end. |
