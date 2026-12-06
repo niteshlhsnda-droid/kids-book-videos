@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Yusuf and the Lucky Shark Tooth](stories/2026-12-05-yusuf-and-the-lucky-shark-tooth.md)** — A little boy waits all day by the sea while his papa fishes — and when Papa comes home, the gift he brings is small, white, and the very best of all. *Sleep now, little Yusuf.*
+**[Juno the Little Jellyfish and the Soft Glow](stories/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.md)** — A little jellyfish who thinks her glow is too small lights the way home for a lost little fish — and finds her soft shimmer was just enough. *Sleep now, little Juno.*
 
-🎬 [Watch the narrated video](videos/2026-12-05-yusuf-and-the-lucky-shark-tooth.mp4) · 📜 [Narration script](narration-scripts/2026-12-05-yusuf-and-the-lucky-shark-tooth-script.md) · 🎵 [Lullaby](assets/music/2026-12-05-yusuf-and-the-lucky-shark-tooth.mp3)
+🎬 [Watch the narrated video](videos/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.mp4) · 📜 [Narration script](narration-scripts/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow-script.md) · 🎵 [Lullaby](assets/music/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-06 | [Juno the Little Jellyfish and the Soft Glow](stories/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.md) (original) | A little jellyfish who thinks her glow is too small lights the way home for a lost little fish — and finds her soft shimmer was just enough. |
 | 2026-12-05 | [Yusuf and the Lucky Shark Tooth](stories/2026-12-05-yusuf-and-the-lucky-shark-tooth.md) (adapted — Liesl Jobson, "A Fish and a Gift", Book Dash, 2014, CC BY 4.0) | A little boy waits all day by the sea while his papa fishes — and when Papa comes home, the gift he brings is small, white, and the very best of all. |
 | 2026-12-04 | [Wally the Wombat and the Rainy-Night Guest](stories/2026-12-04-wally-the-wombat-and-the-rainy-night-guest.md) (original) | A little wombat makes room in his tiny burrow for a shivering echidna on a rainy night — and finds his home has never felt so big, or so warm. |
 | 2026-12-03 | [Henny-Penny and the Falling Acorn](stories/2026-12-03-henny-penny-and-the-falling-acorn.md) (adapted — Joseph Jacobs, "Henny-Penny", English Fairy Tales, 1890, public domain) | A little red hen is bonked on the head by an acorn and is sure the sky is falling — so she gathers her friends to tell the King, until a kind fox invites them in for tea and a closer look. |
