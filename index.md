@@ -6,12 +6,12 @@ title: The Big Bedtime Storybook
 <div class="hero">
   <span class="moon">🌙</span>
   <h1>The Big Bedtime Storybook</h1>
-  <p class="tagline">865 bedtime stories for ages 4–7 — 707 original tales plus 158 timeless classics.</p>
+  <p class="tagline">866 bedtime stories for ages 4–7 — 708 original tales plus 158 timeless classics.</p>
   <div class="search-wrap">
     <input id="story-search" type="search" placeholder="🔍 Search stories…" aria-label="search">
     <span class="mag">🔍</span>
   </div>
-  <p class="stats">📚 865 stories &nbsp;·&nbsp; 📕 free illustrated PDFs &nbsp;·&nbsp; 🌙 new stories daily<span id="result-count"></span></p>
+  <p class="stats">📚 866 stories &nbsp;·&nbsp; 📕 free illustrated PDFs &nbsp;·&nbsp; 🌙 new stories daily<span id="result-count"></span></p>
   <p style="margin-top:22px"><a class="btn btn-read" style="flex:none;padding:13px 34px" href="book/bedtime-storybook.html">📖 Read the whole book in one page</a></p>
 </div>
 
@@ -34,6 +34,19 @@ title: The Big Bedtime Storybook
   <h2>✨ New Bedtime Stories</h2>
   <p class="desc">Fresh tales, newest first — posted daily.</p>
   <div class="cards">
+<article class="story-card" data-search="juno the little jellyfish and the soft glow 2026-12-06-juno-the-little-jellyfish-and-the-soft-glow">
+  <a class="card-art" href="stories/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.html" aria-label="Juno the Little Jellyfish and the Soft Glow">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="assets/thumbnails/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.jpg" alt="Juno the Little Jellyfish and the Soft Glow — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.html">Juno the Little Jellyfish and the Soft Glow</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Juno%20the%20Little%20Jellyfish%20and%20the%20Soft%20Glow%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="yusuf and the lucky shark tooth 2026-12-05-yusuf-and-the-lucky-shark-tooth">
   <a class="card-art" href="stories/2026-12-05-yusuf-and-the-lucky-shark-tooth.html" aria-label="Yusuf and the Lucky Shark Tooth">
     <span class="fallback" aria-hidden="true">🌙</span>
