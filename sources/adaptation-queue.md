@@ -81,6 +81,7 @@ badge on the book's own page before adapting.
 | 2026-12-01 | Madge the Magpie and the First Nests | Joseph Jacobs, *English Fairy Tales* ("The Magpie's Nest", 1890), Project Gutenberg eBook #7439 — public domain |
 | 2026-12-03 | Henny-Penny and the Falling Acorn | Joseph Jacobs, "Henny-Penny" (*English Fairy Tales*, 1890), Project Gutenberg eBook #7439 — public domain |
 | 2026-12-05 | Yusuf and the Lucky Shark Tooth | Liesl Jobson, *A Fish and a Gift* (Book Dash, 2014) — CC BY 4.0 |
+| 2026-12-07 | Maya and the Dream Pillow | Nadia Davids, *The Dream Pillow* (Book Dash, 2018) — CC BY 4.0 |
 
 > Contributors: suggest new queue entries via pull request — include the source
 > URL and its license. See [CONTRIBUTING.md](../CONTRIBUTING.md).
