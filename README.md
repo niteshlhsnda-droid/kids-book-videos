@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Maya and the Dream Pillow](stories/2026-12-07-maya-and-the-dream-pillow.md)** — A little girl is scared of the dark — until Mama shows her that a dream is a story you find in your pillow, and together they fill it with her three best stories. *Sleep now, little Maya.*
+**[Kip the Quokka and the Quiet Hello](stories/2026-12-08-kip-the-quokka-and-the-quiet-hello.md)** — A shy little quokka who can only say hello in his head finds another way to greet his friends — leaving pretty shells on their doorsteps — until a rainy evening brings his friends, and his first hello out loud, home to him. *Sleep now, little Kip.*
 
-🎬 [Watch the narrated video](videos/2026-12-07-maya-and-the-dream-pillow.mp4) · 📜 [Narration script](narration-scripts/2026-12-07-maya-and-the-dream-pillow-script.md) · 🎵 [Lullaby](assets/music/2026-12-07-maya-and-the-dream-pillow.mp3)
+🎬 [Watch the narrated video](videos/2026-12-08-kip-the-quokka-and-the-quiet-hello.mp4) · 📜 [Narration script](narration-scripts/2026-12-08-kip-the-quokka-and-the-quiet-hello-script.md) · 🎵 [Lullaby](assets/music/2026-12-08-kip-the-quokka-and-the-quiet-hello.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-08 | [Kip the Quokka and the Quiet Hello](stories/2026-12-08-kip-the-quokka-and-the-quiet-hello.md) (original) | A shy little quokka who can only say hello in his head leaves pretty shells on his friends' doorsteps — until a rainy evening brings his friends, and his first hello out loud, home to him. |
 | 2026-12-07 | [Maya and the Dream Pillow](stories/2026-12-07-maya-and-the-dream-pillow.md) (adapted — Nadia Davids, "The Dream Pillow", Book Dash, 2018, CC BY 4.0) | A little girl is scared of the dark — until Mama shows her that a dream is a story you find in your pillow, and together they fill it with her three best stories. |
 | 2026-12-06 | [Juno the Little Jellyfish and the Soft Glow](stories/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.md) (original) | A little jellyfish who thinks her glow is too small lights the way home for a lost little fish — and finds her soft shimmer was just enough. |
 | 2026-12-05 | [Yusuf and the Lucky Shark Tooth](stories/2026-12-05-yusuf-and-the-lucky-shark-tooth.md) (adapted — Liesl Jobson, "A Fish and a Gift", Book Dash, 2014, CC BY 4.0) | A little boy waits all day by the sea while his papa fishes — and when Papa comes home, the gift he brings is small, white, and the very best of all. |
