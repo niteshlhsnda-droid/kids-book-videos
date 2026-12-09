@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Kip the Quokka and the Quiet Hello](stories/2026-12-08-kip-the-quokka-and-the-quiet-hello.md)** — A shy little quokka who can only say hello in his head finds another way to greet his friends — leaving pretty shells on their doorsteps — until a rainy evening brings his friends, and his first hello out loud, home to him. *Sleep now, little Kip.*
+**[Nicholas and the Beautiful Day](stories/2026-12-09-nicholas-and-the-beautiful-day.md)** — On a sunny morning, Nicholas wakes to a beautiful day — and a picnic by the river with his friend Jacob, a donkey, a dog and the birds, with races, cartwheels and sandwiches shared round a big red blanket. *Sleep now, little Nicholas.*
 
-🎬 [Watch the narrated video](videos/2026-12-08-kip-the-quokka-and-the-quiet-hello.mp4) · 📜 [Narration script](narration-scripts/2026-12-08-kip-the-quokka-and-the-quiet-hello-script.md) · 🎵 [Lullaby](assets/music/2026-12-08-kip-the-quokka-and-the-quiet-hello.mp3)
+🎬 [Watch the narrated video](videos/2026-12-09-nicholas-and-the-beautiful-day.mp4) · 📜 [Narration script](narration-scripts/2026-12-09-nicholas-and-the-beautiful-day-script.md) · 🎵 [Lullaby](assets/music/2026-12-09-nicholas-and-the-beautiful-day.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-09 | [Nicholas and the Beautiful Day](stories/2026-12-09-nicholas-and-the-beautiful-day.md) (adapted — Elana Bregin, "A Beautiful Day", Book Dash, 2015, CC BY 4.0) | On a sunny morning, Nicholas wakes to a beautiful day — and a picnic by the river with his friend Jacob, a donkey, a dog and the birds, with races, cartwheels and sandwiches shared round a big red blanket. |
 | 2026-12-08 | [Kip the Quokka and the Quiet Hello](stories/2026-12-08-kip-the-quokka-and-the-quiet-hello.md) (original) | A shy little quokka who can only say hello in his head leaves pretty shells on his friends' doorsteps — until a rainy evening brings his friends, and his first hello out loud, home to him. |
 | 2026-12-07 | [Maya and the Dream Pillow](stories/2026-12-07-maya-and-the-dream-pillow.md) (adapted — Nadia Davids, "The Dream Pillow", Book Dash, 2018, CC BY 4.0) | A little girl is scared of the dark — until Mama shows her that a dream is a story you find in your pillow, and together they fill it with her three best stories. |
 | 2026-12-06 | [Juno the Little Jellyfish and the Soft Glow](stories/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.md) (original) | A little jellyfish who thinks her glow is too small lights the way home for a lost little fish — and finds her soft shimmer was just enough. |
