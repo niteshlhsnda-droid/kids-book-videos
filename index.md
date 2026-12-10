@@ -12533,3 +12533,5 @@ title: The Big Bedtime Storybook
   });
 })();
 </script>
+
+<!-- rebuild 2026-12-10: re-trigger Pages build after 7461a61c failed -->
