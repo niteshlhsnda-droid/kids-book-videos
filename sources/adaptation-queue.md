@@ -83,6 +83,7 @@ badge on the book's own page before adapting.
 | 2026-12-05 | Yusuf and the Lucky Shark Tooth | Liesl Jobson, *A Fish and a Gift* (Book Dash, 2014) — CC BY 4.0 |
 | 2026-12-07 | Maya and the Dream Pillow | Nadia Davids, *The Dream Pillow* (Book Dash, 2018) — CC BY 4.0 |
 | 2026-12-09 | Nicholas and the Beautiful Day | Elana Bregin, *A Beautiful Day* (Book Dash, Durban, 2015) — CC BY 4.0 |
+| 2026-12-11 | Pula and the Sleepy Animals | Diane Awerbuck, *How do you sleep?* (Book Dash, Cape Town, 2022) — CC BY 4.0 |
 
 > Contributors: suggest new queue entries via pull request — include the source
 > URL and its license. See [CONTRIBUTING.md](../CONTRIBUTING.md).
