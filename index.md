@@ -12676,3 +12676,5 @@ title: The Big Bedtime Storybook
   });
 })();
 </script>
+
+<!-- homepage index rebuilt 2026-12-11 (Pula and the Sleepy Animals newest) -->
