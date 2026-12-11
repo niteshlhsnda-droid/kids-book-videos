@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Niko the Little Paper Boat](stories/2026-12-10-niko-the-little-paper-boat.md)** — A little paper boat named Niko sails down the stream with Freddie the frog and Dottie the dragonfly — and when a big brown leaf blocks the way, a soft rain lifts him over it and on to the moonlit pond. *Sleep now, little Niko.*
+**[Pula and the Sleepy Animals](stories/2026-12-11-pula-and-the-sleepy-animals.md)** — Pula cannot sleep, so he tiptoes out into the moonlight to ask the animals how they sleep — a bird who flies in her dreams, a bat upside down, a bullfrog dreaming in colours, and more — until he finds his own bed is just right. *Sleep now, little Pula.*
 
-🎬 [Watch the narrated video](videos/2026-12-10-niko-the-little-paper-boat.mp4) · 📜 [Narration script](narration-scripts/2026-12-10-niko-the-little-paper-boat-script.md) · 🎵 [Lullaby](assets/music/2026-12-10-niko-the-little-paper-boat.mp3)
+🎬 [Watch the narrated video](videos/2026-12-11-pula-and-the-sleepy-animals.mp4) · 📜 [Narration script](narration-scripts/2026-12-11-pula-and-the-sleepy-animals-script.md) · 🎵 [Lullaby](assets/music/2026-12-11-pula-and-the-sleepy-animals.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-11 | [Pula and the Sleepy Animals](stories/2026-12-11-pula-and-the-sleepy-animals.md) (adapted — Diane Awerbuck, "How do you sleep?", Book Dash, 2022, CC BY 4.0) | Pula cannot sleep, so he tiptoes out into the moonlight to ask the animals how they sleep — a bird who flies in her dreams, a bat upside down, a bullfrog dreaming in colours, and more — until he finds his own bed is just right. |
 | 2026-12-10 | [Niko the Little Paper Boat](stories/2026-12-10-niko-the-little-paper-boat.md) (original) | A little paper boat named Niko sails down the stream with a frog and a dragonfly — and when a big brown leaf blocks the way, a soft rain lifts him over it and on to the moonlit pond. |
 | 2026-12-09 | [Nicholas and the Beautiful Day](stories/2026-12-09-nicholas-and-the-beautiful-day.md) (adapted — Elana Bregin, "A Beautiful Day", Book Dash, 2015, CC BY 4.0) | On a sunny morning, Nicholas wakes to a beautiful day — and a picnic by the river with his friend Jacob, a donkey, a dog and the birds, with races, cartwheels and sandwiches shared round a big red blanket. |
 | 2026-12-08 | [Kip the Quokka and the Quiet Hello](stories/2026-12-08-kip-the-quokka-and-the-quiet-hello.md) (original) | A shy little quokka who can only say hello in his head leaves pretty shells on his friends' doorsteps — until a rainy evening brings his friends, and his first hello out loud, home to him. |
