@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Pula and the Sleepy Animals](stories/2026-12-11-pula-and-the-sleepy-animals.md)** — Pula cannot sleep, so he tiptoes out into the moonlight to ask the animals how they sleep — a bird who flies in her dreams, a bat upside down, a bullfrog dreaming in colours, and more — until he finds his own bed is just right. *Sleep now, little Pula.*
+**[Bodhi the Little Badger and the Snow Lanterns](stories/2026-12-12-bodhi-the-little-badger-and-the-snow-lanterns.md)** — A shy little badger who loves quiet things ventures out on Snow Lantern Night — and when the wind covers the path home with snow, his strong paws and the glowing lanterns lead his friends safely back. *Sleep now, little Bodhi.*
 
-🎬 [Watch the narrated video](videos/2026-12-11-pula-and-the-sleepy-animals.mp4) · 📜 [Narration script](narration-scripts/2026-12-11-pula-and-the-sleepy-animals-script.md) · 🎵 [Lullaby](assets/music/2026-12-11-pula-and-the-sleepy-animals.mp3)
+🎬 [Watch the narrated video](videos/2026-12-12-bodhi-the-little-badger-and-the-snow-lanterns.mp4) · 📜 [Narration script](narration-scripts/2026-12-12-bodhi-the-little-badger-and-the-snow-lanterns-script.md) · 🎵 [Lullaby](assets/music/2026-12-12-bodhi-the-little-badger-and-the-snow-lanterns.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-12 | [Bodhi the Little Badger and the Snow Lanterns](stories/2026-12-12-bodhi-the-little-badger-and-the-snow-lanterns.md) (original) | A shy little badger who loves quiet things ventures out on Snow Lantern Night — and when the wind covers the path home with snow, his strong paws and the glowing lanterns lead his friends safely back. |
 | 2026-12-11 | [Pula and the Sleepy Animals](stories/2026-12-11-pula-and-the-sleepy-animals.md) (adapted — Diane Awerbuck, "How do you sleep?", Book Dash, 2022, CC BY 4.0) | Pula cannot sleep, so he tiptoes out into the moonlight to ask the animals how they sleep — a bird who flies in her dreams, a bat upside down, a bullfrog dreaming in colours, and more — until he finds his own bed is just right. |
 | 2026-12-10 | [Niko the Little Paper Boat](stories/2026-12-10-niko-the-little-paper-boat.md) (original) | A little paper boat named Niko sails down the stream with a frog and a dragonfly — and when a big brown leaf blocks the way, a soft rain lifts him over it and on to the moonlit pond. |
 | 2026-12-09 | [Nicholas and the Beautiful Day](stories/2026-12-09-nicholas-and-the-beautiful-day.md) (adapted — Elana Bregin, "A Beautiful Day", Book Dash, 2015, CC BY 4.0) | On a sunny morning, Nicholas wakes to a beautiful day — and a picnic by the river with his friend Jacob, a donkey, a dog and the birds, with races, cartwheels and sandwiches shared round a big red blanket. |
