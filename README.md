@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Bodhi the Little Badger and the Snow Lanterns](stories/2026-12-12-bodhi-the-little-badger-and-the-snow-lanterns.md)** — A shy little badger who loves quiet things ventures out on Snow Lantern Night — and when the wind covers the path home with snow, his strong paws and the glowing lanterns lead his friends safely back. *Sleep now, little Bodhi.*
+**[The Three Billy Goats Gruff and the Singing Stream](stories/2026-12-13-the-three-billy-goats-gruff-and-the-singing-stream.md)** — Three billy goats trip-trap over the bridge to the sweet green meadow, but Papa Gruff stops for the grumpy troll underneath — and finds he is not mean, just hungry and lonely. *Sleep now, little Nim.*
 
-🎬 [Watch the narrated video](videos/2026-12-12-bodhi-the-little-badger-and-the-snow-lanterns.mp4) · 📜 [Narration script](narration-scripts/2026-12-12-bodhi-the-little-badger-and-the-snow-lanterns-script.md) · 🎵 [Lullaby](assets/music/2026-12-12-bodhi-the-little-badger-and-the-snow-lanterns.mp3)
+🎬 [Watch the narrated video](videos/2026-12-13-the-three-billy-goats-gruff-and-the-singing-stream.mp4) · 📜 [Narration script](narration-scripts/2026-12-13-the-three-billy-goats-gruff-and-the-singing-stream-script.md) · 🎵 [Lullaby](assets/music/2026-12-13-the-three-billy-goats-gruff-and-the-singing-stream.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-13 | [The Three Billy Goats Gruff and the Singing Stream](stories/2026-12-13-the-three-billy-goats-gruff-and-the-singing-stream.md) (adapted — Peter Christen Asbjørnsen and Jørgen Moe, "The Three Billy Goats Gruff", Norwegian Fairy Tales, 1841–44, public domain) | Three billy goats trip-trap over the bridge to the sweet green meadow, but Papa Gruff stops for the grumpy troll underneath — and finds he is not mean, just hungry and lonely. |
 | 2026-12-12 | [Bodhi the Little Badger and the Snow Lanterns](stories/2026-12-12-bodhi-the-little-badger-and-the-snow-lanterns.md) (original) | A shy little badger who loves quiet things ventures out on Snow Lantern Night — and when the wind covers the path home with snow, his strong paws and the glowing lanterns lead his friends safely back. |
 | 2026-12-11 | [Pula and the Sleepy Animals](stories/2026-12-11-pula-and-the-sleepy-animals.md) (adapted — Diane Awerbuck, "How do you sleep?", Book Dash, 2022, CC BY 4.0) | Pula cannot sleep, so he tiptoes out into the moonlight to ask the animals how they sleep — a bird who flies in her dreams, a bat upside down, a bullfrog dreaming in colours, and more — until he finds his own bed is just right. |
 | 2026-12-10 | [Niko the Little Paper Boat](stories/2026-12-10-niko-the-little-paper-boat.md) (original) | A little paper boat named Niko sails down the stream with a frog and a dragonfly — and when a big brown leaf blocks the way, a soft rain lifts him over it and on to the moonlit pond. |
