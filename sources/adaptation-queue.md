@@ -84,6 +84,7 @@ badge on the book's own page before adapting.
 | 2026-12-07 | Maya and the Dream Pillow | Nadia Davids, *The Dream Pillow* (Book Dash, 2018) — CC BY 4.0 |
 | 2026-12-09 | Nicholas and the Beautiful Day | Elana Bregin, *A Beautiful Day* (Book Dash, Durban, 2015) — CC BY 4.0 |
 | 2026-12-11 | Pula and the Sleepy Animals | Diane Awerbuck, *How do you sleep?* (Book Dash, Cape Town, 2022) — CC BY 4.0 |
+| 2026-12-13 | The Three Billy Goats Gruff and the Singing Stream | Peter Christen Asbjørnsen and Jørgen Moe, "The Three Billy Goats Gruff" (Norwegian Fairy Tales, 1841–44), trans. George Webbe Dasent, Project Gutenberg eBook #8933 — public domain |
 
 > Contributors: suggest new queue entries via pull request — include the source
 > URL and its license. See [CONTRIBUTING.md](../CONTRIBUTING.md).
