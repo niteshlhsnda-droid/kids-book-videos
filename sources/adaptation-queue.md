@@ -86,5 +86,7 @@ badge on the book's own page before adapting.
 | 2026-12-11 | Pula and the Sleepy Animals | Diane Awerbuck, *How do you sleep?* (Book Dash, Cape Town, 2022) — CC BY 4.0 |
 | 2026-12-13 | The Three Billy Goats Gruff and the Singing Stream | Peter Christen Asbjørnsen and Jørgen Moe, "The Three Billy Goats Gruff" (Norwegian Fairy Tales, 1841–44), trans. George Webbe Dasent, Project Gutenberg eBook #8933 — public domain |
 
+| 2026-12-15 | Tomas and the North Wind and the Sun | Aesop, "The North Wind and the Sun" (*Aesop's Fables*, trans. V. S. Vernon Jones, 1912), Project Gutenberg eBook #11339 — public domain |
+
 > Contributors: suggest new queue entries via pull request — include the source
 > URL and its license. See [CONTRIBUTING.md](../CONTRIBUTING.md).
