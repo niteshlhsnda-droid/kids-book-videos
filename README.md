@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Alba the Little Alpaca and the Crooked Scarf](stories/2026-12-14-alba-the-little-alpaca-and-the-crooked-scarf.md)** — A little alpaca knits her nana a birthday scarf that comes out wide, narrow, holey and crooked — with a yellow leaf knitted right in — and discovers every stitch in it is hers. *Sleep now, little Alba.*
+**[Tomas and the North Wind and the Sun](stories/2026-12-15-tomas-and-the-north-wind-and-the-sun.md)** — The North Wind blows and blows to make little Tomas take off his red cloak, but Tomas only hugs it tighter — until the Sun simply smiles her warm light over the lane. *Sleep now, little Tomas.*
 
-🎬 [Watch the narrated video](videos/2026-12-14-alba-the-little-alpaca-and-the-crooked-scarf.mp4) · 📜 [Narration script](narration-scripts/2026-12-14-alba-the-little-alpaca-and-the-crooked-scarf-script.md) · 🎵 [Lullaby](assets/music/2026-12-14-alba-the-little-alpaca-and-the-crooked-scarf.mp3)
+🎬 [Watch the narrated video](videos/2026-12-15-tomas-and-the-north-wind-and-the-sun.mp4) · 📜 [Narration script](narration-scripts/2026-12-15-tomas-and-the-north-wind-and-the-sun-script.md) · 🎵 [Lullaby](assets/music/2026-12-15-tomas-and-the-north-wind-and-the-sun.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-15 | [Tomas and the North Wind and the Sun](stories/2026-12-15-tomas-and-the-north-wind-and-the-sun.md) (adapted — Aesop, "The North Wind and the Sun", Aesop's Fables, public domain) | The North Wind blows and blows to make little Tomas take off his red cloak, but Tomas only hugs it tighter — until the Sun simply smiles her warm light over the lane. |
 | 2026-12-14 | [Alba the Little Alpaca and the Crooked Scarf](stories/2026-12-14-alba-the-little-alpaca-and-the-crooked-scarf.md) (original) | A little alpaca knits her nana a birthday scarf that comes out wide, narrow, holey and crooked — with a yellow leaf knitted right in — and discovers every stitch in it is hers. |
 | 2026-12-13 | [The Three Billy Goats Gruff and the Singing Stream](stories/2026-12-13-the-three-billy-goats-gruff-and-the-singing-stream.md) (adapted — Peter Christen Asbjørnsen and Jørgen Moe, "The Three Billy Goats Gruff", Norwegian Fairy Tales, 1841–44, public domain) | Three billy goats trip-trap over the bridge to the sweet green meadow, but Papa Gruff stops for the grumpy troll underneath — and finds he is not mean, just hungry and lonely. |
 | 2026-12-12 | [Bodhi the Little Badger and the Snow Lanterns](stories/2026-12-12-bodhi-the-little-badger-and-the-snow-lanterns.md) (original) | A shy little badger who loves quiet things ventures out on Snow Lantern Night — and when the wind covers the path home with snow, his strong paws and the glowing lanterns lead his friends safely back. |
