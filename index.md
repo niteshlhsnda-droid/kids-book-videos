@@ -6,12 +6,12 @@ title: The Big Bedtime Storybook
 <div class="hero">
   <span class="moon">🌙</span>
   <h1>The Big Bedtime Storybook</h1>
-  <p class="tagline">975 bedtime stories for ages 4–7 — 810 original tales plus 165 timeless classics.</p>
+  <p class="tagline">976 bedtime stories for ages 4–7 — 811 original tales plus 165 timeless classics.</p>
   <div class="search-wrap">
     <input id="story-search" type="search" placeholder="🔍 Search stories…" aria-label="search">
     <span class="mag">🔍</span>
   </div>
-  <p class="stats">📚 975 stories &nbsp;·&nbsp; 📕 free illustrated PDFs &nbsp;·&nbsp; 🌙 new stories daily<span id="result-count"></span></p>
+  <p class="stats">📚 976 stories &nbsp;·&nbsp; 📕 free illustrated PDFs &nbsp;·&nbsp; 🌙 new stories daily<span id="result-count"></span></p>
   <p style="margin-top:22px"><a class="btn btn-read" style="flex:none;padding:13px 34px" href="book/bedtime-storybook.html">📖 Read the whole book in one page</a></p>
 </div>
 
@@ -34,6 +34,19 @@ title: The Big Bedtime Storybook
   <h2>✨ New Bedtime Stories</h2>
   <p class="desc">Fresh tales, newest first — posted daily.</p>
   <div class="cards">
+<article class="story-card" data-search="perrin the little puffin and the taking-turns rock 2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock">
+  <a class="card-art" href="stories/2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock.html" aria-label="Perrin the Little Puffin and the Taking-Turns Rock">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="assets/thumbnails/2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock.jpg" alt="Perrin the Little Puffin and the Taking-Turns Rock — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock.html">Perrin the Little Puffin and the Taking-Turns Rock</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Perrin%20the%20Little%20Puffin%20and%20the%20Taking-Turns%20Rock%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="tomas and the north wind and the sun 2026-12-15-tomas-and-the-north-wind-and-the-sun">
   <a class="card-art" href="stories/2026-12-15-tomas-and-the-north-wind-and-the-sun.html" aria-label="Tomas and the North Wind and the Sun">
     <span class="fallback" aria-hidden="true">🍃</span>
@@ -7009,19 +7022,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the donkey and the dog classic-the-donkey-and-the-dog">
-  <a class="card-art" href="stories/classic-the-donkey-and-the-dog.html" aria-label="The Donkey and the Dog">
-    <span class="fallback" aria-hidden="true">🐶</span>
-    <img src="book/colorful-illustrations/classic-the-donkey-and-the-dog/scene-01-cover.webp" alt="The Donkey and the Dog — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-donkey-and-the-dog.html">The Donkey and the Dog</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-donkey-and-the-dog.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Donkey%20and%20the%20Dog%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-donkey-and-the-dog.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the donkey and the dog classic-the-ass-and-the-dog">
   <a class="card-art" href="stories/classic-the-ass-and-the-dog.html" aria-label="The Donkey and the Dog">
     <span class="fallback" aria-hidden="true">🐶</span>
@@ -7032,6 +7032,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-ass-and-the-dog.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Donkey%20and%20the%20Dog%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-ass-and-the-dog.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the donkey and the dog classic-the-donkey-and-the-dog">
+  <a class="card-art" href="stories/classic-the-donkey-and-the-dog.html" aria-label="The Donkey and the Dog">
+    <span class="fallback" aria-hidden="true">🐶</span>
+    <img src="book/colorful-illustrations/classic-the-donkey-and-the-dog/scene-01-cover.webp" alt="The Donkey and the Dog — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-donkey-and-the-dog.html">The Donkey and the Dog</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-donkey-and-the-dog.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Donkey%20and%20the%20Dog%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-donkey-and-the-dog.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -8081,19 +8094,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the horse and the donkey classic-the-horse-and-the-ass">
-  <a class="card-art" href="stories/classic-the-horse-and-the-ass.html" aria-label="The Horse and the Donkey">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-horse-and-the-ass/scene-01-cover.webp" alt="The Horse and the Donkey — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-horse-and-the-ass.html">The Horse and the Donkey</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-horse-and-the-ass.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Horse%20and%20the%20Donkey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-horse-and-the-ass.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the horse and the donkey classic-the-horse-and-the-donkey">
   <a class="card-art" href="stories/classic-the-horse-and-the-donkey.html" aria-label="The Horse and the Donkey">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -8104,6 +8104,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-horse-and-the-donkey.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Horse%20and%20the%20Donkey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-horse-and-the-donkey.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the horse and the donkey classic-the-horse-and-the-ass">
+  <a class="card-art" href="stories/classic-the-horse-and-the-ass.html" aria-label="The Horse and the Donkey">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-horse-and-the-ass/scene-01-cover.webp" alt="The Horse and the Donkey — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-horse-and-the-ass.html">The Horse and the Donkey</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-horse-and-the-ass.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Horse%20and%20the%20Donkey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-horse-and-the-ass.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
