@@ -88,5 +88,7 @@ badge on the book's own page before adapting.
 
 | 2026-12-15 | Tomas and the North Wind and the Sun | Aesop, "The North Wind and the Sun" (*Aesop's Fables*, trans. V. S. Vernon Jones, 1912), Project Gutenberg eBook #11339 — public domain |
 
+| 2026-12-17 | The Tailor of Gloucester and the Midnight Mice | Beatrix Potter, *The Tailor of Gloucester* (1903), Project Gutenberg eBook #14868 — public domain |
+
 > Contributors: suggest new queue entries via pull request — include the source
 > URL and its license. See [CONTRIBUTING.md](../CONTRIBUTING.md).
