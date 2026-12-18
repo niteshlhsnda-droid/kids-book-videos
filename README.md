@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Perrin the Little Puffin and the Taking-Turns Rock](stories/2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock.md)** — A little puffin keeps saying "one more turn" on the best sliding rock in the cove, while his friends wait and wait — until sliding all alone stops feeling fun, and taking turns makes every splash twice as big. *Sleep now, little Perrin.*
+**[The Tailor of Gloucester and the Midnight Mice](stories/2026-12-17-the-tailor-of-gloucester-and-the-midnight-mice.md)** — A kind old tailor frees three little mice from under the teacups — and on Christmas Eve, when his cherry-red coat lies unfinished and he is tucked up in bed, tiny midnight feet come tip-tapping across the table to sew. *Sleep now, dear Tailor.*
 
-🎬 [Watch the narrated video](videos/2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock.mp4) · 📜 [Narration script](narration-scripts/2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock-script.md) · 🎵 [Lullaby](assets/music/2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock.mp3)
+🎬 [Watch the narrated video](videos/2026-12-17-the-tailor-of-gloucester-and-the-midnight-mice.mp4) · 📜 [Narration script](narration-scripts/2026-12-17-the-tailor-of-gloucester-and-the-midnight-mice-script.md) · 🎵 [Lullaby](assets/music/2026-12-17-the-tailor-of-gloucester-and-the-midnight-mice.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-17 | [The Tailor of Gloucester and the Midnight Mice](stories/2026-12-17-the-tailor-of-gloucester-and-the-midnight-mice.md) (adapted — Beatrix Potter, "The Tailor of Gloucester", 1903, public domain) | A kind old tailor frees three little mice from under the teacups — and on Christmas Eve, when his cherry-red coat lies unfinished and he is tucked up in bed, tiny midnight feet come tip-tapping across the table to sew. |
 | 2026-12-16 | [Perrin the Little Puffin and the Taking-Turns Rock](stories/2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock.md) (original) | A little puffin keeps saying "one more turn" on the best sliding rock in the cove, while his friends wait and wait — until sliding all alone stops feeling fun, and taking turns makes every splash twice as big. |
 | 2026-12-15 | [Tomas and the North Wind and the Sun](stories/2026-12-15-tomas-and-the-north-wind-and-the-sun.md) (adapted — Aesop, "The North Wind and the Sun", Aesop's Fables, public domain) | The North Wind blows and blows to make little Tomas take off his red cloak, but Tomas only hugs it tighter — until the Sun simply smiles her warm light over the lane. |
 | 2026-12-14 | [Alba the Little Alpaca and the Crooked Scarf](stories/2026-12-14-alba-the-little-alpaca-and-the-crooked-scarf.md) (original) | A little alpaca knits her nana a birthday scarf that comes out wide, narrow, holey and crooked — with a yellow leaf knitted right in — and discovers every stitch in it is hers. |
