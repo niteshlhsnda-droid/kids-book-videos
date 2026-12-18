@@ -1,2 +1,7 @@
 title: The Big Bedtime Storybook
 theme: jekyll-theme-cayman
+exclude:
+  - videos
+  - pdfs
+  - assets/music
+  - build
