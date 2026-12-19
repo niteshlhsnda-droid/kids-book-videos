@@ -90,5 +90,7 @@ badge on the book's own page before adapting.
 
 | 2026-12-17 | The Tailor of Gloucester and the Midnight Mice | Beatrix Potter, *The Tailor of Gloucester* (1903), Project Gutenberg eBook #14868 — public domain |
 
+| 2026-12-19 | Hans and the Golden Goose | Jacob Grimm and Wilhelm Grimm, "The Golden Goose" (*Grimms' Fairy Tales*, 1812), Project Gutenberg eBook #2591 — public domain |
+
 > Contributors: suggest new queue entries via pull request — include the source
 > URL and its license. See [CONTRIBUTING.md](../CONTRIBUTING.md).
