@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Jasper the Little Hedgehog and the Long Way Home](stories/2026-12-18-jasper-the-little-hedgehog-and-the-long-way-home.md)** — A little hedgehog gathering blackberries watches the evening fog swallow his path home — and finds his way back only after he says the brave words out loud and walks home with a new friend, one stepping stone at a time. *Sleep now, little Jasper.*
+**[Hans and the Golden Goose](stories/2026-12-19-hans-and-the-golden-goose.md)** — Hans shares his little cake with a hungry old man in the forest and is given a goose with feathers of shining gold — and when three sisters, a baker and a farmer all stick fast in a wiggly parade, only Princess Lina's first laugh in a very long time can set them free. *Sleep now, kind Hans.*
 
-🎬 [Watch the narrated video](videos/2026-12-18-jasper-the-little-hedgehog-and-the-long-way-home.mp4) · 📜 [Narration script](narration-scripts/2026-12-18-jasper-the-little-hedgehog-and-the-long-way-home-script.md) · 🎵 [Lullaby](assets/music/2026-12-18-jasper-the-little-hedgehog-and-the-long-way-home.mp3)
+🎬 [Watch the narrated video](videos/2026-12-19-hans-and-the-golden-goose.mp4) · 📜 [Narration script](narration-scripts/2026-12-19-hans-and-the-golden-goose-script.md) · 🎵 [Lullaby](assets/music/2026-12-19-hans-and-the-golden-goose.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-19 | [Hans and the Golden Goose](stories/2026-12-19-hans-and-the-golden-goose.md) (adapted — Jacob Grimm and Wilhelm Grimm, "The Golden Goose", Grimms' Fairy Tales, 1812, public domain) | Hans shares his little cake with a hungry old man in the forest and is given a goose with feathers of shining gold — and when three sisters, a baker and a farmer all stick fast in a wiggly parade, only Princess Lina's first laugh in a very long time can set them free. |
 | 2026-12-18 | [Jasper the Little Hedgehog and the Long Way Home](stories/2026-12-18-jasper-the-little-hedgehog-and-the-long-way-home.md) (original) | A little hedgehog gathering blackberries watches the evening fog swallow his path home — and finds his way back only after he says the brave words out loud and walks home with a new friend, one stepping stone at a time. |
 | 2026-12-17 | [The Tailor of Gloucester and the Midnight Mice](stories/2026-12-17-the-tailor-of-gloucester-and-the-midnight-mice.md) (adapted — Beatrix Potter, "The Tailor of Gloucester", 1903, public domain) | A kind old tailor frees three little mice from under the teacups — and on Christmas Eve, when his cherry-red coat lies unfinished and he is tucked up in bed, tiny midnight feet come tip-tapping across the table to sew. |
 | 2026-12-16 | [Perrin the Little Puffin and the Taking-Turns Rock](stories/2026-12-16-perrin-the-little-puffin-and-the-taking-turns-rock.md) (original) | A little puffin keeps saying "one more turn" on the best sliding rock in the cove, while his friends wait and wait — until sliding all alone stops feeling fun, and taking turns makes every splash twice as big. |
