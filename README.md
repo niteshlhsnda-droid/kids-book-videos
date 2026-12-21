@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Elsie the Little Elephant and the Tiny Umbrella](stories/2026-12-20-elsie-the-little-elephant-and-the-tiny-umbrella.md)** — Elsie the little elephant finds a tiny red umbrella just as the rain begins — and holds it steady, step by careful step, to keep a soggy baby bird dry all the way home to her nest. *Sleep now, little Elsie.*
+**[Snow-White, Rose-Red and the Friendly Bear](stories/2026-12-21-snow-white-rose-red-and-the-friendly-bear.md)** — Two little sisters welcome a big gentle bear in from the winter snow, help a grumpy dwarf who never says thank-you — and when autumn comes, their bear friend shakes off his fur to reveal a kind young prince. *Sleep now, Snow-White and Rose-Red.*
 
-🎬 [Watch the narrated video](videos/2026-12-20-elsie-the-little-elephant-and-the-tiny-umbrella.mp4) · 📜 [Narration script](narration-scripts/2026-12-20-elsie-the-little-elephant-and-the-tiny-umbrella-script.md) · 🎵 [Lullaby](assets/music/2026-12-20-elsie-the-little-elephant-and-the-tiny-umbrella.mp3)
+🎬 [Watch the narrated video](videos/2026-12-21-snow-white-rose-red-and-the-friendly-bear.mp4) · 📜 [Narration script](narration-scripts/2026-12-21-snow-white-rose-red-and-the-friendly-bear-script.md) · 🎵 [Lullaby](assets/music/2026-12-21-snow-white-rose-red-and-the-friendly-bear.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-21 | [Snow-White, Rose-Red and the Friendly Bear](stories/2026-12-21-snow-white-rose-red-and-the-friendly-bear.md) (adapted — Jacob Grimm and Wilhelm Grimm, "Snow-White and Rose-Red", Grimms' Fairy Tales, 1812, public domain) | Two little sisters welcome a big gentle bear in from the winter snow, help a grumpy dwarf who never says thank-you — and when autumn comes, their bear friend shakes off his fur to reveal a kind young prince. |
 | 2026-12-20 | [Elsie the Little Elephant and the Tiny Umbrella](stories/2026-12-20-elsie-the-little-elephant-and-the-tiny-umbrella.md) (original) | Elsie the little elephant finds a tiny red umbrella just as the rain begins — and holds it steady, step by careful step, to keep a soggy baby bird dry all the way home to her nest. |
 | 2026-12-19 | [Hans and the Golden Goose](stories/2026-12-19-hans-and-the-golden-goose.md) (adapted — Jacob Grimm and Wilhelm Grimm, "The Golden Goose", Grimms' Fairy Tales, 1812, public domain) | Hans shares his little cake with a hungry old man in the forest and is given a goose with feathers of shining gold — and when three sisters, a baker and a farmer all stick fast in a wiggly parade, only Princess Lina's first laugh in a very long time can set them free. |
 | 2026-12-18 | [Jasper the Little Hedgehog and the Long Way Home](stories/2026-12-18-jasper-the-little-hedgehog-and-the-long-way-home.md) (original) | A little hedgehog gathering blackberries watches the evening fog swallow his path home — and finds his way back only after he says the brave words out loud and walks home with a new friend, one stepping stone at a time. |
