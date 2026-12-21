@@ -94,3 +94,5 @@ badge on the book's own page before adapting.
 
 > Contributors: suggest new queue entries via pull request — include the source
 > URL and its license. See [CONTRIBUTING.md](../CONTRIBUTING.md).
+
+| 2026-12-21 | Snow-White, Rose-Red and the Friendly Bear | Jacob Grimm and Wilhelm Grimm, "Snow-White and Rose-Red" (*Grimms' Fairy Tales*, 1812), Project Gutenberg eBook #2591 — public domain |
