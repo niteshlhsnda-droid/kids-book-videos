@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Hollis the Little Reindeer and the Quietest Bell](stories/2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell.md)** — A little reindeer whose tiny silver bell only whispers, while his cousins' big bells jingle-jangle, stops in the falling snow and listens — and hears the little wind chime by home, faint and clear, to lead everyone back through the pines. *Sleep now, little Hollis.*
+**[Leo the Lion and the Tiny Mouse](stories/2026-12-23-leo-the-lion-and-the-tiny-mouse.md)** — Leo the big gentle lion lifts his paw and lets tiny Mimi the mouse go free — and when an old rope net traps him at sunset, her small, strong teeth nibble him free, one rope at a time. *Sleep now, little Leo and tiny Mimi.*
 
-🎬 [Watch the narrated video](videos/2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell.mp4) · 📜 [Narration script](narration-scripts/2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell-script.md) · 🎵 [Lullaby](assets/music/2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell.mp3)
+🎬 [Watch the narrated video](videos/2026-12-23-leo-the-lion-and-the-tiny-mouse.mp4) · 📜 [Narration script](narration-scripts/2026-12-23-leo-the-lion-and-the-tiny-mouse-script.md) · 🎵 [Lullaby](assets/music/2026-12-23-leo-the-lion-and-the-tiny-mouse.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-23 | [Leo the Lion and the Tiny Mouse](stories/2026-12-23-leo-the-lion-and-the-tiny-mouse.md) (adapted — Aesop, "The Lion and the Mouse", Aesop's Fables, trans. V. S. Vernon Jones, 1912, public domain) | Leo the big gentle lion lifts his paw and lets tiny Mimi the mouse go free — and when an old rope net traps him at sunset, her small, strong teeth nibble him free, one rope at a time. |
 | 2026-12-22 | [Hollis the Little Reindeer and the Quietest Bell](stories/2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell.md) (original) | A little reindeer whose tiny silver bell only whispers, while his cousins' big bells jingle-jangle, stops in the falling snow and listens — and hears the little wind chime by home, faint and clear, to lead everyone back through the pines. |
 | 2026-12-21 | [Snow-White, Rose-Red and the Friendly Bear](stories/2026-12-21-snow-white-rose-red-and-the-friendly-bear.md) (adapted — Jacob Grimm and Wilhelm Grimm, "Snow-White and Rose-Red", Grimms' Fairy Tales, 1812, public domain) | Two little sisters welcome a big gentle bear in from the winter snow, help a grumpy dwarf who never says thank-you — and when autumn comes, their bear friend shakes off his fur to reveal a kind young prince. |
 | 2026-12-20 | [Elsie the Little Elephant and the Tiny Umbrella](stories/2026-12-20-elsie-the-little-elephant-and-the-tiny-umbrella.md) (original) | Elsie the little elephant finds a tiny red umbrella just as the rain begins — and holds it steady, step by careful step, to keep a soggy baby bird dry all the way home to her nest. |
