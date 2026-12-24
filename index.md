@@ -13954,19 +13954,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the moon and her mother classic-the-moon-and-her-mother">
-  <a class="card-art" href="stories/classic-the-moon-and-her-mother.html" aria-label="The Moon and Her Mother">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-moon-and-her-mother/scene-01-cover.webp" alt="The Moon and Her Mother — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-moon-and-her-mother.html">The Moon and Her Mother</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-moon-and-her-mother.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Moon%20and%20Her%20Mother%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-moon-and-her-mother.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the moon and his mother classic-the-moon-and-his-mother">
   <a class="card-art" href="stories/classic-the-moon-and-his-mother.html" aria-label="The Moon and His Mother">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -14515,6 +14502,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-ugly-duckling.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Ugly%20Duckling%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-ugly-duckling.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the walnut tree classic-the-walnut-tree">
+  <a class="card-art" href="stories/classic-the-walnut-tree.html" aria-label="The Walnut Tree">
+    <span class="fallback" aria-hidden="true">🌰</span>
+    <img src="book/colorful-illustrations/classic-the-walnut-tree/scene-01-cover.webp" alt="The Walnut Tree — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-walnut-tree.html">The Walnut Tree</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-walnut-tree.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Walnut%20Tree%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-walnut-tree.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
