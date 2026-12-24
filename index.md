@@ -6,12 +6,12 @@ title: The Big Bedtime Storybook
 <div class="hero">
   <span class="moon">🌙</span>
   <h1>The Big Bedtime Storybook</h1>
-  <p class="tagline">1073 bedtime stories for ages 4–7 — 889 original tales plus 184 timeless classics.</p>
+  <p class="tagline">1074 bedtime stories for ages 4–7 — 890 original tales plus 184 timeless classics.</p>
   <div class="search-wrap">
     <input id="story-search" type="search" placeholder="🔍 Search stories…" aria-label="search">
     <span class="mag">🔍</span>
   </div>
-  <p class="stats">📚 1073 stories &nbsp;·&nbsp; 📕 free illustrated PDFs &nbsp;·&nbsp; 🌙 new stories daily<span id="result-count"></span></p>
+  <p class="stats">📚 1074 stories &nbsp;·&nbsp; 📕 free illustrated PDFs &nbsp;·&nbsp; 🌙 new stories daily<span id="result-count"></span></p>
   <p style="margin-top:22px"><a class="btn btn-read" style="flex:none;padding:13px 34px" href="book/bedtime-storybook.html">📖 Read the whole book in one page</a></p>
 </div>
 
@@ -34,6 +34,19 @@ title: The Big Bedtime Storybook
   <h2>✨ New Bedtime Stories</h2>
   <p class="desc">Fresh tales, newest first — posted daily.</p>
   <div class="cards">
+<article class="story-card" data-search="holly the little robin and the paper star 2026-12-24-holly-the-little-robin-and-the-paper-star">
+  <a class="card-art" href="stories/2026-12-24-holly-the-little-robin-and-the-paper-star.html" aria-label="Holly the Little Robin and the Paper Star">
+    <span class="fallback" aria-hidden="true">🐦</span>
+    <img src="assets/thumbnails/2026-12-24-holly-the-little-robin-and-the-paper-star.jpg" alt="Holly the Little Robin and the Paper Star — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/2026-12-24-holly-the-little-robin-and-the-paper-star.html">Holly the Little Robin and the Paper Star</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/2026-12-24-holly-the-little-robin-and-the-paper-star.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Holly%20the%20Little%20Robin%20and%20the%20Paper%20Star%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-12-24-holly-the-little-robin-and-the-paper-star.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="leo the lion and the tiny mouse 2026-12-23-leo-the-lion-and-the-tiny-mouse">
   <a class="card-art" href="stories/2026-12-23-leo-the-lion-and-the-tiny-mouse.html" aria-label="Leo the Lion and the Tiny Mouse">
     <span class="fallback" aria-hidden="true">🦁</span>
