@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Holly the Little Robin and the Paper Star](stories/2026-12-24-holly-the-little-robin-and-the-paper-star.md)** — Holly the little robin tears Mama's pale-gold paper star on Christmas Eve — and instead of hiding the torn point in the snow, she flies down, tells Mama the truth, and holds it steady while they mend it together with red thread. *Sleep now, little Holly.*
+**[Clara and the Night Before Christmas](stories/2026-12-25-clara-and-the-night-before-christmas.md)** — On the night before Christmas, Clara and Ben are snuggled in bed when Papa hears a clatter on the lawn — and sees a miniature sleigh, eight tiny reindeer, and St. Nicholas himself filling the stockings, with a tiny gift left even for Pip the mouse. *Sleep now, little Clara.*
 
-🎬 [Watch the narrated video](videos/2026-12-24-holly-the-little-robin-and-the-paper-star.mp4) · 📜 [Narration script](narration-scripts/2026-12-24-holly-the-little-robin-and-the-paper-star-script.md) · 🎵 [Lullaby](assets/music/2026-12-24-holly-the-little-robin-and-the-paper-star.mp3)
+🎬 [Watch the narrated video](videos/2026-12-25-clara-and-the-night-before-christmas.mp4) · 📜 [Narration script](narration-scripts/2026-12-25-clara-and-the-night-before-christmas-script.md) · 🎵 [Lullaby](assets/music/2026-12-25-clara-and-the-night-before-christmas.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-25 | [Clara and the Night Before Christmas](stories/2026-12-25-clara-and-the-night-before-christmas.md) (adapted — Clement Clarke Moore, "A Visit from St. Nicholas", 1823, public domain) | On the night before Christmas, Clara and Ben are snuggled in bed when Papa hears a clatter on the lawn — and sees a miniature sleigh, eight tiny reindeer, and St. Nicholas himself filling the stockings, with a tiny gift left even for Pip the mouse. |
 | 2026-12-24 | [Holly the Little Robin and the Paper Star](stories/2026-12-24-holly-the-little-robin-and-the-paper-star.md) (original) | Holly the little robin tears Mama's pale-gold paper star on Christmas Eve — and instead of hiding the torn point in the snow, she flies down, tells Mama the truth, and holds it steady while they mend it together with red thread. |
 | 2026-12-23 | [Leo the Lion and the Tiny Mouse](stories/2026-12-23-leo-the-lion-and-the-tiny-mouse.md) (adapted — Aesop, "The Lion and the Mouse", Aesop's Fables, trans. V. S. Vernon Jones, 1912, public domain) | Leo the big gentle lion lifts his paw and lets tiny Mimi the mouse go free — and when an old rope net traps him at sunset, her small, strong teeth nibble him free, one rope at a time. |
 | 2026-12-22 | [Hollis the Little Reindeer and the Quietest Bell](stories/2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell.md) (original) | A little reindeer whose tiny silver bell only whispers, while his cousins' big bells jingle-jangle, stops in the falling snow and listens — and hears the little wind chime by home, faint and clear, to lead everyone back through the pines. |
