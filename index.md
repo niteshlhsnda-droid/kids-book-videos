@@ -386,28 +386,28 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="elias the shoemaker and the midnight elves 2026-11-29-elias-the-shoemaker-and-the-midnight-elves">
-  <a class="card-art" href="stories/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.html" aria-label="Elias The Shoemaker And The Midnight Elves">
+  <a class="card-art" href="stories/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.html" aria-label="Elias the Shoemaker and the Midnight Elves">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="assets/thumbnails/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.jpg" alt="Elias The Shoemaker And The Midnight Elves — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="assets/thumbnails/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.jpg" alt="Elias the Shoemaker and the Midnight Elves — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.html">Elias The Shoemaker And The Midnight Elves</a></h3>
+    <h3><a href="stories/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.html">Elias the Shoemaker and the Midnight Elves</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Elias%20The%20Shoemaker%20And%20The%20Midnight%20Elves%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-11-29-elias-the-shoemaker-and-the-midnight-elves.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Elias%20the%20Shoemaker%20and%20the%20Midnight%20Elves%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-11-29-elias-the-shoemaker-and-the-midnight-elves.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
 <article class="story-card" data-search="rosie the raccoon and the shiniest button 2026-11-28-rosie-the-raccoon-and-the-shiniest-button">
-  <a class="card-art" href="stories/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.html" aria-label="Rosie The Raccoon And The Shiniest Button">
+  <a class="card-art" href="stories/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.html" aria-label="Rosie the Raccoon and the Shiniest Button">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="assets/thumbnails/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.jpg" alt="Rosie The Raccoon And The Shiniest Button — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="assets/thumbnails/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.jpg" alt="Rosie the Raccoon and the Shiniest Button — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.html">Rosie The Raccoon And The Shiniest Button</a></h3>
+    <h3><a href="stories/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.html">Rosie the Raccoon and the Shiniest Button</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/2026-11-28-rosie-the-raccoon-and-the-shiniest-button.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Rosie%20The%20Raccoon%20And%20The%20Shiniest%20Button%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-11-28-rosie-the-raccoon-and-the-shiniest-button.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Rosie%20the%20Raccoon%20and%20the%20Shiniest%20Button%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-11-28-rosie-the-raccoon-and-the-shiniest-button.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -594,15 +594,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="mole and ratty and the river picnic 2026-11-13-mole-and-ratty-and-the-river-picnic">
-  <a class="card-art" href="stories/2026-11-13-mole-and-ratty-and-the-river-picnic.html" aria-label="Mole And Ratty And The River Picnic">
+  <a class="card-art" href="stories/2026-11-13-mole-and-ratty-and-the-river-picnic.html" aria-label="Mole and Ratty and the River Picnic">
     <span class="fallback" aria-hidden="true">🦔</span>
-    <img src="assets/thumbnails/2026-11-13-mole-and-ratty-and-the-river-picnic.jpg" alt="Mole And Ratty And The River Picnic — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="assets/thumbnails/2026-11-13-mole-and-ratty-and-the-river-picnic.jpg" alt="Mole and Ratty and the River Picnic — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/2026-11-13-mole-and-ratty-and-the-river-picnic.html">Mole And Ratty And The River Picnic</a></h3>
+    <h3><a href="stories/2026-11-13-mole-and-ratty-and-the-river-picnic.html">Mole and Ratty and the River Picnic</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/2026-11-13-mole-and-ratty-and-the-river-picnic.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Mole%20And%20Ratty%20And%20The%20River%20Picnic%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-11-13-mole-and-ratty-and-the-river-picnic.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Mole%20and%20Ratty%20and%20the%20River%20Picnic%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-11-13-mole-and-ratty-and-the-river-picnic.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -633,15 +633,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="wisp the little cloud and the thirsty garden 2026-11-10-wisp-the-little-cloud-and-the-thirsty-garden">
-  <a class="card-art" href="stories/2026-11-10-wisp-the-little-cloud-and-the-thirsty-garden.html" aria-label="Wisp the Little Cloud and the Thirsty Garden">
+  <a class="card-art" href="stories/2026-11-10-wisp-the-little-cloud-and-the-thirsty-garden.html" aria-label="Wisp The Little Cloud And The Thirsty Garden">
     <span class="fallback" aria-hidden="true">☁️</span>
-    <img src="assets/thumbnails/2026-11-10-wisp-the-little-cloud-and-the-thirsty-garden.jpg" alt="Wisp the Little Cloud and the Thirsty Garden — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="assets/thumbnails/2026-11-10-wisp-the-little-cloud-and-the-thirsty-garden.jpg" alt="Wisp The Little Cloud And The Thirsty Garden — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/2026-11-10-wisp-the-little-cloud-and-the-thirsty-garden.html">Wisp the Little Cloud and the Thirsty Garden</a></h3>
+    <h3><a href="stories/2026-11-10-wisp-the-little-cloud-and-the-thirsty-garden.html">Wisp The Little Cloud And The Thirsty Garden</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/2026-11-10-wisp-the-little-cloud-and-the-thirsty-garden.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Wisp%20the%20Little%20Cloud%20and%20the%20Thirsty%20Garden%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-11-10-wisp-the-little-cloud-and-the-thirsty-garden.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Wisp%20The%20Little%20Cloud%20And%20The%20Thirsty%20Garden%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-11-10-wisp-the-little-cloud-and-the-thirsty-garden.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -685,15 +685,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="lulu the ladybug and the dewdrop moon 2026-11-06-lulu-the-ladybug-and-the-dewdrop-moon">
-  <a class="card-art" href="stories/2026-11-06-lulu-the-ladybug-and-the-dewdrop-moon.html" aria-label="Lulu the Ladybug and the Dewdrop Moon">
+  <a class="card-art" href="stories/2026-11-06-lulu-the-ladybug-and-the-dewdrop-moon.html" aria-label="Lulu The Ladybug And The Dewdrop Moon">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="assets/thumbnails/2026-11-06-lulu-the-ladybug-and-the-dewdrop-moon.jpg" alt="Lulu the Ladybug and the Dewdrop Moon — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="assets/thumbnails/2026-11-06-lulu-the-ladybug-and-the-dewdrop-moon.jpg" alt="Lulu The Ladybug And The Dewdrop Moon — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/2026-11-06-lulu-the-ladybug-and-the-dewdrop-moon.html">Lulu the Ladybug and the Dewdrop Moon</a></h3>
+    <h3><a href="stories/2026-11-06-lulu-the-ladybug-and-the-dewdrop-moon.html">Lulu The Ladybug And The Dewdrop Moon</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/2026-11-06-lulu-the-ladybug-and-the-dewdrop-moon.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Lulu%20the%20Ladybug%20and%20the%20Dewdrop%20Moon%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-11-06-lulu-the-ladybug-and-the-dewdrop-moon.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Lulu%20The%20Ladybug%20And%20The%20Dewdrop%20Moon%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-11-06-lulu-the-ladybug-and-the-dewdrop-moon.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -789,15 +789,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="eli the little elephant and the sleepy river 2026-10-29-eli-the-little-elephant-and-the-sleepy-river">
-  <a class="card-art" href="stories/2026-10-29-eli-the-little-elephant-and-the-sleepy-river.html" aria-label="Eli the Little Elephant and the Sleepy River">
+  <a class="card-art" href="stories/2026-10-29-eli-the-little-elephant-and-the-sleepy-river.html" aria-label="Eli The Little Elephant And The Sleepy River">
     <span class="fallback" aria-hidden="true">🐜</span>
-    <img src="assets/thumbnails/2026-10-29-eli-the-little-elephant-and-the-sleepy-river.jpg" alt="Eli the Little Elephant and the Sleepy River — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="assets/thumbnails/2026-10-29-eli-the-little-elephant-and-the-sleepy-river.jpg" alt="Eli The Little Elephant And The Sleepy River — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/2026-10-29-eli-the-little-elephant-and-the-sleepy-river.html">Eli the Little Elephant and the Sleepy River</a></h3>
+    <h3><a href="stories/2026-10-29-eli-the-little-elephant-and-the-sleepy-river.html">Eli The Little Elephant And The Sleepy River</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/2026-10-29-eli-the-little-elephant-and-the-sleepy-river.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Eli%20the%20Little%20Elephant%20and%20the%20Sleepy%20River%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-10-29-eli-the-little-elephant-and-the-sleepy-river.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Eli%20The%20Little%20Elephant%20And%20The%20Sleepy%20River%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-10-29-eli-the-little-elephant-and-the-sleepy-river.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -893,15 +893,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="tink the kitten and the worry box 2026-10-21-tink-the-kitten-and-the-worry-box">
-  <a class="card-art" href="stories/2026-10-21-tink-the-kitten-and-the-worry-box.html" aria-label="Tink The Kitten And The Worry Box">
+  <a class="card-art" href="stories/2026-10-21-tink-the-kitten-and-the-worry-box.html" aria-label="Tink the Kitten and the Worry Box">
     <span class="fallback" aria-hidden="true">🐱</span>
-    <img src="assets/thumbnails/2026-10-21-tink-the-kitten-and-the-worry-box.jpg" alt="Tink The Kitten And The Worry Box — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="assets/thumbnails/2026-10-21-tink-the-kitten-and-the-worry-box.jpg" alt="Tink the Kitten and the Worry Box — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/2026-10-21-tink-the-kitten-and-the-worry-box.html">Tink The Kitten And The Worry Box</a></h3>
+    <h3><a href="stories/2026-10-21-tink-the-kitten-and-the-worry-box.html">Tink the Kitten and the Worry Box</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/2026-10-21-tink-the-kitten-and-the-worry-box.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Tink%20The%20Kitten%20And%20The%20Worry%20Box%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-10-21-tink-the-kitten-and-the-worry-box.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Tink%20the%20Kitten%20and%20the%20Worry%20Box%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-10-21-tink-the-kitten-and-the-worry-box.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -997,15 +997,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="didi the duckling and the silver bell 2026-10-13-didi-the-duckling-and-the-silver-bell">
-  <a class="card-art" href="stories/2026-10-13-didi-the-duckling-and-the-silver-bell.html" aria-label="Didi the Duckling and the Silver Bell">
+  <a class="card-art" href="stories/2026-10-13-didi-the-duckling-and-the-silver-bell.html" aria-label="Didi The Duckling And The Silver Bell">
     <span class="fallback" aria-hidden="true">🦆</span>
-    <img src="assets/thumbnails/2026-10-13-didi-the-duckling-and-the-silver-bell.jpg" alt="Didi the Duckling and the Silver Bell — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="assets/thumbnails/2026-10-13-didi-the-duckling-and-the-silver-bell.jpg" alt="Didi The Duckling And The Silver Bell — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/2026-10-13-didi-the-duckling-and-the-silver-bell.html">Didi the Duckling and the Silver Bell</a></h3>
+    <h3><a href="stories/2026-10-13-didi-the-duckling-and-the-silver-bell.html">Didi The Duckling And The Silver Bell</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/2026-10-13-didi-the-duckling-and-the-silver-bell.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Didi%20the%20Duckling%20and%20the%20Silver%20Bell%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-10-13-didi-the-duckling-and-the-silver-bell.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Didi%20The%20Duckling%20And%20The%20Silver%20Bell%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-10-13-didi-the-duckling-and-the-silver-bell.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -1037,28 +1037,28 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="peter rabbit and the big garden gate 2026-10-10-peter-rabbit-and-the-big-garden-gate">
-  <a class="card-art" href="stories/2026-10-10-peter-rabbit-and-the-big-garden-gate.html" aria-label="Peter Rabbit and the Big Garden Gate">
+  <a class="card-art" href="stories/2026-10-10-peter-rabbit-and-the-big-garden-gate.html" aria-label="Peter Rabbit And The Big Garden Gate">
     <span class="fallback" aria-hidden="true">🐰</span>
-    <img src="assets/thumbnails/2026-10-10-peter-rabbit-and-the-big-garden-gate.jpg" alt="Peter Rabbit and the Big Garden Gate — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="assets/thumbnails/2026-10-10-peter-rabbit-and-the-big-garden-gate.jpg" alt="Peter Rabbit And The Big Garden Gate — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/2026-10-10-peter-rabbit-and-the-big-garden-gate.html">Peter Rabbit and the Big Garden Gate</a></h3>
+    <h3><a href="stories/2026-10-10-peter-rabbit-and-the-big-garden-gate.html">Peter Rabbit And The Big Garden Gate</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/2026-10-10-peter-rabbit-and-the-big-garden-gate.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Peter%20Rabbit%20and%20the%20Big%20Garden%20Gate%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-10-10-peter-rabbit-and-the-big-garden-gate.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Peter%20Rabbit%20And%20The%20Big%20Garden%20Gate%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-10-10-peter-rabbit-and-the-big-garden-gate.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
 <article class="story-card" data-search="kavi the kingfisher and the first dive 2026-10-08-kavi-the-kingfisher-and-the-first-dive">
-  <a class="card-art" href="stories/2026-10-08-kavi-the-kingfisher-and-the-first-dive.html" aria-label="Kavi The Kingfisher And The First Dive">
+  <a class="card-art" href="stories/2026-10-08-kavi-the-kingfisher-and-the-first-dive.html" aria-label="Kavi the Kingfisher and the First Dive">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="assets/thumbnails/2026-10-08-kavi-the-kingfisher-and-the-first-dive.jpg" alt="Kavi The Kingfisher And The First Dive — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="assets/thumbnails/2026-10-08-kavi-the-kingfisher-and-the-first-dive.jpg" alt="Kavi the Kingfisher and the First Dive — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/2026-10-08-kavi-the-kingfisher-and-the-first-dive.html">Kavi The Kingfisher And The First Dive</a></h3>
+    <h3><a href="stories/2026-10-08-kavi-the-kingfisher-and-the-first-dive.html">Kavi the Kingfisher and the First Dive</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/2026-10-08-kavi-the-kingfisher-and-the-first-dive.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Kavi%20The%20Kingfisher%20And%20The%20First%20Dive%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-10-08-kavi-the-kingfisher-and-the-first-dive.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Kavi%20the%20Kingfisher%20and%20the%20First%20Dive%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2F2026-10-08-kavi-the-kingfisher-and-the-first-dive.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -1597,19 +1597,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="anansi and the moss-covered rock classic-anansi-and-the-moss-covered-rock">
-  <a class="card-art" href="stories/classic-anansi-and-the-moss-covered-rock.html" aria-label="Anansi and the Moss-Covered Rock">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-anansi-and-the-moss-covered-rock/scene-01-cover.webp" alt="Anansi and the Moss-Covered Rock — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-anansi-and-the-moss-covered-rock.html">Anansi and the Moss-Covered Rock</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-anansi-and-the-moss-covered-rock.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Anansi%20and%20the%20Moss-Covered%20Rock%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-anansi-and-the-moss-covered-rock.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="anansi and the stories classic-anansi-and-the-stories">
   <a class="card-art" href="stories/classic-anansi-and-the-stories.html" aria-label="Anansi and the Stories">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -1742,15 +1729,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="bella the bilby and the moonlit burrow bella-the-bilby-and-the-moonlit-burrow">
-  <a class="card-art" href="stories/bella-the-bilby-and-the-moonlit-burrow.html" aria-label="Bella the Bilby and the Moonlit Burrow">
+  <a class="card-art" href="stories/bella-the-bilby-and-the-moonlit-burrow.html" aria-label="Bella The Bilby And The Moonlit Burrow">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/bella-the-bilby-and-the-moonlit-burrow/scene-01-cover.webp" alt="Bella the Bilby and the Moonlit Burrow — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/bella-the-bilby-and-the-moonlit-burrow/scene-01-cover.webp" alt="Bella The Bilby And The Moonlit Burrow — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/bella-the-bilby-and-the-moonlit-burrow.html">Bella the Bilby and the Moonlit Burrow</a></h3>
+    <h3><a href="stories/bella-the-bilby-and-the-moonlit-burrow.html">Bella The Bilby And The Moonlit Burrow</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/bella-the-bilby-and-the-moonlit-burrow.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Bella%20the%20Bilby%20and%20the%20Moonlit%20Burrow%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fbella-the-bilby-and-the-moonlit-burrow.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Bella%20The%20Bilby%20And%20The%20Moonlit%20Burrow%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fbella-the-bilby-and-the-moonlit-burrow.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -1808,15 +1795,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="bibi the bat and the blinking lighthouse bibi-the-bat-and-the-blinking-lighthouse">
-  <a class="card-art" href="stories/bibi-the-bat-and-the-blinking-lighthouse.html" aria-label="Bibi The Bat And The Blinking Lighthouse">
+  <a class="card-art" href="stories/bibi-the-bat-and-the-blinking-lighthouse.html" aria-label="Bibi the Bat and the Blinking Lighthouse">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/bibi-the-bat-and-the-blinking-lighthouse/scene-01-cover.webp" alt="Bibi The Bat And The Blinking Lighthouse — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/bibi-the-bat-and-the-blinking-lighthouse/scene-01-cover.webp" alt="Bibi the Bat and the Blinking Lighthouse — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/bibi-the-bat-and-the-blinking-lighthouse.html">Bibi The Bat And The Blinking Lighthouse</a></h3>
+    <h3><a href="stories/bibi-the-bat-and-the-blinking-lighthouse.html">Bibi the Bat and the Blinking Lighthouse</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/bibi-the-bat-and-the-blinking-lighthouse.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Bibi%20The%20Bat%20And%20The%20Blinking%20Lighthouse%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fbibi-the-bat-and-the-blinking-lighthouse.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Bibi%20the%20Bat%20and%20the%20Blinking%20Lighthouse%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fbibi-the-bat-and-the-blinking-lighthouse.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -1870,6 +1857,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-birbal-and-the-beggar.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=Birbal%20and%20the%20Beggar%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-beggar.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="birbal and the blanket classic-birbal-and-the-blanket">
+  <a class="card-art" href="stories/classic-birbal-and-the-blanket.html" aria-label="Birbal and the Blanket">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-birbal-and-the-blanket/scene-01-cover.webp" alt="Birbal and the Blanket — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-birbal-and-the-blanket.html">Birbal and the Blanket</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-birbal-and-the-blanket.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Birbal%20and%20the%20Blanket%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-blanket.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -2094,6 +2094,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="birbal and the lost necklace classic-birbal-and-the-lost-necklace">
+  <a class="card-art" href="stories/classic-birbal-and-the-lost-necklace.html" aria-label="Birbal and the Lost Necklace">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-birbal-and-the-lost-necklace/scene-01-cover.webp" alt="Birbal and the Lost Necklace — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-birbal-and-the-lost-necklace.html">Birbal and the Lost Necklace</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-birbal-and-the-lost-necklace.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Birbal%20and%20the%20Lost%20Necklace%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-lost-necklace.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="birbal and the mango tree classic-birbal-and-the-mango-tree">
   <a class="card-art" href="stories/classic-birbal-and-the-mango-tree.html" aria-label="Birbal and the Mango Tree">
     <span class="fallback" aria-hidden="true">🌳</span>
@@ -2250,6 +2263,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="birbal and the sticks classic-birbal-and-the-sticks">
+  <a class="card-art" href="stories/classic-birbal-and-the-sticks.html" aria-label="Birbal and the Sticks">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-birbal-and-the-sticks/scene-01-cover.webp" alt="Birbal and the Sticks — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-birbal-and-the-sticks.html">Birbal and the Sticks</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-birbal-and-the-sticks.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Birbal%20and%20the%20Sticks%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-sticks.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="birbal and the stolen ring classic-birbal-and-the-stolen-ring">
   <a class="card-art" href="stories/classic-birbal-and-the-stolen-ring.html" aria-label="Birbal and the Stolen Ring">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -2289,6 +2315,32 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="birbal and the three questions classic-birbal-and-the-three-questions">
+  <a class="card-art" href="stories/classic-birbal-and-the-three-questions.html" aria-label="Birbal and the Three Questions">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-birbal-and-the-three-questions/scene-01-cover.webp" alt="Birbal and the Three Questions — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-birbal-and-the-three-questions.html">Birbal and the Three Questions</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-birbal-and-the-three-questions.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Birbal%20and%20the%20Three%20Questions%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-three-questions.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="birbal and the two beggars classic-birbal-and-the-two-beggars">
+  <a class="card-art" href="stories/classic-birbal-and-the-two-beggars.html" aria-label="Birbal and the Two Beggars">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-birbal-and-the-two-beggars/scene-01-cover.webp" alt="Birbal and the Two Beggars — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-birbal-and-the-two-beggars.html">Birbal and the Two Beggars</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-birbal-and-the-two-beggars.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Birbal%20and%20the%20Two%20Beggars%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-two-beggars.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="birbal and the two brothers classic-birbal-and-the-two-brothers">
   <a class="card-art" href="stories/classic-birbal-and-the-two-brothers.html" aria-label="Birbal and the Two Brothers">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -2312,6 +2364,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-birbal-and-the-two-horses.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=Birbal%20and%20the%20Two%20Horses%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-two-horses.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="birbal and the washerman classic-birbal-and-the-washerman">
+  <a class="card-art" href="stories/classic-birbal-and-the-washerman.html" aria-label="Birbal and the Washerman">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-birbal-and-the-washerman/scene-01-cover.webp" alt="Birbal and the Washerman — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-birbal-and-the-washerman.html">Birbal and the Washerman</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-birbal-and-the-washerman.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Birbal%20and%20the%20Washerman%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-washerman.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -2571,6 +2636,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="classic anansi and the moss covered rock classic-anansi-and-the-moss-covered-rock">
+  <a class="card-art" href="stories/classic-anansi-and-the-moss-covered-rock.html" aria-label="Classic Anansi And The Moss Covered Rock">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-anansi-and-the-moss-covered-rock/scene-01-cover.webp" alt="Classic Anansi And The Moss Covered Rock — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-anansi-and-the-moss-covered-rock.html">Classic Anansi And The Moss Covered Rock</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-anansi-and-the-moss-covered-rock.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Anansi%20And%20The%20Moss%20Covered%20Rock%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-anansi-and-the-moss-covered-rock.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="classic anansi and the tug of war classic-anansi-and-the-tug-of-war">
   <a class="card-art" href="stories/classic-anansi-and-the-tug-of-war.html" aria-label="Classic Anansi And The Tug Of War">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -2581,32 +2659,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-anansi-and-the-tug-of-war.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=Classic%20Anansi%20And%20The%20Tug%20Of%20War%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-anansi-and-the-tug-of-war.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic birbal and the blanket classic-birbal-and-the-blanket">
-  <a class="card-art" href="stories/classic-birbal-and-the-blanket.html" aria-label="Classic Birbal And The Blanket">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-birbal-and-the-blanket/scene-01-cover.webp" alt="Classic Birbal And The Blanket — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-birbal-and-the-blanket.html">Classic Birbal And The Blanket</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-birbal-and-the-blanket.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Birbal%20And%20The%20Blanket%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-blanket.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic birbal and the lost necklace classic-birbal-and-the-lost-necklace">
-  <a class="card-art" href="stories/classic-birbal-and-the-lost-necklace.html" aria-label="Classic Birbal And The Lost Necklace">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-birbal-and-the-lost-necklace/scene-01-cover.webp" alt="Classic Birbal And The Lost Necklace — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-birbal-and-the-lost-necklace.html">Classic Birbal And The Lost Necklace</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-birbal-and-the-lost-necklace.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Birbal%20And%20The%20Lost%20Necklace%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-lost-necklace.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -2623,302 +2675,328 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic birbal and the sticks classic-birbal-and-the-sticks">
-  <a class="card-art" href="stories/classic-birbal-and-the-sticks.html" aria-label="Classic Birbal And The Sticks">
+<article class="story-card" data-search="classic king thrushbeard classic-king-thrushbeard">
+  <a class="card-art" href="stories/classic-king-thrushbeard.html" aria-label="Classic King Thrushbeard">
+    <span class="fallback" aria-hidden="true">🐻</span>
+    <img src="book/colorful-illustrations/classic-king-thrushbeard/scene-01-cover.webp" alt="Classic King Thrushbeard — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-king-thrushbeard.html">Classic King Thrushbeard</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-king-thrushbeard.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20King%20Thrushbeard%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-king-thrushbeard.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic nasruddin and the pot of honey classic-nasruddin-and-the-pot-of-honey">
+  <a class="card-art" href="stories/classic-nasruddin-and-the-pot-of-honey.html" aria-label="Classic Nasruddin And The Pot Of Honey">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-birbal-and-the-sticks/scene-01-cover.webp" alt="Classic Birbal And The Sticks — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/classic-nasruddin-and-the-pot-of-honey/scene-01-cover.webp" alt="Classic Nasruddin And The Pot Of Honey — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-birbal-and-the-sticks.html">Classic Birbal And The Sticks</a></h3>
+    <h3><a href="stories/classic-nasruddin-and-the-pot-of-honey.html">Classic Nasruddin And The Pot Of Honey</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-birbal-and-the-sticks.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Birbal%20And%20The%20Sticks%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-sticks.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-nasruddin-and-the-pot-of-honey.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Nasruddin%20And%20The%20Pot%20Of%20Honey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-nasruddin-and-the-pot-of-honey.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic birbal and the three questions classic-birbal-and-the-three-questions">
-  <a class="card-art" href="stories/classic-birbal-and-the-three-questions.html" aria-label="Classic Birbal And The Three Questions">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-birbal-and-the-three-questions/scene-01-cover.webp" alt="Classic Birbal And The Three Questions — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-birbal-and-the-three-questions.html">Classic Birbal And The Three Questions</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-birbal-and-the-three-questions.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Birbal%20And%20The%20Three%20Questions%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-three-questions.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic birbal and the two beggars classic-birbal-and-the-two-beggars">
-  <a class="card-art" href="stories/classic-birbal-and-the-two-beggars.html" aria-label="Classic Birbal And The Two Beggars">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-birbal-and-the-two-beggars/scene-01-cover.webp" alt="Classic Birbal And The Two Beggars — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-birbal-and-the-two-beggars.html">Classic Birbal And The Two Beggars</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-birbal-and-the-two-beggars.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Birbal%20And%20The%20Two%20Beggars%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-two-beggars.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic birbal and the washerman classic-birbal-and-the-washerman">
-  <a class="card-art" href="stories/classic-birbal-and-the-washerman.html" aria-label="Classic Birbal And The Washerman">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-birbal-and-the-washerman/scene-01-cover.webp" alt="Classic Birbal And The Washerman — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-birbal-and-the-washerman.html">Classic Birbal And The Washerman</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-birbal-and-the-washerman.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Birbal%20And%20The%20Washerman%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-birbal-and-the-washerman.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic jorinde and joringel classic-jorinde-and-joringel">
-  <a class="card-art" href="stories/classic-jorinde-and-joringel.html" aria-label="Classic Jorinde And Joringel">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-jorinde-and-joringel/scene-01-cover.webp" alt="Classic Jorinde And Joringel — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-jorinde-and-joringel.html">Classic Jorinde And Joringel</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-jorinde-and-joringel.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Jorinde%20And%20Joringel%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-jorinde-and-joringel.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic nasruddin and the coat classic-nasruddin-and-the-coat">
-  <a class="card-art" href="stories/classic-nasruddin-and-the-coat.html" aria-label="Classic Nasruddin And The Coat">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-nasruddin-and-the-coat/scene-01-cover.webp" alt="Classic Nasruddin And The Coat — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-nasruddin-and-the-coat.html">Classic Nasruddin And The Coat</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-nasruddin-and-the-coat.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Nasruddin%20And%20The%20Coat%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-nasruddin-and-the-coat.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic nasruddin and the soup classic-nasruddin-and-the-soup">
-  <a class="card-art" href="stories/classic-nasruddin-and-the-soup.html" aria-label="Classic Nasruddin And The Soup">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-nasruddin-and-the-soup/scene-01-cover.webp" alt="Classic Nasruddin And The Soup — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-nasruddin-and-the-soup.html">Classic Nasruddin And The Soup</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-nasruddin-and-the-soup.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Nasruddin%20And%20The%20Soup%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-nasruddin-and-the-soup.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic tenali rama and the golden mango classic-tenali-rama-and-the-golden-mango">
-  <a class="card-art" href="stories/classic-tenali-rama-and-the-golden-mango.html" aria-label="Classic Tenali Rama And The Golden Mango">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-golden-mango/scene-01-cover.webp" alt="Classic Tenali Rama And The Golden Mango — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-tenali-rama-and-the-golden-mango.html">Classic Tenali Rama And The Golden Mango</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-golden-mango.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Tenali%20Rama%20And%20The%20Golden%20Mango%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-golden-mango.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic the blue bird of happiness classic-the-blue-bird-of-happiness">
-  <a class="card-art" href="stories/classic-the-blue-bird-of-happiness.html" aria-label="Classic The Blue Bird Of Happiness">
-    <span class="fallback" aria-hidden="true">🐦</span>
-    <img src="book/colorful-illustrations/classic-the-blue-bird-of-happiness/scene-01-cover.webp" alt="Classic The Blue Bird Of Happiness — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-blue-bird-of-happiness.html">Classic The Blue Bird Of Happiness</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-blue-bird-of-happiness.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Blue%20Bird%20Of%20Happiness%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-blue-bird-of-happiness.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic the bull who won the bet classic-the-bull-who-won-the-bet">
-  <a class="card-art" href="stories/classic-the-bull-who-won-the-bet.html" aria-label="Classic The Bull Who Won The Bet">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-bull-who-won-the-bet/scene-01-cover.webp" alt="Classic The Bull Who Won The Bet — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-bull-who-won-the-bet.html">Classic The Bull Who Won The Bet</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-bull-who-won-the-bet.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Bull%20Who%20Won%20The%20Bet%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-bull-who-won-the-bet.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic the cat and the rat classic-the-cat-and-the-rat">
-  <a class="card-art" href="stories/classic-the-cat-and-the-rat.html" aria-label="Classic The Cat And The Rat">
-    <span class="fallback" aria-hidden="true">🐱</span>
-    <img src="book/colorful-illustrations/classic-the-cat-and-the-rat/scene-01-cover.webp" alt="Classic The Cat And The Rat — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-cat-and-the-rat.html">Classic The Cat And The Rat</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-cat-and-the-rat.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Cat%20And%20The%20Rat%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-cat-and-the-rat.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic the cat that walked by himself classic-the-cat-that-walked-by-himself">
-  <a class="card-art" href="stories/classic-the-cat-that-walked-by-himself.html" aria-label="Classic The Cat That Walked By Himself">
-    <span class="fallback" aria-hidden="true">🐱</span>
-    <img src="book/colorful-illustrations/classic-the-cat-that-walked-by-himself/scene-01-cover.webp" alt="Classic The Cat That Walked By Himself — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-cat-that-walked-by-himself.html">Classic The Cat That Walked By Himself</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-cat-that-walked-by-himself.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Cat%20That%20Walked%20By%20Himself%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-cat-that-walked-by-himself.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic the dancing peacock classic-the-dancing-peacock">
-  <a class="card-art" href="stories/classic-the-dancing-peacock.html" aria-label="Classic The Dancing Peacock">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-dancing-peacock/scene-01-cover.webp" alt="Classic The Dancing Peacock — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-dancing-peacock.html">Classic The Dancing Peacock</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-dancing-peacock.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Dancing%20Peacock%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-dancing-peacock.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic the deer king classic-the-deer-king">
-  <a class="card-art" href="stories/classic-the-deer-king.html" aria-label="Classic The Deer King">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-deer-king/scene-01-cover.webp" alt="Classic The Deer King — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-deer-king.html">Classic The Deer King</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-deer-king.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Deer%20King%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-deer-king.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic the eagle and the jackdaw classic-the-eagle-and-the-jackdaw">
-  <a class="card-art" href="stories/classic-the-eagle-and-the-jackdaw.html" aria-label="Classic The Eagle And The Jackdaw">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-eagle-and-the-jackdaw/scene-01-cover.webp" alt="Classic The Eagle And The Jackdaw — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-eagle-and-the-jackdaw.html">Classic The Eagle And The Jackdaw</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-eagle-and-the-jackdaw.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Eagle%20And%20The%20Jackdaw%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-eagle-and-the-jackdaw.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic the elephants child classic-the-elephants-child">
-  <a class="card-art" href="stories/classic-the-elephants-child.html" aria-label="Classic The Elephants Child">
+<article class="story-card" data-search="classic nasruddin plants a coin classic-nasruddin-plants-a-coin">
+  <a class="card-art" href="stories/classic-nasruddin-plants-a-coin.html" aria-label="Classic Nasruddin Plants A Coin">
     <span class="fallback" aria-hidden="true">🐜</span>
-    <img src="book/colorful-illustrations/classic-the-elephants-child/scene-01-cover.webp" alt="Classic The Elephants Child — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/classic-nasruddin-plants-a-coin/scene-01-cover.webp" alt="Classic Nasruddin Plants A Coin — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-elephants-child.html">Classic The Elephants Child</a></h3>
+    <h3><a href="stories/classic-nasruddin-plants-a-coin.html">Classic Nasruddin Plants A Coin</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-elephants-child.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Elephants%20Child%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-elephants-child.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-nasruddin-plants-a-coin.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Nasruddin%20Plants%20A%20Coin%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-nasruddin-plants-a-coin.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic the fir tree and the bramble classic-the-fir-tree-and-the-bramble">
-  <a class="card-art" href="stories/classic-the-fir-tree-and-the-bramble.html" aria-label="Classic The Fir Tree And The Bramble">
-    <span class="fallback" aria-hidden="true">🌳</span>
-    <img src="book/colorful-illustrations/classic-the-fir-tree-and-the-bramble/scene-01-cover.webp" alt="Classic The Fir Tree And The Bramble — cover art" loading="lazy" onerror="this.style.display='none'">
+<article class="story-card" data-search="classic tenali rama and the brinjal garden classic-tenali-rama-and-the-brinjal-garden">
+  <a class="card-art" href="stories/classic-tenali-rama-and-the-brinjal-garden.html" aria-label="Classic Tenali Rama And The Brinjal Garden">
+    <span class="fallback" aria-hidden="true">🌸</span>
+    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-brinjal-garden/scene-01-cover.webp" alt="Classic Tenali Rama And The Brinjal Garden — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-fir-tree-and-the-bramble.html">Classic The Fir Tree And The Bramble</a></h3>
+    <h3><a href="stories/classic-tenali-rama-and-the-brinjal-garden.html">Classic Tenali Rama And The Brinjal Garden</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-fir-tree-and-the-bramble.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Fir%20Tree%20And%20The%20Bramble%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-fir-tree-and-the-bramble.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-brinjal-garden.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Tenali%20Rama%20And%20The%20Brinjal%20Garden%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-brinjal-garden.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic the fisherman and the genie classic-the-fisherman-and-the-genie">
-  <a class="card-art" href="stories/classic-the-fisherman-and-the-genie.html" aria-label="Classic The Fisherman And The Genie">
+<article class="story-card" data-search="classic tenali rama and the elephant classic-tenali-rama-and-the-elephant">
+  <a class="card-art" href="stories/classic-tenali-rama-and-the-elephant.html" aria-label="Classic Tenali Rama And The Elephant">
+    <span class="fallback" aria-hidden="true">🐜</span>
+    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-elephant/scene-01-cover.webp" alt="Classic Tenali Rama And The Elephant — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-tenali-rama-and-the-elephant.html">Classic Tenali Rama And The Elephant</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-elephant.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Tenali%20Rama%20And%20The%20Elephant%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-elephant.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic tenali rama and the mango thief classic-tenali-rama-and-the-mango-thief">
+  <a class="card-art" href="stories/classic-tenali-rama-and-the-mango-thief.html" aria-label="Classic Tenali Rama And The Mango Thief">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-fisherman-and-the-genie/scene-01-cover.webp" alt="Classic The Fisherman And The Genie — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-mango-thief/scene-01-cover.webp" alt="Classic Tenali Rama And The Mango Thief — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-fisherman-and-the-genie.html">Classic The Fisherman And The Genie</a></h3>
+    <h3><a href="stories/classic-tenali-rama-and-the-mango-thief.html">Classic Tenali Rama And The Mango Thief</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-fisherman-and-the-genie.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Fisherman%20And%20The%20Genie%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-fisherman-and-the-genie.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-mango-thief.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Tenali%20Rama%20And%20The%20Mango%20Thief%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-mango-thief.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic the golden goose and the greedy family classic-the-golden-goose-and-the-greedy-family">
-  <a class="card-art" href="stories/classic-the-golden-goose-and-the-greedy-family.html" aria-label="Classic The Golden Goose And The Greedy Family">
+<article class="story-card" data-search="classic tenali rama and the royal astrologer classic-tenali-rama-and-the-royal-astrologer">
+  <a class="card-art" href="stories/classic-tenali-rama-and-the-royal-astrologer.html" aria-label="Classic Tenali Rama And The Royal Astrologer">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-golden-goose-and-the-greedy-family/scene-01-cover.webp" alt="Classic The Golden Goose And The Greedy Family — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-royal-astrologer/scene-01-cover.webp" alt="Classic Tenali Rama And The Royal Astrologer — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-golden-goose-and-the-greedy-family.html">Classic The Golden Goose And The Greedy Family</a></h3>
+    <h3><a href="stories/classic-tenali-rama-and-the-royal-astrologer.html">Classic Tenali Rama And The Royal Astrologer</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-golden-goose-and-the-greedy-family.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Golden%20Goose%20And%20The%20Greedy%20Family%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-golden-goose-and-the-greedy-family.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-royal-astrologer.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Tenali%20Rama%20And%20The%20Royal%20Astrologer%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-royal-astrologer.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic the horse and the donkey classic-the-horse-and-the-donkey">
-  <a class="card-art" href="stories/classic-the-horse-and-the-donkey.html" aria-label="Classic The Horse And The Donkey">
+<article class="story-card" data-search="classic tenali rama and the silver coins classic-tenali-rama-and-the-silver-coins">
+  <a class="card-art" href="stories/classic-tenali-rama-and-the-silver-coins.html" aria-label="Classic Tenali Rama And The Silver Coins">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-horse-and-the-donkey/scene-01-cover.webp" alt="Classic The Horse And The Donkey — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-silver-coins/scene-01-cover.webp" alt="Classic Tenali Rama And The Silver Coins — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-horse-and-the-donkey.html">Classic The Horse And The Donkey</a></h3>
+    <h3><a href="stories/classic-tenali-rama-and-the-silver-coins.html">Classic Tenali Rama And The Silver Coins</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-horse-and-the-donkey.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Horse%20And%20The%20Donkey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-horse-and-the-donkey.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-silver-coins.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Tenali%20Rama%20And%20The%20Silver%20Coins%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-silver-coins.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic the house that jack built classic-the-house-that-jack-built">
-  <a class="card-art" href="stories/classic-the-house-that-jack-built.html" aria-label="Classic The House That Jack Built">
+<article class="story-card" data-search="classic tenali rama and the umbrella classic-tenali-rama-and-the-umbrella">
+  <a class="card-art" href="stories/classic-tenali-rama-and-the-umbrella.html" aria-label="Classic Tenali Rama And The Umbrella">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-house-that-jack-built/scene-01-cover.webp" alt="Classic The House That Jack Built — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-umbrella/scene-01-cover.webp" alt="Classic Tenali Rama And The Umbrella — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-house-that-jack-built.html">Classic The House That Jack Built</a></h3>
+    <h3><a href="stories/classic-tenali-rama-and-the-umbrella.html">Classic Tenali Rama And The Umbrella</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-house-that-jack-built.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20House%20That%20Jack%20Built%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-house-that-jack-built.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-umbrella.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20Tenali%20Rama%20And%20The%20Umbrella%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-umbrella.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic the little half chick classic-the-little-half-chick">
-  <a class="card-art" href="stories/classic-the-little-half-chick.html" aria-label="Classic The Little Half Chick">
+<article class="story-card" data-search="classic the ass and the grasshopper classic-the-ass-and-the-grasshopper">
+  <a class="card-art" href="stories/classic-the-ass-and-the-grasshopper.html" aria-label="Classic The Ass And The Grasshopper">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-little-half-chick/scene-01-cover.webp" alt="Classic The Little Half Chick — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/classic-the-ass-and-the-grasshopper/scene-01-cover.webp" alt="Classic The Ass And The Grasshopper — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-little-half-chick.html">Classic The Little Half Chick</a></h3>
+    <h3><a href="stories/classic-the-ass-and-the-grasshopper.html">Classic The Ass And The Grasshopper</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-little-half-chick.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Little%20Half%20Chick%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-little-half-chick.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-the-ass-and-the-grasshopper.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Ass%20And%20The%20Grasshopper%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-ass-and-the-grasshopper.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic the monkey and the log classic-the-monkey-and-the-log">
-  <a class="card-art" href="stories/classic-the-monkey-and-the-log.html" aria-label="Classic The Monkey And The Log">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-monkey-and-the-log/scene-01-cover.webp" alt="Classic The Monkey And The Log — cover art" loading="lazy" onerror="this.style.display='none'">
+<article class="story-card" data-search="classic the crow and the swan classic-the-crow-and-the-swan">
+  <a class="card-art" href="stories/classic-the-crow-and-the-swan.html" aria-label="Classic The Crow And The Swan">
+    <span class="fallback" aria-hidden="true">🐦</span>
+    <img src="book/colorful-illustrations/classic-the-crow-and-the-swan/scene-01-cover.webp" alt="Classic The Crow And The Swan — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-monkey-and-the-log.html">Classic The Monkey And The Log</a></h3>
+    <h3><a href="stories/classic-the-crow-and-the-swan.html">Classic The Crow And The Swan</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-monkey-and-the-log.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Monkey%20And%20The%20Log%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-monkey-and-the-log.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-the-crow-and-the-swan.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Crow%20And%20The%20Swan%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-crow-and-the-swan.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the elephant and the mouse classic-the-elephant-and-the-mouse">
+  <a class="card-art" href="stories/classic-the-elephant-and-the-mouse.html" aria-label="Classic The Elephant And The Mouse">
+    <span class="fallback" aria-hidden="true">🐜</span>
+    <img src="book/colorful-illustrations/classic-the-elephant-and-the-mouse/scene-01-cover.webp" alt="Classic The Elephant And The Mouse — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-elephant-and-the-mouse.html">Classic The Elephant And The Mouse</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-elephant-and-the-mouse.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Elephant%20And%20The%20Mouse%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-elephant-and-the-mouse.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the farmer and his sons classic-the-farmer-and-his-sons">
+  <a class="card-art" href="stories/classic-the-farmer-and-his-sons.html" aria-label="Classic The Farmer And His Sons">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-farmer-and-his-sons/scene-01-cover.webp" alt="Classic The Farmer And His Sons — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-farmer-and-his-sons.html">Classic The Farmer And His Sons</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-farmer-and-his-sons.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Farmer%20And%20His%20Sons%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-farmer-and-his-sons.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the four treasure seekers classic-the-four-treasure-seekers">
+  <a class="card-art" href="stories/classic-the-four-treasure-seekers.html" aria-label="Classic The Four Treasure Seekers">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-four-treasure-seekers/scene-01-cover.webp" alt="Classic The Four Treasure Seekers — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-four-treasure-seekers.html">Classic The Four Treasure Seekers</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-four-treasure-seekers.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Four%20Treasure%20Seekers%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-four-treasure-seekers.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the fox and the cat classic-the-fox-and-the-cat">
+  <a class="card-art" href="stories/classic-the-fox-and-the-cat.html" aria-label="Classic The Fox And The Cat">
+    <span class="fallback" aria-hidden="true">🐱</span>
+    <img src="book/colorful-illustrations/classic-the-fox-and-the-cat/scene-01-cover.webp" alt="Classic The Fox And The Cat — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-fox-and-the-cat.html">Classic The Fox And The Cat</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-fox-and-the-cat.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Fox%20And%20The%20Cat%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-fox-and-the-cat.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the frog and the snake classic-the-frog-and-the-snake">
+  <a class="card-art" href="stories/classic-the-frog-and-the-snake.html" aria-label="Classic The Frog And The Snake">
+    <span class="fallback" aria-hidden="true">🐸</span>
+    <img src="book/colorful-illustrations/classic-the-frog-and-the-snake/scene-01-cover.webp" alt="Classic The Frog And The Snake — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-frog-and-the-snake.html">Classic The Frog And The Snake</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-frog-and-the-snake.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Frog%20And%20The%20Snake%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-frog-and-the-snake.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the goblin and the grocer classic-the-goblin-and-the-grocer">
+  <a class="card-art" href="stories/classic-the-goblin-and-the-grocer.html" aria-label="Classic The Goblin And The Grocer">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-goblin-and-the-grocer/scene-01-cover.webp" alt="Classic The Goblin And The Grocer — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-goblin-and-the-grocer.html">Classic The Goblin And The Grocer</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-goblin-and-the-grocer.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Goblin%20And%20The%20Grocer%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-goblin-and-the-grocer.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the gold giving cobra classic-the-gold-giving-cobra">
+  <a class="card-art" href="stories/classic-the-gold-giving-cobra.html" aria-label="Classic The Gold Giving Cobra">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-gold-giving-cobra/scene-01-cover.webp" alt="Classic The Gold Giving Cobra — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-gold-giving-cobra.html">Classic The Gold Giving Cobra</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-gold-giving-cobra.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Gold%20Giving%20Cobra%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-gold-giving-cobra.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the golden peacock classic-the-golden-peacock">
+  <a class="card-art" href="stories/classic-the-golden-peacock.html" aria-label="Classic The Golden Peacock">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-golden-peacock/scene-01-cover.webp" alt="Classic The Golden Peacock — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-golden-peacock.html">Classic The Golden Peacock</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-golden-peacock.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Golden%20Peacock%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-golden-peacock.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the goose with the golden eggs classic-the-goose-with-the-golden-eggs">
+  <a class="card-art" href="stories/classic-the-goose-with-the-golden-eggs.html" aria-label="Classic The Goose With The Golden Eggs">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-goose-with-the-golden-eggs/scene-01-cover.webp" alt="Classic The Goose With The Golden Eggs — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-goose-with-the-golden-eggs.html">Classic The Goose With The Golden Eggs</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-goose-with-the-golden-eggs.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Goose%20With%20The%20Golden%20Eggs%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-goose-with-the-golden-eggs.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the grasshopper and the owl classic-the-grasshopper-and-the-owl">
+  <a class="card-art" href="stories/classic-the-grasshopper-and-the-owl.html" aria-label="Classic The Grasshopper And The Owl">
+    <span class="fallback" aria-hidden="true">🦉</span>
+    <img src="book/colorful-illustrations/classic-the-grasshopper-and-the-owl/scene-01-cover.webp" alt="Classic The Grasshopper And The Owl — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-grasshopper-and-the-owl.html">Classic The Grasshopper And The Owl</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-grasshopper-and-the-owl.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Grasshopper%20And%20The%20Owl%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-grasshopper-and-the-owl.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the jackal and the lions cave classic-the-jackal-and-the-lions-cave">
+  <a class="card-art" href="stories/classic-the-jackal-and-the-lions-cave.html" aria-label="Classic The Jackal And The Lions Cave">
+    <span class="fallback" aria-hidden="true">🦁</span>
+    <img src="book/colorful-illustrations/classic-the-jackal-and-the-lions-cave/scene-01-cover.webp" alt="Classic The Jackal And The Lions Cave — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-jackal-and-the-lions-cave.html">Classic The Jackal And The Lions Cave</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-jackal-and-the-lions-cave.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Jackal%20And%20The%20Lions%20Cave%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-jackal-and-the-lions-cave.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the lion and the dolphin classic-the-lion-and-the-dolphin">
+  <a class="card-art" href="stories/classic-the-lion-and-the-dolphin.html" aria-label="Classic The Lion And The Dolphin">
+    <span class="fallback" aria-hidden="true">🦁</span>
+    <img src="book/colorful-illustrations/classic-the-lion-and-the-dolphin/scene-01-cover.webp" alt="Classic The Lion And The Dolphin — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-lion-and-the-dolphin.html">Classic The Lion And The Dolphin</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-lion-and-the-dolphin.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Lion%20And%20The%20Dolphin%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-lion-and-the-dolphin.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the lion and the hare classic-the-lion-and-the-hare">
+  <a class="card-art" href="stories/classic-the-lion-and-the-hare.html" aria-label="Classic The Lion And The Hare">
+    <span class="fallback" aria-hidden="true">🦁</span>
+    <img src="book/colorful-illustrations/classic-the-lion-and-the-hare/scene-01-cover.webp" alt="Classic The Lion And The Hare — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-lion-and-the-hare.html">Classic The Lion And The Hare</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-lion-and-the-hare.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Lion%20And%20The%20Hare%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-lion-and-the-hare.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the miser and the axe classic-the-miser-and-the-axe">
+  <a class="card-art" href="stories/classic-the-miser-and-the-axe.html" aria-label="Classic The Miser And The Axe">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-miser-and-the-axe/scene-01-cover.webp" alt="Classic The Miser And The Axe — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-miser-and-the-axe.html">Classic The Miser And The Axe</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-miser-and-the-axe.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Miser%20And%20The%20Axe%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-miser-and-the-axe.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -2935,68 +3013,159 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic the mouse and the bull classic-the-mouse-and-the-bull">
-  <a class="card-art" href="stories/classic-the-mouse-and-the-bull.html" aria-label="Classic The Mouse And The Bull">
-    <span class="fallback" aria-hidden="true">🐭</span>
-    <img src="book/colorful-illustrations/classic-the-mouse-and-the-bull/scene-01-cover.webp" alt="Classic The Mouse And The Bull — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-mouse-and-the-bull.html">Classic The Mouse And The Bull</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-mouse-and-the-bull.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Mouse%20And%20The%20Bull%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-mouse-and-the-bull.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic the velveteen rabbit classic-the-velveteen-rabbit">
-  <a class="card-art" href="stories/classic-the-velveteen-rabbit.html" aria-label="Classic The Velveteen Rabbit">
-    <span class="fallback" aria-hidden="true">🐰</span>
-    <img src="book/colorful-illustrations/classic-the-velveteen-rabbit/scene-01-cover.webp" alt="Classic The Velveteen Rabbit — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-velveteen-rabbit.html">Classic The Velveteen Rabbit</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-velveteen-rabbit.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Velveteen%20Rabbit%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-velveteen-rabbit.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="classic the wild swans classic-the-wild-swans">
-  <a class="card-art" href="stories/classic-the-wild-swans.html" aria-label="Classic The Wild Swans">
+<article class="story-card" data-search="classic the monkey and the spectacles classic-the-monkey-and-the-spectacles">
+  <a class="card-art" href="stories/classic-the-monkey-and-the-spectacles.html" aria-label="Classic The Monkey And The Spectacles">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-wild-swans/scene-01-cover.webp" alt="Classic The Wild Swans — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/classic-the-monkey-and-the-spectacles/scene-01-cover.webp" alt="Classic The Monkey And The Spectacles — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-wild-swans.html">Classic The Wild Swans</a></h3>
+    <h3><a href="stories/classic-the-monkey-and-the-spectacles.html">Classic The Monkey And The Spectacles</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-wild-swans.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Wild%20Swans%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-wild-swans.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-the-monkey-and-the-spectacles.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Monkey%20And%20The%20Spectacles%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-monkey-and-the-spectacles.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic the wise little girl classic-the-wise-little-girl">
-  <a class="card-art" href="stories/classic-the-wise-little-girl.html" aria-label="Classic The Wise Little Girl">
+<article class="story-card" data-search="classic the monkey king classic-the-monkey-king">
+  <a class="card-art" href="stories/classic-the-monkey-king.html" aria-label="Classic The Monkey King">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-wise-little-girl/scene-01-cover.webp" alt="Classic The Wise Little Girl — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/classic-the-monkey-king/scene-01-cover.webp" alt="Classic The Monkey King — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-wise-little-girl.html">Classic The Wise Little Girl</a></h3>
+    <h3><a href="stories/classic-the-monkey-king.html">Classic The Monkey King</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-wise-little-girl.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Wise%20Little%20Girl%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-wise-little-girl.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-the-monkey-king.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Monkey%20King%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-monkey-king.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
-<article class="story-card" data-search="classic the wolf and the lamb classic-the-wolf-and-the-lamb">
-  <a class="card-art" href="stories/classic-the-wolf-and-the-lamb.html" aria-label="Classic The Wolf And The Lamb">
-    <span class="fallback" aria-hidden="true">🐑</span>
-    <img src="book/colorful-illustrations/classic-the-wolf-and-the-lamb/scene-01-cover.webp" alt="Classic The Wolf And The Lamb — cover art" loading="lazy" onerror="this.style.display='none'">
+<article class="story-card" data-search="classic the musicians of bremen classic-the-musicians-of-bremen">
+  <a class="card-art" href="stories/classic-the-musicians-of-bremen.html" aria-label="Classic The Musicians Of Bremen">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-musicians-of-bremen/scene-01-cover.webp" alt="Classic The Musicians Of Bremen — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-wolf-and-the-lamb.html">Classic The Wolf And The Lamb</a></h3>
+    <h3><a href="stories/classic-the-musicians-of-bremen.html">Classic The Musicians Of Bremen</a></h3>
     <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-wolf-and-the-lamb.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Wolf%20And%20The%20Lamb%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-wolf-and-the-lamb.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-read" href="stories/classic-the-musicians-of-bremen.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Musicians%20Of%20Bremen%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-musicians-of-bremen.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the old man who made trees bloom classic-the-old-man-who-made-trees-bloom">
+  <a class="card-art" href="stories/classic-the-old-man-who-made-trees-bloom.html" aria-label="Classic The Old Man Who Made Trees Bloom">
+    <span class="fallback" aria-hidden="true">🌳</span>
+    <img src="book/colorful-illustrations/classic-the-old-man-who-made-trees-bloom/scene-01-cover.webp" alt="Classic The Old Man Who Made Trees Bloom — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-old-man-who-made-trees-bloom.html">Classic The Old Man Who Made Trees Bloom</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-old-man-who-made-trees-bloom.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Old%20Man%20Who%20Made%20Trees%20Bloom%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-old-man-who-made-trees-bloom.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the one inch boy classic-the-one-inch-boy">
+  <a class="card-art" href="stories/classic-the-one-inch-boy.html" aria-label="Classic The One Inch Boy">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-one-inch-boy/scene-01-cover.webp" alt="Classic The One Inch Boy — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-one-inch-boy.html">Classic The One Inch Boy</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-one-inch-boy.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20One%20Inch%20Boy%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-one-inch-boy.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the owl and the birds classic-the-owl-and-the-birds">
+  <a class="card-art" href="stories/classic-the-owl-and-the-birds.html" aria-label="Classic The Owl And The Birds">
+    <span class="fallback" aria-hidden="true">🦉</span>
+    <img src="book/colorful-illustrations/classic-the-owl-and-the-birds/scene-01-cover.webp" alt="Classic The Owl And The Birds — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-owl-and-the-birds.html">Classic The Owl And The Birds</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-owl-and-the-birds.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Owl%20And%20The%20Birds%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-owl-and-the-birds.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the owl and the grasshopper classic-the-owl-and-the-grasshopper">
+  <a class="card-art" href="stories/classic-the-owl-and-the-grasshopper.html" aria-label="Classic The Owl And The Grasshopper">
+    <span class="fallback" aria-hidden="true">🦉</span>
+    <img src="book/colorful-illustrations/classic-the-owl-and-the-grasshopper/scene-01-cover.webp" alt="Classic The Owl And The Grasshopper — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-owl-and-the-grasshopper.html">Classic The Owl And The Grasshopper</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-owl-and-the-grasshopper.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Owl%20And%20The%20Grasshopper%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-owl-and-the-grasshopper.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the parrot and the fig tree classic-the-parrot-and-the-fig-tree">
+  <a class="card-art" href="stories/classic-the-parrot-and-the-fig-tree.html" aria-label="Classic The Parrot And The Fig Tree">
+    <span class="fallback" aria-hidden="true">🌳</span>
+    <img src="book/colorful-illustrations/classic-the-parrot-and-the-fig-tree/scene-01-cover.webp" alt="Classic The Parrot And The Fig Tree — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-parrot-and-the-fig-tree.html">Classic The Parrot And The Fig Tree</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-parrot-and-the-fig-tree.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Parrot%20And%20The%20Fig%20Tree%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-parrot-and-the-fig-tree.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the shepherd and the lion classic-the-shepherd-and-the-lion">
+  <a class="card-art" href="stories/classic-the-shepherd-and-the-lion.html" aria-label="Classic The Shepherd And The Lion">
+    <span class="fallback" aria-hidden="true">🦁</span>
+    <img src="book/colorful-illustrations/classic-the-shepherd-and-the-lion/scene-01-cover.webp" alt="Classic The Shepherd And The Lion — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-shepherd-and-the-lion.html">Classic The Shepherd And The Lion</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-shepherd-and-the-lion.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Shepherd%20And%20The%20Lion%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-shepherd-and-the-lion.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the singing donkey classic-the-singing-donkey">
+  <a class="card-art" href="stories/classic-the-singing-donkey.html" aria-label="Classic The Singing Donkey">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-singing-donkey/scene-01-cover.webp" alt="Classic The Singing Donkey — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-singing-donkey.html">Classic The Singing Donkey</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-singing-donkey.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Singing%20Donkey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-singing-donkey.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the town musicians of bremen classic-the-town-musicians-of-bremen">
+  <a class="card-art" href="stories/classic-the-town-musicians-of-bremen.html" aria-label="Classic The Town Musicians Of Bremen">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-town-musicians-of-bremen/scene-01-cover.webp" alt="Classic The Town Musicians Of Bremen — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-town-musicians-of-bremen.html">Classic The Town Musicians Of Bremen</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-town-musicians-of-bremen.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Town%20Musicians%20Of%20Bremen%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-town-musicians-of-bremen.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="classic the wolf and the fox classic-the-wolf-and-the-fox">
+  <a class="card-art" href="stories/classic-the-wolf-and-the-fox.html" aria-label="Classic The Wolf And The Fox">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-wolf-and-the-fox/scene-01-cover.webp" alt="Classic The Wolf And The Fox — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-wolf-and-the-fox.html">Classic The Wolf And The Fox</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-wolf-and-the-fox.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Classic%20The%20Wolf%20And%20The%20Fox%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-wolf-and-the-fox.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -3093,15 +3262,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="cody the cricket and the sleepy serenade cody-the-cricket-and-the-sleepy-serenade">
-  <a class="card-art" href="stories/cody-the-cricket-and-the-sleepy-serenade.html" aria-label="Cody The Cricket And The Sleepy Serenade">
+  <a class="card-art" href="stories/cody-the-cricket-and-the-sleepy-serenade.html" aria-label="Cody the Cricket and the Sleepy Serenade">
     <span class="fallback" aria-hidden="true">😴</span>
-    <img src="book/colorful-illustrations/cody-the-cricket-and-the-sleepy-serenade/scene-01-cover.webp" alt="Cody The Cricket And The Sleepy Serenade — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/cody-the-cricket-and-the-sleepy-serenade/scene-01-cover.webp" alt="Cody the Cricket and the Sleepy Serenade — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/cody-the-cricket-and-the-sleepy-serenade.html">Cody The Cricket And The Sleepy Serenade</a></h3>
+    <h3><a href="stories/cody-the-cricket-and-the-sleepy-serenade.html">Cody the Cricket and the Sleepy Serenade</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/cody-the-cricket-and-the-sleepy-serenade.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Cody%20The%20Cricket%20And%20The%20Sleepy%20Serenade%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fcody-the-cricket-and-the-sleepy-serenade.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Cody%20the%20Cricket%20and%20the%20Sleepy%20Serenade%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fcody-the-cricket-and-the-sleepy-serenade.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -3214,15 +3383,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="dara the dormouse and the dreamy drum dara-the-dormouse-and-the-dreamy-drum">
-  <a class="card-art" href="stories/dara-the-dormouse-and-the-dreamy-drum.html" aria-label="Dara The Dormouse And The Dreamy Drum">
+  <a class="card-art" href="stories/dara-the-dormouse-and-the-dreamy-drum.html" aria-label="Dara the Dormouse and the Dreamy Drum">
     <span class="fallback" aria-hidden="true">🐭</span>
-    <img src="book/colorful-illustrations/dara-the-dormouse-and-the-dreamy-drum/scene-01-cover.webp" alt="Dara The Dormouse And The Dreamy Drum — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/dara-the-dormouse-and-the-dreamy-drum/scene-01-cover.webp" alt="Dara the Dormouse and the Dreamy Drum — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/dara-the-dormouse-and-the-dreamy-drum.html">Dara The Dormouse And The Dreamy Drum</a></h3>
+    <h3><a href="stories/dara-the-dormouse-and-the-dreamy-drum.html">Dara the Dormouse and the Dreamy Drum</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/dara-the-dormouse-and-the-dreamy-drum.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Dara%20The%20Dormouse%20And%20The%20Dreamy%20Drum%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fdara-the-dormouse-and-the-dreamy-drum.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Dara%20the%20Dormouse%20and%20the%20Dreamy%20Drum%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fdara-the-dormouse-and-the-dreamy-drum.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -3414,15 +3583,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="fia the fennec fox and the desert lullaby fia-the-fennec-fox-and-the-desert-lullaby">
-  <a class="card-art" href="stories/fia-the-fennec-fox-and-the-desert-lullaby.html" aria-label="Fia the Fennec Fox and the Desert Lullaby">
+  <a class="card-art" href="stories/fia-the-fennec-fox-and-the-desert-lullaby.html" aria-label="Fia The Fennec Fox And The Desert Lullaby">
     <span class="fallback" aria-hidden="true">🎵</span>
-    <img src="book/colorful-illustrations/fia-the-fennec-fox-and-the-desert-lullaby/scene-01-cover.webp" alt="Fia the Fennec Fox and the Desert Lullaby — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/fia-the-fennec-fox-and-the-desert-lullaby/scene-01-cover.webp" alt="Fia The Fennec Fox And The Desert Lullaby — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/fia-the-fennec-fox-and-the-desert-lullaby.html">Fia the Fennec Fox and the Desert Lullaby</a></h3>
+    <h3><a href="stories/fia-the-fennec-fox-and-the-desert-lullaby.html">Fia The Fennec Fox And The Desert Lullaby</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/fia-the-fennec-fox-and-the-desert-lullaby.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Fia%20the%20Fennec%20Fox%20and%20the%20Desert%20Lullaby%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Ffia-the-fennec-fox-and-the-desert-lullaby.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Fia%20The%20Fennec%20Fox%20And%20The%20Desert%20Lullaby%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Ffia-the-fennec-fox-and-the-desert-lullaby.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -3505,15 +3674,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="gino the gecko and the giggly moonlight gino-the-gecko-and-the-giggly-moonlight">
-  <a class="card-art" href="stories/gino-the-gecko-and-the-giggly-moonlight.html" aria-label="Gino the Gecko and the Giggly Moonlight">
+  <a class="card-art" href="stories/gino-the-gecko-and-the-giggly-moonlight.html" aria-label="Gino The Gecko And The Giggly Moonlight">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/gino-the-gecko-and-the-giggly-moonlight/scene-01-cover.webp" alt="Gino the Gecko and the Giggly Moonlight — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/gino-the-gecko-and-the-giggly-moonlight/scene-01-cover.webp" alt="Gino The Gecko And The Giggly Moonlight — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/gino-the-gecko-and-the-giggly-moonlight.html">Gino the Gecko and the Giggly Moonlight</a></h3>
+    <h3><a href="stories/gino-the-gecko-and-the-giggly-moonlight.html">Gino The Gecko And The Giggly Moonlight</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/gino-the-gecko-and-the-giggly-moonlight.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Gino%20the%20Gecko%20and%20the%20Giggly%20Moonlight%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fgino-the-gecko-and-the-giggly-moonlight.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Gino%20The%20Gecko%20And%20The%20Giggly%20Moonlight%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fgino-the-gecko-and-the-giggly-moonlight.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -3637,15 +3806,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="henry the hedgehog and the hushed garden henry-the-hedgehog-and-the-hushed-garden">
-  <a class="card-art" href="stories/henry-the-hedgehog-and-the-hushed-garden.html" aria-label="Henry The Hedgehog And The Hushed Garden">
+  <a class="card-art" href="stories/henry-the-hedgehog-and-the-hushed-garden.html" aria-label="Henry the Hedgehog and the Hushed Garden">
     <span class="fallback" aria-hidden="true">🌸</span>
-    <img src="book/colorful-illustrations/henry-the-hedgehog-and-the-hushed-garden/scene-01-cover.webp" alt="Henry The Hedgehog And The Hushed Garden — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/henry-the-hedgehog-and-the-hushed-garden/scene-01-cover.webp" alt="Henry the Hedgehog and the Hushed Garden — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/henry-the-hedgehog-and-the-hushed-garden.html">Henry The Hedgehog And The Hushed Garden</a></h3>
+    <h3><a href="stories/henry-the-hedgehog-and-the-hushed-garden.html">Henry the Hedgehog and the Hushed Garden</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/henry-the-hedgehog-and-the-hushed-garden.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Henry%20The%20Hedgehog%20And%20The%20Hushed%20Garden%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fhenry-the-hedgehog-and-the-hushed-garden.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Henry%20the%20Hedgehog%20and%20the%20Hushed%20Garden%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fhenry-the-hedgehog-and-the-hushed-garden.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -3928,15 +4097,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="ivy the inchworm and the ivy lantern ivy-the-inchworm-and-the-ivy-lantern">
-  <a class="card-art" href="stories/ivy-the-inchworm-and-the-ivy-lantern.html" aria-label="Ivy The Inchworm And The Ivy Lantern">
+  <a class="card-art" href="stories/ivy-the-inchworm-and-the-ivy-lantern.html" aria-label="Ivy the Inchworm and the Ivy Lantern">
     <span class="fallback" aria-hidden="true">🐜</span>
-    <img src="book/colorful-illustrations/ivy-the-inchworm-and-the-ivy-lantern/scene-01-cover.webp" alt="Ivy The Inchworm And The Ivy Lantern — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/ivy-the-inchworm-and-the-ivy-lantern/scene-01-cover.webp" alt="Ivy the Inchworm and the Ivy Lantern — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/ivy-the-inchworm-and-the-ivy-lantern.html">Ivy The Inchworm And The Ivy Lantern</a></h3>
+    <h3><a href="stories/ivy-the-inchworm-and-the-ivy-lantern.html">Ivy the Inchworm and the Ivy Lantern</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/ivy-the-inchworm-and-the-ivy-lantern.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Ivy%20The%20Inchworm%20And%20The%20Ivy%20Lantern%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fivy-the-inchworm-and-the-ivy-lantern.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Ivy%20the%20Inchworm%20and%20the%20Ivy%20Lantern%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fivy-the-inchworm-and-the-ivy-lantern.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -3950,6 +4119,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/jasper-the-jackrabbit-and-the-jumping-stars.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=Jasper%20the%20Jackrabbit%20and%20the%20Jumping%20Stars%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fjasper-the-jackrabbit-and-the-jumping-stars.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="jorinde and joringel classic-jorinde-and-joringel">
+  <a class="card-art" href="stories/classic-jorinde-and-joringel.html" aria-label="Jorinde and Joringel">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-jorinde-and-joringel/scene-01-cover.webp" alt="Jorinde and Joringel — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-jorinde-and-joringel.html">Jorinde and Joringel</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-jorinde-and-joringel.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Jorinde%20and%20Joringel%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-jorinde-and-joringel.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -4083,19 +4265,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/kiko-the-koala-and-the-kindness-tree.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=Kiko%20the%20Koala%20and%20the%20Kindness%20Tree%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fkiko-the-koala-and-the-kindness-tree.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="king thrushbeard classic-king-thrushbeard">
-  <a class="card-art" href="stories/classic-king-thrushbeard.html" aria-label="King Thrushbeard">
-    <span class="fallback" aria-hidden="true">🐻</span>
-    <img src="book/colorful-illustrations/classic-king-thrushbeard/scene-01-cover.webp" alt="King Thrushbeard — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-king-thrushbeard.html">King Thrushbeard</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-king-thrushbeard.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=King%20Thrushbeard%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-king-thrushbeard.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -4733,6 +4902,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="nasruddin and the coat classic-nasruddin-and-the-coat">
+  <a class="card-art" href="stories/classic-nasruddin-and-the-coat.html" aria-label="Nasruddin and the Coat">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-nasruddin-and-the-coat/scene-01-cover.webp" alt="Nasruddin and the Coat — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-nasruddin-and-the-coat.html">Nasruddin and the Coat</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-nasruddin-and-the-coat.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Nasruddin%20and%20the%20Coat%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-nasruddin-and-the-coat.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="nasruddin and the donkey classic-nasruddin-and-the-donkey">
   <a class="card-art" href="stories/classic-nasruddin-and-the-donkey.html" aria-label="Nasruddin and the Donkey">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -4980,19 +5162,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="nasruddin and the pot of honey classic-nasruddin-and-the-pot-of-honey">
-  <a class="card-art" href="stories/classic-nasruddin-and-the-pot-of-honey.html" aria-label="Nasruddin and the Pot of Honey">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-nasruddin-and-the-pot-of-honey/scene-01-cover.webp" alt="Nasruddin and the Pot of Honey — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-nasruddin-and-the-pot-of-honey.html">Nasruddin and the Pot of Honey</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-nasruddin-and-the-pot-of-honey.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Nasruddin%20and%20the%20Pot%20of%20Honey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-nasruddin-and-the-pot-of-honey.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="nasruddin and the pumpkin classic-nasruddin-and-the-pumpkin">
   <a class="card-art" href="stories/classic-nasruddin-and-the-pumpkin.html" aria-label="Nasruddin and the Pumpkin">
     <span class="fallback" aria-hidden="true">🎃</span>
@@ -5055,6 +5224,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-nasruddin-and-the-soup-smell.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=Nasruddin%20and%20the%20Smell%20of%20Soup%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-nasruddin-and-the-soup-smell.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="nasruddin and the soup classic-nasruddin-and-the-soup">
+  <a class="card-art" href="stories/classic-nasruddin-and-the-soup.html" aria-label="Nasruddin and the Soup">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-nasruddin-and-the-soup/scene-01-cover.webp" alt="Nasruddin and the Soup — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-nasruddin-and-the-soup.html">Nasruddin and the Soup</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-nasruddin-and-the-soup.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Nasruddin%20and%20the%20Soup%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-nasruddin-and-the-soup.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -5227,19 +5409,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="nasruddin plants a coin classic-nasruddin-plants-a-coin">
-  <a class="card-art" href="stories/classic-nasruddin-plants-a-coin.html" aria-label="Nasruddin Plants a Coin">
-    <span class="fallback" aria-hidden="true">🐜</span>
-    <img src="book/colorful-illustrations/classic-nasruddin-plants-a-coin/scene-01-cover.webp" alt="Nasruddin Plants a Coin — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-nasruddin-plants-a-coin.html">Nasruddin Plants a Coin</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-nasruddin-plants-a-coin.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Nasruddin%20Plants%20a%20Coin%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-nasruddin-plants-a-coin.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="nasruddin sells his house classic-nasruddin-sells-his-house">
   <a class="card-art" href="stories/classic-nasruddin-sells-his-house.html" aria-label="Nasruddin Sells His House">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -5384,15 +5553,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="noah the narwhal and the northern lights noah-the-narwhal-and-the-northern-lights">
-  <a class="card-art" href="stories/noah-the-narwhal-and-the-northern-lights.html" aria-label="Noah the Narwhal and the Northern Lights">
+  <a class="card-art" href="stories/noah-the-narwhal-and-the-northern-lights.html" aria-label="Noah The Narwhal And The Northern Lights">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/noah-the-narwhal-and-the-northern-lights/scene-01-cover.webp" alt="Noah the Narwhal and the Northern Lights — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/noah-the-narwhal-and-the-northern-lights/scene-01-cover.webp" alt="Noah The Narwhal And The Northern Lights — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/noah-the-narwhal-and-the-northern-lights.html">Noah the Narwhal and the Northern Lights</a></h3>
+    <h3><a href="stories/noah-the-narwhal-and-the-northern-lights.html">Noah The Narwhal And The Northern Lights</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/noah-the-narwhal-and-the-northern-lights.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Noah%20the%20Narwhal%20and%20the%20Northern%20Lights%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fnoah-the-narwhal-and-the-northern-lights.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Noah%20The%20Narwhal%20And%20The%20Northern%20Lights%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fnoah-the-narwhal-and-the-northern-lights.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -5620,15 +5789,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="oscar the otter and the opal moon oscar-the-otter-and-the-opal-moon">
-  <a class="card-art" href="stories/oscar-the-otter-and-the-opal-moon.html" aria-label="Oscar the Otter and the Opal Moon">
+  <a class="card-art" href="stories/oscar-the-otter-and-the-opal-moon.html" aria-label="Oscar The Otter And The Opal Moon">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/oscar-the-otter-and-the-opal-moon/scene-01-cover.webp" alt="Oscar the Otter and the Opal Moon — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/oscar-the-otter-and-the-opal-moon/scene-01-cover.webp" alt="Oscar The Otter And The Opal Moon — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/oscar-the-otter-and-the-opal-moon.html">Oscar the Otter and the Opal Moon</a></h3>
+    <h3><a href="stories/oscar-the-otter-and-the-opal-moon.html">Oscar The Otter And The Opal Moon</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/oscar-the-otter-and-the-opal-moon.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Oscar%20the%20Otter%20and%20the%20Opal%20Moon%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Foscar-the-otter-and-the-opal-moon.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Oscar%20The%20Otter%20And%20The%20Opal%20Moon%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Foscar-the-otter-and-the-opal-moon.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -5672,15 +5841,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="otto the octopus and the orchestra of the sea otto-the-octopus-and-the-orchestra-of-the-sea">
-  <a class="card-art" href="stories/otto-the-octopus-and-the-orchestra-of-the-sea.html" aria-label="Otto the Octopus and the Orchestra of the Sea">
+  <a class="card-art" href="stories/otto-the-octopus-and-the-orchestra-of-the-sea.html" aria-label="Otto The Octopus And The Orchestra Of The Sea">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/otto-the-octopus-and-the-orchestra-of-the-sea/scene-01-cover.webp" alt="Otto the Octopus and the Orchestra of the Sea — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/otto-the-octopus-and-the-orchestra-of-the-sea/scene-01-cover.webp" alt="Otto The Octopus And The Orchestra Of The Sea — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/otto-the-octopus-and-the-orchestra-of-the-sea.html">Otto the Octopus and the Orchestra of the Sea</a></h3>
+    <h3><a href="stories/otto-the-octopus-and-the-orchestra-of-the-sea.html">Otto The Octopus And The Orchestra Of The Sea</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/otto-the-octopus-and-the-orchestra-of-the-sea.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Otto%20the%20Octopus%20and%20the%20Orchestra%20of%20the%20Sea%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fotto-the-octopus-and-the-orchestra-of-the-sea.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Otto%20The%20Octopus%20And%20The%20Orchestra%20Of%20The%20Sea%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fotto-the-octopus-and-the-orchestra-of-the-sea.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -5698,15 +5867,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="pablo the penguin and the polar star pablo-the-penguin-and-the-polar-star">
-  <a class="card-art" href="stories/pablo-the-penguin-and-the-polar-star.html" aria-label="Pablo the Penguin and the Polar Star">
+  <a class="card-art" href="stories/pablo-the-penguin-and-the-polar-star.html" aria-label="Pablo The Penguin And The Polar Star">
     <span class="fallback" aria-hidden="true">⭐</span>
-    <img src="book/colorful-illustrations/pablo-the-penguin-and-the-polar-star/scene-01-cover.webp" alt="Pablo the Penguin and the Polar Star — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/pablo-the-penguin-and-the-polar-star/scene-01-cover.webp" alt="Pablo The Penguin And The Polar Star — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/pablo-the-penguin-and-the-polar-star.html">Pablo the Penguin and the Polar Star</a></h3>
+    <h3><a href="stories/pablo-the-penguin-and-the-polar-star.html">Pablo The Penguin And The Polar Star</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/pablo-the-penguin-and-the-polar-star.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Pablo%20the%20Penguin%20and%20the%20Polar%20Star%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fpablo-the-penguin-and-the-polar-star.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Pablo%20The%20Penguin%20And%20The%20Polar%20Star%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fpablo-the-penguin-and-the-polar-star.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -5829,15 +5998,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="piko the hedgehog and the humming hills piko-the-hedgehog-and-the-humming-hills">
-  <a class="card-art" href="stories/piko-the-hedgehog-and-the-humming-hills.html" aria-label="Piko The Hedgehog And The Humming Hills">
+  <a class="card-art" href="stories/piko-the-hedgehog-and-the-humming-hills.html" aria-label="Piko the Hedgehog and the Humming Hills">
     <span class="fallback" aria-hidden="true">🦔</span>
-    <img src="book/colorful-illustrations/piko-the-hedgehog-and-the-humming-hills/scene-01-cover.webp" alt="Piko The Hedgehog And The Humming Hills — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/piko-the-hedgehog-and-the-humming-hills/scene-01-cover.webp" alt="Piko the Hedgehog and the Humming Hills — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/piko-the-hedgehog-and-the-humming-hills.html">Piko The Hedgehog And The Humming Hills</a></h3>
+    <h3><a href="stories/piko-the-hedgehog-and-the-humming-hills.html">Piko the Hedgehog and the Humming Hills</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/piko-the-hedgehog-and-the-humming-hills.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Piko%20The%20Hedgehog%20And%20The%20Humming%20Hills%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fpiko-the-hedgehog-and-the-humming-hills.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Piko%20the%20Hedgehog%20and%20the%20Humming%20Hills%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fpiko-the-hedgehog-and-the-humming-hills.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -6715,19 +6884,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="tenali rama and the brinjal garden classic-tenali-rama-and-the-brinjal-garden">
-  <a class="card-art" href="stories/classic-tenali-rama-and-the-brinjal-garden.html" aria-label="Tenali Rama and the Brinjal Garden">
-    <span class="fallback" aria-hidden="true">🌸</span>
-    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-brinjal-garden/scene-01-cover.webp" alt="Tenali Rama and the Brinjal Garden — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-tenali-rama-and-the-brinjal-garden.html">Tenali Rama and the Brinjal Garden</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-brinjal-garden.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Tenali%20Rama%20and%20the%20Brinjal%20Garden%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-brinjal-garden.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="tenali rama and the brinjal thief classic-tenali-rama-and-the-brinjal-thief">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-brinjal-thief.html" aria-label="Tenali Rama and the Brinjal Thief">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -6793,19 +6949,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="tenali rama and the elephant classic-tenali-rama-and-the-elephant">
-  <a class="card-art" href="stories/classic-tenali-rama-and-the-elephant.html" aria-label="Tenali Rama and the Elephant">
-    <span class="fallback" aria-hidden="true">🐜</span>
-    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-elephant/scene-01-cover.webp" alt="Tenali Rama and the Elephant — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-tenali-rama-and-the-elephant.html">Tenali Rama and the Elephant</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-elephant.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Tenali%20Rama%20and%20the%20Elephant%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-elephant.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="tenali rama and the gold coins classic-tenali-rama-and-the-gold-coins">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-gold-coins.html" aria-label="Tenali Rama and the Gold Coins">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -6816,6 +6959,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-gold-coins.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=Tenali%20Rama%20and%20the%20Gold%20Coins%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-gold-coins.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="tenali rama and the golden mango classic-tenali-rama-and-the-golden-mango">
+  <a class="card-art" href="stories/classic-tenali-rama-and-the-golden-mango.html" aria-label="Tenali Rama and the Golden Mango">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-golden-mango/scene-01-cover.webp" alt="Tenali Rama and the Golden Mango — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-tenali-rama-and-the-golden-mango.html">Tenali Rama and the Golden Mango</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-golden-mango.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Tenali%20Rama%20and%20the%20Golden%20Mango%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-golden-mango.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -6894,19 +7050,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-magic-pot.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=Tenali%20Rama%20and%20the%20Magic%20Pot%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-magic-pot.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="tenali rama and the mango thief classic-tenali-rama-and-the-mango-thief">
-  <a class="card-art" href="stories/classic-tenali-rama-and-the-mango-thief.html" aria-label="Tenali Rama and the Mango Thief">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-mango-thief/scene-01-cover.webp" alt="Tenali Rama and the Mango Thief — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-tenali-rama-and-the-mango-thief.html">Tenali Rama and the Mango Thief</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-mango-thief.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Tenali%20Rama%20and%20the%20Mango%20Thief%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-mango-thief.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -7001,19 +7144,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="tenali rama and the royal astrologer classic-tenali-rama-and-the-royal-astrologer">
-  <a class="card-art" href="stories/classic-tenali-rama-and-the-royal-astrologer.html" aria-label="Tenali Rama and the Royal Astrologer">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-royal-astrologer/scene-01-cover.webp" alt="Tenali Rama and the Royal Astrologer — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-tenali-rama-and-the-royal-astrologer.html">Tenali Rama and the Royal Astrologer</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-royal-astrologer.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Tenali%20Rama%20and%20the%20Royal%20Astrologer%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-royal-astrologer.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="tenali rama and the seed classic-tenali-rama-and-the-seed">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-seed.html" aria-label="Tenali Rama and the Seed">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -7037,19 +7167,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-shadow.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=Tenali%20Rama%20and%20the%20Shadow%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-shadow.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="tenali rama and the silver coins classic-tenali-rama-and-the-silver-coins">
-  <a class="card-art" href="stories/classic-tenali-rama-and-the-silver-coins.html" aria-label="Tenali Rama and the Silver Coins">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-silver-coins/scene-01-cover.webp" alt="Tenali Rama and the Silver Coins — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-tenali-rama-and-the-silver-coins.html">Tenali Rama and the Silver Coins</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-silver-coins.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Tenali%20Rama%20and%20the%20Silver%20Coins%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-silver-coins.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -7131,19 +7248,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="tenali rama and the umbrella classic-tenali-rama-and-the-umbrella">
-  <a class="card-art" href="stories/classic-tenali-rama-and-the-umbrella.html" aria-label="Tenali Rama and the Umbrella">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-tenali-rama-and-the-umbrella/scene-01-cover.webp" alt="Tenali Rama and the Umbrella — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-tenali-rama-and-the-umbrella.html">Tenali Rama and the Umbrella</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-tenali-rama-and-the-umbrella.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Tenali%20Rama%20and%20the%20Umbrella%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-tenali-rama-and-the-umbrella.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="tenali rama and the well classic-tenali-rama-and-the-well">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-well.html" aria-label="Tenali Rama and the Well">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -7208,19 +7312,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-ass-and-his-shadow.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Ass%20and%20His%20Shadow%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-ass-and-his-shadow.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the ass and the grasshopper classic-the-ass-and-the-grasshopper">
-  <a class="card-art" href="stories/classic-the-ass-and-the-grasshopper.html" aria-label="The Ass and the Grasshopper">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-ass-and-the-grasshopper/scene-01-cover.webp" alt="The Ass and the Grasshopper — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-ass-and-the-grasshopper.html">The Ass and the Grasshopper</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-ass-and-the-grasshopper.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Ass%20and%20the%20Grasshopper%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-ass-and-the-grasshopper.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -7365,6 +7456,19 @@ title: The Big Bedtime Storybook
       <a class="btn btn-read" href="stories/the-blanket-fort.html">📖 Read</a>
       <a class="btn btn-pdf" href="book/stories/the-blanket-fort.pdf">📕 PDF</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Blanket%20Fort%20of%20Whispers%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fthe-blanket-fort.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the blue bird of happiness classic-the-blue-bird-of-happiness">
+  <a class="card-art" href="stories/classic-the-blue-bird-of-happiness.html" aria-label="The Blue Bird of Happiness">
+    <span class="fallback" aria-hidden="true">🐦</span>
+    <img src="book/colorful-illustrations/classic-the-blue-bird-of-happiness/scene-01-cover.webp" alt="The Blue Bird of Happiness — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-blue-bird-of-happiness.html">The Blue Bird of Happiness</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-blue-bird-of-happiness.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Blue%20Bird%20of%20Happiness%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-blue-bird-of-happiness.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -7590,6 +7694,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="the bull who won the bet classic-the-bull-who-won-the-bet">
+  <a class="card-art" href="stories/classic-the-bull-who-won-the-bet.html" aria-label="The Bull Who Won the Bet">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-bull-who-won-the-bet/scene-01-cover.webp" alt="The Bull Who Won the Bet — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-bull-who-won-the-bet.html">The Bull Who Won the Bet</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-bull-who-won-the-bet.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Bull%20Who%20Won%20the%20Bet%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-bull-who-won-the-bet.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="the button balloon ride the-button-balloon-ride">
   <a class="card-art" href="stories/the-button-balloon-ride.html" aria-label="The Button Balloon Ride">
     <span class="fallback" aria-hidden="true">🎈</span>
@@ -7653,6 +7770,32 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-cat-and-the-partridge.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Cat%20and%20the%20Partridge%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-cat-and-the-partridge.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the cat and the rat classic-the-cat-and-the-rat">
+  <a class="card-art" href="stories/classic-the-cat-and-the-rat.html" aria-label="The Cat and the Rat">
+    <span class="fallback" aria-hidden="true">🐱</span>
+    <img src="book/colorful-illustrations/classic-the-cat-and-the-rat/scene-01-cover.webp" alt="The Cat and the Rat — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-cat-and-the-rat.html">The Cat and the Rat</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-cat-and-the-rat.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Cat%20and%20the%20Rat%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-cat-and-the-rat.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the cat that walked by himself classic-the-cat-that-walked-by-himself">
+  <a class="card-art" href="stories/classic-the-cat-that-walked-by-himself.html" aria-label="The Cat That Walked by Himself">
+    <span class="fallback" aria-hidden="true">🐱</span>
+    <img src="book/colorful-illustrations/classic-the-cat-that-walked-by-himself/scene-01-cover.webp" alt="The Cat That Walked by Himself — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-cat-that-walked-by-himself.html">The Cat That Walked by Himself</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-cat-that-walked-by-himself.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Cat%20That%20Walked%20by%20Himself%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-cat-that-walked-by-himself.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -7828,19 +7971,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the crow and the swan classic-the-crow-and-the-swan">
-  <a class="card-art" href="stories/classic-the-crow-and-the-swan.html" aria-label="The Crow and the Swan">
-    <span class="fallback" aria-hidden="true">🐦</span>
-    <img src="book/colorful-illustrations/classic-the-crow-and-the-swan/scene-01-cover.webp" alt="The Crow and the Swan — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-crow-and-the-swan.html">The Crow and the Swan</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-crow-and-the-swan.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Crow%20and%20the%20Swan%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-crow-and-the-swan.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the crows and the cobra classic-the-crows-and-the-cobra">
   <a class="card-art" href="stories/classic-the-crows-and-the-cobra.html" aria-label="The Crows and the Cobra">
     <span class="fallback" aria-hidden="true">🐦</span>
@@ -7906,6 +8036,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="the dancing peacock classic-the-dancing-peacock">
+  <a class="card-art" href="stories/classic-the-dancing-peacock.html" aria-label="The Dancing Peacock">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-dancing-peacock/scene-01-cover.webp" alt="The Dancing Peacock — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-dancing-peacock.html">The Dancing Peacock</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-dancing-peacock.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Dancing%20Peacock%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-dancing-peacock.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="the darning needle classic-the-darning-needle">
   <a class="card-art" href="stories/classic-the-darning-needle.html" aria-label="The Darning Needle">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -7942,6 +8085,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-deer-and-the-hunter.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Deer%20and%20the%20Hunter%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-deer-and-the-hunter.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the deer king classic-the-deer-king">
+  <a class="card-art" href="stories/classic-the-deer-king.html" aria-label="The Deer King">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-deer-king/scene-01-cover.webp" alt="The Deer King — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-deer-king.html">The Deer King</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-deer-king.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Deer%20King%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-deer-king.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -8273,6 +8429,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="the eagle and the jackdaw classic-the-eagle-and-the-jackdaw">
+  <a class="card-art" href="stories/classic-the-eagle-and-the-jackdaw.html" aria-label="The Eagle and the Jackdaw">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-eagle-and-the-jackdaw/scene-01-cover.webp" alt="The Eagle and the Jackdaw — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-eagle-and-the-jackdaw.html">The Eagle and the Jackdaw</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-eagle-and-the-jackdaw.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Eagle%20and%20the%20Jackdaw%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-eagle-and-the-jackdaw.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="the elder tree mother classic-the-elder-tree-mother">
   <a class="card-art" href="stories/classic-the-elder-tree-mother.html" aria-label="The Elder Tree Mother">
     <span class="fallback" aria-hidden="true">🌳</span>
@@ -8351,19 +8520,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the elephant and the mouse classic-the-elephant-and-the-mouse">
-  <a class="card-art" href="stories/classic-the-elephant-and-the-mouse.html" aria-label="The Elephant and the Mouse">
-    <span class="fallback" aria-hidden="true">🐜</span>
-    <img src="book/colorful-illustrations/classic-the-elephant-and-the-mouse/scene-01-cover.webp" alt="The Elephant and the Mouse — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-elephant-and-the-mouse.html">The Elephant and the Mouse</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-elephant-and-the-mouse.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Elephant%20and%20the%20Mouse%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-elephant-and-the-mouse.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the elephant and the sparrow classic-the-elephant-and-the-sparrow">
   <a class="card-art" href="stories/classic-the-elephant-and-the-sparrow.html" aria-label="The Elephant and the Sparrow">
     <span class="fallback" aria-hidden="true">🐜</span>
@@ -8387,6 +8543,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-elephant-and-the-tailor.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Elephant%20and%20the%20Tailor%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-elephant-and-the-tailor.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the elephant&#x27;s child classic-the-elephants-child">
+  <a class="card-art" href="stories/classic-the-elephants-child.html" aria-label="The Elephant&#x27;s Child">
+    <span class="fallback" aria-hidden="true">🐜</span>
+    <img src="book/colorful-illustrations/classic-the-elephants-child/scene-01-cover.webp" alt="The Elephant&#x27;s Child — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-elephants-child.html">The Elephant&#x27;s Child</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-elephants-child.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Elephant%27s%20Child%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-elephants-child.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -8429,19 +8598,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the farmer and his sons classic-the-farmer-and-his-sons">
-  <a class="card-art" href="stories/classic-the-farmer-and-his-sons.html" aria-label="The Farmer and His Sons">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-farmer-and-his-sons/scene-01-cover.webp" alt="The Farmer and His Sons — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-farmer-and-his-sons.html">The Farmer and His Sons</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-farmer-and-his-sons.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Farmer%20and%20His%20Sons%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-farmer-and-his-sons.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the farmer and the stork classic-the-farmer-and-the-stork">
   <a class="card-art" href="stories/classic-the-farmer-and-the-stork.html" aria-label="The Farmer and the Stork">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -8465,6 +8621,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-fir-tree.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Fir%20Tree%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-fir-tree.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the fir tree and the bramble classic-the-fir-tree-and-the-bramble">
+  <a class="card-art" href="stories/classic-the-fir-tree-and-the-bramble.html" aria-label="The Fir Tree and the Bramble">
+    <span class="fallback" aria-hidden="true">🌳</span>
+    <img src="book/colorful-illustrations/classic-the-fir-tree-and-the-bramble/scene-01-cover.webp" alt="The Fir Tree and the Bramble — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-fir-tree-and-the-bramble.html">The Fir Tree and the Bramble</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-fir-tree-and-the-bramble.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Fir%20Tree%20and%20the%20Bramble%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-fir-tree-and-the-bramble.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -8532,6 +8701,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-fisherman-and-the-fish.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Fisherman%20and%20the%20Fish%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-fisherman-and-the-fish.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the fisherman and the genie classic-the-fisherman-and-the-genie">
+  <a class="card-art" href="stories/classic-the-fisherman-and-the-genie.html" aria-label="The Fisherman and the Genie">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-fisherman-and-the-genie/scene-01-cover.webp" alt="The Fisherman and the Genie — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-fisherman-and-the-genie.html">The Fisherman and the Genie</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-fisherman-and-the-genie.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Fisherman%20and%20the%20Genie%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-fisherman-and-the-genie.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -8613,32 +8795,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the four treasure seekers classic-the-four-treasure-seekers">
-  <a class="card-art" href="stories/classic-the-four-treasure-seekers.html" aria-label="The Four Treasure Seekers">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-four-treasure-seekers/scene-01-cover.webp" alt="The Four Treasure Seekers — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-four-treasure-seekers.html">The Four Treasure Seekers</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-four-treasure-seekers.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Four%20Treasure%20Seekers%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-four-treasure-seekers.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the fox and the cat classic-the-fox-and-the-cat">
-  <a class="card-art" href="stories/classic-the-fox-and-the-cat.html" aria-label="The Fox and the Cat">
-    <span class="fallback" aria-hidden="true">🐱</span>
-    <img src="book/colorful-illustrations/classic-the-fox-and-the-cat/scene-01-cover.webp" alt="The Fox and the Cat — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-fox-and-the-cat.html">The Fox and the Cat</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-fox-and-the-cat.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Fox%20and%20the%20Cat%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-fox-and-the-cat.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the fox and the crane classic-the-fox-and-the-crane">
   <a class="card-art" href="stories/classic-the-fox-and-the-crane.html" aria-label="The Fox and the Crane">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -8714,19 +8870,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-frog-and-the-ox.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Frog%20and%20the%20Ox%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-frog-and-the-ox.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the frog and the snake classic-the-frog-and-the-snake">
-  <a class="card-art" href="stories/classic-the-frog-and-the-snake.html" aria-label="The Frog and the Snake">
-    <span class="fallback" aria-hidden="true">🐸</span>
-    <img src="book/colorful-illustrations/classic-the-frog-and-the-snake/scene-01-cover.webp" alt="The Frog and the Snake — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-frog-and-the-snake.html">The Frog and the Snake</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-frog-and-the-snake.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Frog%20and%20the%20Snake%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-frog-and-the-snake.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -8860,32 +9003,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the goblin and the grocer classic-the-goblin-and-the-grocer">
-  <a class="card-art" href="stories/classic-the-goblin-and-the-grocer.html" aria-label="The Goblin and the Grocer">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-goblin-and-the-grocer/scene-01-cover.webp" alt="The Goblin and the Grocer — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-goblin-and-the-grocer.html">The Goblin and the Grocer</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-goblin-and-the-grocer.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Goblin%20and%20the%20Grocer%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-goblin-and-the-grocer.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the gold-giving cobra classic-the-gold-giving-cobra">
-  <a class="card-art" href="stories/classic-the-gold-giving-cobra.html" aria-label="The Gold-Giving Cobra">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-gold-giving-cobra/scene-01-cover.webp" alt="The Gold-Giving Cobra — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-gold-giving-cobra.html">The Gold-Giving Cobra</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-gold-giving-cobra.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Gold-Giving%20Cobra%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-gold-giving-cobra.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the golden apples classic-the-golden-apples">
   <a class="card-art" href="stories/classic-the-golden-apples.html" aria-label="The Golden Apples">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -8925,6 +9042,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="the golden goose and the greedy family classic-the-golden-goose-and-the-greedy-family">
+  <a class="card-art" href="stories/classic-the-golden-goose-and-the-greedy-family.html" aria-label="The Golden Goose and the Greedy Family">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-golden-goose-and-the-greedy-family/scene-01-cover.webp" alt="The Golden Goose and the Greedy Family — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-golden-goose-and-the-greedy-family.html">The Golden Goose and the Greedy Family</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-golden-goose-and-the-greedy-family.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Golden%20Goose%20and%20the%20Greedy%20Family%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-golden-goose-and-the-greedy-family.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="the golden key classic-the-golden-key">
   <a class="card-art" href="stories/classic-the-golden-key.html" aria-label="The Golden Key">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -8935,19 +9065,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-golden-key.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Golden%20Key%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-golden-key.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the golden peacock classic-the-golden-peacock">
-  <a class="card-art" href="stories/classic-the-golden-peacock.html" aria-label="The Golden Peacock">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-golden-peacock/scene-01-cover.webp" alt="The Golden Peacock — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-golden-peacock.html">The Golden Peacock</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-golden-peacock.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Golden%20Peacock%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-golden-peacock.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -9001,32 +9118,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-goose-girl.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Goose%20Girl%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-goose-girl.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the goose with the golden eggs classic-the-goose-with-the-golden-eggs">
-  <a class="card-art" href="stories/classic-the-goose-with-the-golden-eggs.html" aria-label="The Goose with the Golden Eggs">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-goose-with-the-golden-eggs/scene-01-cover.webp" alt="The Goose with the Golden Eggs — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-goose-with-the-golden-eggs.html">The Goose with the Golden Eggs</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-goose-with-the-golden-eggs.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Goose%20with%20the%20Golden%20Eggs%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-goose-with-the-golden-eggs.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the grasshopper and the owl classic-the-grasshopper-and-the-owl">
-  <a class="card-art" href="stories/classic-the-grasshopper-and-the-owl.html" aria-label="The Grasshopper and the Owl">
-    <span class="fallback" aria-hidden="true">🦉</span>
-    <img src="book/colorful-illustrations/classic-the-grasshopper-and-the-owl/scene-01-cover.webp" alt="The Grasshopper and the Owl — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-grasshopper-and-the-owl.html">The Grasshopper and the Owl</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-grasshopper-and-the-owl.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Grasshopper%20and%20the%20Owl%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-grasshopper-and-the-owl.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -9212,6 +9303,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="the horse and the donkey classic-the-horse-and-the-donkey">
+  <a class="card-art" href="stories/classic-the-horse-and-the-donkey.html" aria-label="The Horse and the Donkey">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-horse-and-the-donkey/scene-01-cover.webp" alt="The Horse and the Donkey — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-horse-and-the-donkey.html">The Horse and the Donkey</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-horse-and-the-donkey.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Horse%20and%20the%20Donkey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-horse-and-the-donkey.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="the horse and the stag classic-the-horse-and-the-stag">
   <a class="card-art" href="stories/classic-the-horse-and-the-stag.html" aria-label="The Horse and the Stag">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -9235,6 +9339,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-hound-and-the-hare.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Hound%20and%20the%20Hare%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-hound-and-the-hare.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the house that jack built classic-the-house-that-jack-built">
+  <a class="card-art" href="stories/classic-the-house-that-jack-built.html" aria-label="The House That Jack Built">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-house-that-jack-built/scene-01-cover.webp" alt="The House That Jack Built — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-house-that-jack-built.html">The House That Jack Built</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-house-that-jack-built.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20House%20That%20Jack%20Built%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-house-that-jack-built.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -9300,19 +9417,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-jackal-and-the-elephant.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Jackal%20and%20the%20Elephant%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-jackal-and-the-elephant.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the jackal and the lion&#x27;s cave classic-the-jackal-and-the-lions-cave">
-  <a class="card-art" href="stories/classic-the-jackal-and-the-lions-cave.html" aria-label="The Jackal and the Lion&#x27;s Cave">
-    <span class="fallback" aria-hidden="true">🦁</span>
-    <img src="book/colorful-illustrations/classic-the-jackal-and-the-lions-cave/scene-01-cover.webp" alt="The Jackal and the Lion&#x27;s Cave — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-jackal-and-the-lions-cave.html">The Jackal and the Lion&#x27;s Cave</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-jackal-and-the-lions-cave.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Jackal%20and%20the%20Lion%27s%20Cave%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-jackal-and-the-lions-cave.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -9461,32 +9565,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the lion and the dolphin classic-the-lion-and-the-dolphin">
-  <a class="card-art" href="stories/classic-the-lion-and-the-dolphin.html" aria-label="The Lion and the Dolphin">
-    <span class="fallback" aria-hidden="true">🦁</span>
-    <img src="book/colorful-illustrations/classic-the-lion-and-the-dolphin/scene-01-cover.webp" alt="The Lion and the Dolphin — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-lion-and-the-dolphin.html">The Lion and the Dolphin</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-lion-and-the-dolphin.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Lion%20and%20the%20Dolphin%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-lion-and-the-dolphin.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the lion and the hare classic-the-lion-and-the-hare">
-  <a class="card-art" href="stories/classic-the-lion-and-the-hare.html" aria-label="The Lion and the Hare">
-    <span class="fallback" aria-hidden="true">🦁</span>
-    <img src="book/colorful-illustrations/classic-the-lion-and-the-hare/scene-01-cover.webp" alt="The Lion and the Hare — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-lion-and-the-hare.html">The Lion and the Hare</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-lion-and-the-hare.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Lion%20and%20the%20Hare%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-lion-and-the-hare.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the lion and the jackal classic-the-lion-and-the-jackal">
   <a class="card-art" href="stories/classic-the-lion-and-the-jackal.html" aria-label="The Lion and the Jackal">
     <span class="fallback" aria-hidden="true">🦁</span>
@@ -9524,6 +9602,19 @@ title: The Big Bedtime Storybook
       <a class="btn btn-read" href="stories/the-little-blue-train.html">📖 Read</a>
       <a class="btn btn-pdf" href="book/stories/the-little-blue-train.pdf">📕 PDF</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Little%20Blue%20Train%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fthe-little-blue-train.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the little half-chick classic-the-little-half-chick">
+  <a class="card-art" href="stories/classic-the-little-half-chick.html" aria-label="The Little Half-Chick">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-little-half-chick/scene-01-cover.webp" alt="The Little Half-Chick — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-little-half-chick.html">The Little Half-Chick</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-little-half-chick.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Little%20Half-Chick%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-little-half-chick.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -9685,19 +9776,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the miser and the axe classic-the-miser-and-the-axe">
-  <a class="card-art" href="stories/classic-the-miser-and-the-axe.html" aria-label="The Miser and the Axe">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-miser-and-the-axe/scene-01-cover.webp" alt="The Miser and the Axe — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-miser-and-the-axe.html">The Miser and the Axe</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-miser-and-the-axe.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Miser%20and%20the%20Axe%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-miser-and-the-axe.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the monkey and the dolphin classic-the-monkey-and-the-dolphin">
   <a class="card-art" href="stories/classic-the-monkey-and-the-dolphin.html" aria-label="The Monkey and the Dolphin">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -9750,6 +9828,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="the monkey and the log classic-the-monkey-and-the-log">
+  <a class="card-art" href="stories/classic-the-monkey-and-the-log.html" aria-label="The Monkey and the Log">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-monkey-and-the-log/scene-01-cover.webp" alt="The Monkey and the Log — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-monkey-and-the-log.html">The Monkey and the Log</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-monkey-and-the-log.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Monkey%20and%20the%20Log%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-monkey-and-the-log.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="the monkey and the ogre classic-the-monkey-and-the-ogre">
   <a class="card-art" href="stories/classic-the-monkey-and-the-ogre.html" aria-label="The Monkey and the Ogre">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -9776,19 +9867,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the monkey and the spectacles classic-the-monkey-and-the-spectacles">
-  <a class="card-art" href="stories/classic-the-monkey-and-the-spectacles.html" aria-label="The Monkey and the Spectacles">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-monkey-and-the-spectacles/scene-01-cover.webp" alt="The Monkey and the Spectacles — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-monkey-and-the-spectacles.html">The Monkey and the Spectacles</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-monkey-and-the-spectacles.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Monkey%20and%20the%20Spectacles%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-monkey-and-the-spectacles.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the monkey and the turtle classic-the-monkey-and-the-turtle">
   <a class="card-art" href="stories/classic-the-monkey-and-the-turtle.html" aria-label="The Monkey and the Turtle">
     <span class="fallback" aria-hidden="true">🐢</span>
@@ -9799,19 +9877,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-monkey-and-the-turtle.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Monkey%20and%20the%20Turtle%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-monkey-and-the-turtle.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the monkey king classic-the-monkey-king">
-  <a class="card-art" href="stories/classic-the-monkey-king.html" aria-label="The Monkey King">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-monkey-king/scene-01-cover.webp" alt="The Monkey King — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-monkey-king.html">The Monkey King</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-monkey-king.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Monkey%20King%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-monkey-king.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -9907,6 +9972,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="the mouse and the bull classic-the-mouse-and-the-bull">
+  <a class="card-art" href="stories/classic-the-mouse-and-the-bull.html" aria-label="The Mouse and the Bull">
+    <span class="fallback" aria-hidden="true">🐭</span>
+    <img src="book/colorful-illustrations/classic-the-mouse-and-the-bull/scene-01-cover.webp" alt="The Mouse and the Bull — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-mouse-and-the-bull.html">The Mouse and the Bull</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-mouse-and-the-bull.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Mouse%20and%20the%20Bull%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-mouse-and-the-bull.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="the mouse and the cat classic-the-mouse-and-the-cat">
   <a class="card-art" href="stories/classic-the-mouse-and-the-cat.html" aria-label="The Mouse and the Cat">
     <span class="fallback" aria-hidden="true">🐱</span>
@@ -9969,19 +10047,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-mouse-maiden.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Mouse%20Maiden%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-mouse-maiden.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the musicians of bremen classic-the-musicians-of-bremen">
-  <a class="card-art" href="stories/classic-the-musicians-of-bremen.html" aria-label="The Musicians of Bremen">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-musicians-of-bremen/scene-01-cover.webp" alt="The Musicians of Bremen — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-musicians-of-bremen.html">The Musicians of Bremen</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-musicians-of-bremen.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Musicians%20of%20Bremen%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-musicians-of-bremen.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -10066,19 +10131,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the old man who made the trees bloom classic-the-old-man-who-made-trees-bloom">
-  <a class="card-art" href="stories/classic-the-old-man-who-made-trees-bloom.html" aria-label="The Old Man Who Made the Trees Bloom">
-    <span class="fallback" aria-hidden="true">🌳</span>
-    <img src="book/colorful-illustrations/classic-the-old-man-who-made-trees-bloom/scene-01-cover.webp" alt="The Old Man Who Made the Trees Bloom — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-old-man-who-made-trees-bloom.html">The Old Man Who Made the Trees Bloom</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-old-man-who-made-trees-bloom.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Old%20Man%20Who%20Made%20the%20Trees%20Bloom%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-old-man-who-made-trees-bloom.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the old man with a wen classic-the-old-man-with-a-wen">
   <a class="card-art" href="stories/classic-the-old-man-with-a-wen.html" aria-label="The Old Man with a Wen">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -10157,32 +10209,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the one-inch boy classic-the-one-inch-boy">
-  <a class="card-art" href="stories/classic-the-one-inch-boy.html" aria-label="The One-Inch Boy">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-one-inch-boy/scene-01-cover.webp" alt="The One-Inch Boy — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-one-inch-boy.html">The One-Inch Boy</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-one-inch-boy.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20One-Inch%20Boy%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-one-inch-boy.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the owl and the birds classic-the-owl-and-the-birds">
-  <a class="card-art" href="stories/classic-the-owl-and-the-birds.html" aria-label="The Owl and the Birds">
-    <span class="fallback" aria-hidden="true">🦉</span>
-    <img src="book/colorful-illustrations/classic-the-owl-and-the-birds/scene-01-cover.webp" alt="The Owl and the Birds — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-owl-and-the-birds.html">The Owl and the Birds</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-owl-and-the-birds.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Owl%20and%20the%20Birds%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-owl-and-the-birds.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the owl and the crows classic-the-owl-and-the-crows">
   <a class="card-art" href="stories/classic-the-owl-and-the-crows.html" aria-label="The Owl and the Crows">
     <span class="fallback" aria-hidden="true">🦉</span>
@@ -10193,19 +10219,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-owl-and-the-crows.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Owl%20and%20the%20Crows%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-owl-and-the-crows.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the owl and the grasshopper classic-the-owl-and-the-grasshopper">
-  <a class="card-art" href="stories/classic-the-owl-and-the-grasshopper.html" aria-label="The Owl and the Grasshopper">
-    <span class="fallback" aria-hidden="true">🦉</span>
-    <img src="book/colorful-illustrations/classic-the-owl-and-the-grasshopper/scene-01-cover.webp" alt="The Owl and the Grasshopper — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-owl-and-the-grasshopper.html">The Owl and the Grasshopper</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-owl-and-the-grasshopper.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Owl%20and%20the%20Grasshopper%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-owl-and-the-grasshopper.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -10234,19 +10247,6 @@ title: The Big Bedtime Storybook
       <a class="btn btn-read" href="stories/the-paper-boat-voyage.html">📖 Read</a>
       <a class="btn btn-pdf" href="book/stories/the-paper-boat-voyage.pdf">📕 PDF</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Paper%20Boat%20Voyage%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fthe-paper-boat-voyage.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the parrot and the fig tree classic-the-parrot-and-the-fig-tree">
-  <a class="card-art" href="stories/classic-the-parrot-and-the-fig-tree.html" aria-label="The Parrot and the Fig Tree">
-    <span class="fallback" aria-hidden="true">🌳</span>
-    <img src="book/colorful-illustrations/classic-the-parrot-and-the-fig-tree/scene-01-cover.webp" alt="The Parrot and the Fig Tree — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-parrot-and-the-fig-tree.html">The Parrot and the Fig Tree</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-parrot-and-the-fig-tree.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Parrot%20and%20the%20Fig%20Tree%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-parrot-and-the-fig-tree.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -10734,19 +10734,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the shepherd and the lion classic-the-shepherd-and-the-lion">
-  <a class="card-art" href="stories/classic-the-shepherd-and-the-lion.html" aria-label="The Shepherd and the Lion">
-    <span class="fallback" aria-hidden="true">🦁</span>
-    <img src="book/colorful-illustrations/classic-the-shepherd-and-the-lion/scene-01-cover.webp" alt="The Shepherd and the Lion — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-shepherd-and-the-lion.html">The Shepherd and the Lion</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-shepherd-and-the-lion.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Shepherd%20and%20the%20Lion%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-shepherd-and-the-lion.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the shepherd and the sea classic-the-shepherd-and-the-sea">
   <a class="card-art" href="stories/classic-the-shepherd-and-the-sea.html" aria-label="The Shepherd and the Sea">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -10783,19 +10770,6 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-shoemaker-and-the-elves.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Shoemaker%20and%20the%20Elves%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-shoemaker-and-the-elves.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
-<article class="story-card" data-search="the singing donkey classic-the-singing-donkey">
-  <a class="card-art" href="stories/classic-the-singing-donkey.html" aria-label="The Singing Donkey">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-singing-donkey/scene-01-cover.webp" alt="The Singing Donkey — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-singing-donkey.html">The Singing Donkey</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-singing-donkey.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Singing%20Donkey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-singing-donkey.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -11414,19 +11388,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the town musicians of bremen classic-the-town-musicians-of-bremen">
-  <a class="card-art" href="stories/classic-the-town-musicians-of-bremen.html" aria-label="The Town Musicians of Bremen">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-town-musicians-of-bremen/scene-01-cover.webp" alt="The Town Musicians of Bremen — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-town-musicians-of-bremen.html">The Town Musicians of Bremen</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-town-musicians-of-bremen.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Town%20Musicians%20of%20Bremen%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-town-musicians-of-bremen.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the traveller and the bear classic-the-traveller-and-the-bear">
   <a class="card-art" href="stories/classic-the-traveller-and-the-bear.html" aria-label="The Traveller and the Bear">
     <span class="fallback" aria-hidden="true">🐻</span>
@@ -11570,6 +11531,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="the velveteen rabbit classic-the-velveteen-rabbit">
+  <a class="card-art" href="stories/classic-the-velveteen-rabbit.html" aria-label="The Velveteen Rabbit">
+    <span class="fallback" aria-hidden="true">🐰</span>
+    <img src="book/colorful-illustrations/classic-the-velveteen-rabbit/scene-01-cover.webp" alt="The Velveteen Rabbit — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-velveteen-rabbit.html">The Velveteen Rabbit</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-velveteen-rabbit.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Velveteen%20Rabbit%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-velveteen-rabbit.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="the walnut tree classic-the-walnut-tree">
   <a class="card-art" href="stories/classic-the-walnut-tree.html" aria-label="The Walnut Tree">
     <span class="fallback" aria-hidden="true">🌳</span>
@@ -11675,6 +11649,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="the wild swans classic-the-wild-swans">
+  <a class="card-art" href="stories/classic-the-wild-swans.html" aria-label="The Wild Swans">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-wild-swans/scene-01-cover.webp" alt="The Wild Swans — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-wild-swans.html">The Wild Swans</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-wild-swans.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Wild%20Swans%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-wild-swans.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="the wind&#x27;s bedtime song the-winds-bedtime-song">
   <a class="card-art" href="stories/the-winds-bedtime-song.html" aria-label="The Wind&#x27;s Bedtime Song">
     <span class="fallback" aria-hidden="true">🍃</span>
@@ -11728,6 +11715,19 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
+<article class="story-card" data-search="the wise little girl classic-the-wise-little-girl">
+  <a class="card-art" href="stories/classic-the-wise-little-girl.html" aria-label="The Wise Little Girl">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-wise-little-girl/scene-01-cover.webp" alt="The Wise Little Girl — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-wise-little-girl.html">The Wise Little Girl</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-wise-little-girl.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Wise%20Little%20Girl%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-wise-little-girl.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="the wise parrot classic-the-wise-parrot">
   <a class="card-art" href="stories/classic-the-wise-parrot.html" aria-label="The Wise Parrot">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -11767,19 +11767,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the wolf and the fox classic-the-wolf-and-the-fox">
-  <a class="card-art" href="stories/classic-the-wolf-and-the-fox.html" aria-label="The Wolf and the Fox">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-wolf-and-the-fox/scene-01-cover.webp" alt="The Wolf and the Fox — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-wolf-and-the-fox.html">The Wolf and the Fox</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-wolf-and-the-fox.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Wolf%20and%20the%20Fox%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-wolf-and-the-fox.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the wolf and the house dog classic-the-wolf-and-the-house-dog">
   <a class="card-art" href="stories/classic-the-wolf-and-the-house-dog.html" aria-label="The Wolf and the House Dog">
     <span class="fallback" aria-hidden="true">🐶</span>
@@ -11790,6 +11777,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-wolf-and-the-house-dog.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Wolf%20and%20the%20House%20Dog%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-wolf-and-the-house-dog.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the wolf and the lamb classic-the-wolf-and-the-lamb">
+  <a class="card-art" href="stories/classic-the-wolf-and-the-lamb.html" aria-label="The Wolf and the Lamb">
+    <span class="fallback" aria-hidden="true">🐑</span>
+    <img src="book/colorful-illustrations/classic-the-wolf-and-the-lamb/scene-01-cover.webp" alt="The Wolf and the Lamb — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-wolf-and-the-lamb.html">The Wolf and the Lamb</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-wolf-and-the-lamb.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Wolf%20and%20the%20Lamb%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-wolf-and-the-lamb.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -11872,15 +11872,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="theo the turtle and the tiny garden theo-the-turtle-and-the-tiny-garden">
-  <a class="card-art" href="stories/theo-the-turtle-and-the-tiny-garden.html" aria-label="Theo the Turtle and the Tiny Garden">
+  <a class="card-art" href="stories/theo-the-turtle-and-the-tiny-garden.html" aria-label="Theo The Turtle And The Tiny Garden">
     <span class="fallback" aria-hidden="true">🌸</span>
-    <img src="book/colorful-illustrations/theo-the-turtle-and-the-tiny-garden/scene-01-cover.webp" alt="Theo the Turtle and the Tiny Garden — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/theo-the-turtle-and-the-tiny-garden/scene-01-cover.webp" alt="Theo The Turtle And The Tiny Garden — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/theo-the-turtle-and-the-tiny-garden.html">Theo the Turtle and the Tiny Garden</a></h3>
+    <h3><a href="stories/theo-the-turtle-and-the-tiny-garden.html">Theo The Turtle And The Tiny Garden</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/theo-the-turtle-and-the-tiny-garden.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Theo%20the%20Turtle%20and%20the%20Tiny%20Garden%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Ftheo-the-turtle-and-the-tiny-garden.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Theo%20The%20Turtle%20And%20The%20Tiny%20Garden%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Ftheo-the-turtle-and-the-tiny-garden.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -12147,15 +12147,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="wendy the whale and the sleepy song wendy-the-whale-and-the-sleepy-song">
-  <a class="card-art" href="stories/wendy-the-whale-and-the-sleepy-song.html" aria-label="Wendy The Whale And The Sleepy Song">
+  <a class="card-art" href="stories/wendy-the-whale-and-the-sleepy-song.html" aria-label="Wendy the Whale and the Sleepy Song">
     <span class="fallback" aria-hidden="true">😴</span>
-    <img src="book/colorful-illustrations/wendy-the-whale-and-the-sleepy-song/scene-01-cover.webp" alt="Wendy The Whale And The Sleepy Song — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/wendy-the-whale-and-the-sleepy-song/scene-01-cover.webp" alt="Wendy the Whale and the Sleepy Song — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/wendy-the-whale-and-the-sleepy-song.html">Wendy The Whale And The Sleepy Song</a></h3>
+    <h3><a href="stories/wendy-the-whale-and-the-sleepy-song.html">Wendy the Whale and the Sleepy Song</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/wendy-the-whale-and-the-sleepy-song.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Wendy%20The%20Whale%20And%20The%20Sleepy%20Song%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fwendy-the-whale-and-the-sleepy-song.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Wendy%20the%20Whale%20and%20the%20Sleepy%20Song%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fwendy-the-whale-and-the-sleepy-song.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -12255,15 +12255,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="willa the whale and the lullaby waves willa-the-whale-and-the-lullaby-waves">
-  <a class="card-art" href="stories/willa-the-whale-and-the-lullaby-waves.html" aria-label="Willa the Whale and the Lullaby Waves">
+  <a class="card-art" href="stories/willa-the-whale-and-the-lullaby-waves.html" aria-label="Willa The Whale And The Lullaby Waves">
     <span class="fallback" aria-hidden="true">🎵</span>
-    <img src="book/colorful-illustrations/willa-the-whale-and-the-lullaby-waves/scene-01-cover.webp" alt="Willa the Whale and the Lullaby Waves — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/willa-the-whale-and-the-lullaby-waves/scene-01-cover.webp" alt="Willa The Whale And The Lullaby Waves — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/willa-the-whale-and-the-lullaby-waves.html">Willa the Whale and the Lullaby Waves</a></h3>
+    <h3><a href="stories/willa-the-whale-and-the-lullaby-waves.html">Willa The Whale And The Lullaby Waves</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/willa-the-whale-and-the-lullaby-waves.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Willa%20the%20Whale%20and%20the%20Lullaby%20Waves%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fwilla-the-whale-and-the-lullaby-waves.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Willa%20The%20Whale%20And%20The%20Lullaby%20Waves%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fwilla-the-whale-and-the-lullaby-waves.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -12359,28 +12359,28 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="yara the yak and the yawning valley yara-the-yak-and-the-yawning-valley">
-  <a class="card-art" href="stories/yara-the-yak-and-the-yawning-valley.html" aria-label="Yara the Yak and the Yawning Valley">
+  <a class="card-art" href="stories/yara-the-yak-and-the-yawning-valley.html" aria-label="Yara The Yak And The Yawning Valley">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/yara-the-yak-and-the-yawning-valley/scene-01-cover.webp" alt="Yara the Yak and the Yawning Valley — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/yara-the-yak-and-the-yawning-valley/scene-01-cover.webp" alt="Yara The Yak And The Yawning Valley — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/yara-the-yak-and-the-yawning-valley.html">Yara the Yak and the Yawning Valley</a></h3>
+    <h3><a href="stories/yara-the-yak-and-the-yawning-valley.html">Yara The Yak And The Yawning Valley</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/yara-the-yak-and-the-yawning-valley.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Yara%20the%20Yak%20and%20the%20Yawning%20Valley%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fyara-the-yak-and-the-yawning-valley.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Yara%20The%20Yak%20And%20The%20Yawning%20Valley%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fyara-the-yak-and-the-yawning-valley.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
 <article class="story-card" data-search="yoyo the yak and the yellow yarn yoyo-the-yak-and-the-yellow-yarn">
-  <a class="card-art" href="stories/yoyo-the-yak-and-the-yellow-yarn.html" aria-label="Yoyo The Yak And The Yellow Yarn">
+  <a class="card-art" href="stories/yoyo-the-yak-and-the-yellow-yarn.html" aria-label="Yoyo the Yak and the Yellow Yarn">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/yoyo-the-yak-and-the-yellow-yarn/scene-01-cover.webp" alt="Yoyo The Yak And The Yellow Yarn — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/yoyo-the-yak-and-the-yellow-yarn/scene-01-cover.webp" alt="Yoyo the Yak and the Yellow Yarn — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/yoyo-the-yak-and-the-yellow-yarn.html">Yoyo The Yak And The Yellow Yarn</a></h3>
+    <h3><a href="stories/yoyo-the-yak-and-the-yellow-yarn.html">Yoyo the Yak and the Yellow Yarn</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/yoyo-the-yak-and-the-yellow-yarn.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Yoyo%20The%20Yak%20And%20The%20Yellow%20Yarn%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fyoyo-the-yak-and-the-yellow-yarn.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Yoyo%20the%20Yak%20and%20the%20Yellow%20Yarn%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fyoyo-the-yak-and-the-yellow-yarn.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -12464,15 +12464,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="zoe the quokka and the quiet quilt zoe-the-quokka-and-the-quiet-quilt">
-  <a class="card-art" href="stories/zoe-the-quokka-and-the-quiet-quilt.html" aria-label="Zoe The Quokka And The Quiet Quilt">
+  <a class="card-art" href="stories/zoe-the-quokka-and-the-quiet-quilt.html" aria-label="Zoe the Quokka and the Quiet Quilt">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/zoe-the-quokka-and-the-quiet-quilt/scene-01-cover.webp" alt="Zoe The Quokka And The Quiet Quilt — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/zoe-the-quokka-and-the-quiet-quilt/scene-01-cover.webp" alt="Zoe the Quokka and the Quiet Quilt — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/zoe-the-quokka-and-the-quiet-quilt.html">Zoe The Quokka And The Quiet Quilt</a></h3>
+    <h3><a href="stories/zoe-the-quokka-and-the-quiet-quilt.html">Zoe the Quokka and the Quiet Quilt</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/zoe-the-quokka-and-the-quiet-quilt.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Zoe%20The%20Quokka%20And%20The%20Quiet%20Quilt%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fzoe-the-quokka-and-the-quiet-quilt.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Zoe%20the%20Quokka%20and%20the%20Quiet%20Quilt%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fzoe-the-quokka-and-the-quiet-quilt.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
