@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Clara and the Night Before Christmas](stories/2026-12-25-clara-and-the-night-before-christmas.md)** — On the night before Christmas, Clara and Ben are snuggled in bed when Papa hears a clatter on the lawn — and sees a miniature sleigh, eight tiny reindeer, and St. Nicholas himself filling the stockings, with a tiny gift left even for Pip the mouse. *Sleep now, little Clara.*
+**[June and the Frost Pictures](stories/2026-12-26-june-and-the-frost-pictures.md)** — On the quiet morning after Christmas, June finds frost ferns, feathers and stars painted on the kitchen window — and when her warm hand melts one star, she and Papa find a way to say hello to them all, one careful drawing at a time, and share them with Mr. Basil next door. *Sleep now, little June.*
 
-🎬 [Watch the narrated video](videos/2026-12-25-clara-and-the-night-before-christmas.mp4) · 📜 [Narration script](narration-scripts/2026-12-25-clara-and-the-night-before-christmas-script.md) · 🎵 [Lullaby](assets/music/2026-12-25-clara-and-the-night-before-christmas.mp3)
+🎬 [Watch the narrated video](videos/2026-12-26-june-and-the-frost-pictures.mp4) · 📜 [Narration script](narration-scripts/2026-12-26-june-and-the-frost-pictures-script.md) · 🎵 [Lullaby](assets/music/2026-12-26-june-and-the-frost-pictures.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-26 | [June and the Frost Pictures](stories/2026-12-26-june-and-the-frost-pictures.md) (original) | On the quiet morning after Christmas, June finds frost ferns, feathers and stars painted on the kitchen window — and when her warm hand melts one star, she and Papa find a way to say hello to them all, one careful drawing at a time, and share them with Mr. Basil next door. |
 | 2026-12-25 | [Clara and the Night Before Christmas](stories/2026-12-25-clara-and-the-night-before-christmas.md) (adapted — Clement Clarke Moore, "A Visit from St. Nicholas", 1823, public domain) | On the night before Christmas, Clara and Ben are snuggled in bed when Papa hears a clatter on the lawn — and sees a miniature sleigh, eight tiny reindeer, and St. Nicholas himself filling the stockings, with a tiny gift left even for Pip the mouse. |
 | 2026-12-24 | [Holly the Little Robin and the Paper Star](stories/2026-12-24-holly-the-little-robin-and-the-paper-star.md) (original) | Holly the little robin tears Mama's pale-gold paper star on Christmas Eve — and instead of hiding the torn point in the snow, she flies down, tells Mama the truth, and holds it steady while they mend it together with red thread. |
 | 2026-12-23 | [Leo the Lion and the Tiny Mouse](stories/2026-12-23-leo-the-lion-and-the-tiny-mouse.md) (adapted — Aesop, "The Lion and the Mouse", Aesop's Fables, trans. V. S. Vernon Jones, 1912, public domain) | Leo the big gentle lion lifts his paw and lets tiny Mimi the mouse go free — and when an old rope net traps him at sunset, her small, strong teeth nibble him free, one rope at a time. |
