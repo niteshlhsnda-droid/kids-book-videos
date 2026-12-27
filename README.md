@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[June and the Frost Pictures](stories/2026-12-26-june-and-the-frost-pictures.md)** — On the quiet morning after Christmas, June finds frost ferns, feathers and stars painted on the kitchen window — and when her warm hand melts one star, she and Papa find a way to say hello to them all, one careful drawing at a time, and share them with Mr. Basil next door. *Sleep now, little June.*
+**[Greta and Mother Holle's Snowy Feather Bed](stories/2026-12-27-greta-and-mother-holles-snowy-feather-bed.md)** — When Greta's spindle falls into the old stone well, she tumbles gently into a sunny meadow — where she helps the calling bread loaves and the ripe apple tree, and shakes Mother Holle's great feather bed until feathers fly like snow. *Sleep now, little Greta.*
 
-🎬 [Watch the narrated video](videos/2026-12-26-june-and-the-frost-pictures.mp4) · 📜 [Narration script](narration-scripts/2026-12-26-june-and-the-frost-pictures-script.md) · 🎵 [Lullaby](assets/music/2026-12-26-june-and-the-frost-pictures.mp3)
+🎬 [Watch the narrated video](videos/2026-12-27-greta-and-mother-holles-snowy-feather-bed.mp4) · 📜 [Narration script](narration-scripts/2026-12-27-greta-and-mother-holles-snowy-feather-bed-script.md) · 🎵 [Lullaby](assets/music/2026-12-27-greta-and-mother-holles-snowy-feather-bed.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-27 | [Greta and Mother Holle's Snowy Feather Bed](stories/2026-12-27-greta-and-mother-holles-snowy-feather-bed.md) (adapted — Jacob Grimm and Wilhelm Grimm, "Mother Holle", Grimms' Fairy Tales, 1812, public domain) | When Greta's spindle falls into the old stone well, she tumbles gently into a sunny meadow — where she helps the calling bread loaves and the ripe apple tree, and shakes Mother Holle's great feather bed until feathers fly like snow. |
 | 2026-12-26 | [June and the Frost Pictures](stories/2026-12-26-june-and-the-frost-pictures.md) (original) | On the quiet morning after Christmas, June finds frost ferns, feathers and stars painted on the kitchen window — and when her warm hand melts one star, she and Papa find a way to say hello to them all, one careful drawing at a time, and share them with Mr. Basil next door. |
 | 2026-12-25 | [Clara and the Night Before Christmas](stories/2026-12-25-clara-and-the-night-before-christmas.md) (adapted — Clement Clarke Moore, "A Visit from St. Nicholas", 1823, public domain) | On the night before Christmas, Clara and Ben are snuggled in bed when Papa hears a clatter on the lawn — and sees a miniature sleigh, eight tiny reindeer, and St. Nicholas himself filling the stockings, with a tiny gift left even for Pip the mouse. |
 | 2026-12-24 | [Holly the Little Robin and the Paper Star](stories/2026-12-24-holly-the-little-robin-and-the-paper-star.md) (original) | Holly the little robin tears Mama's pale-gold paper star on Christmas Eve — and instead of hiding the torn point in the snow, she flies down, tells Mama the truth, and holds it steady while they mend it together with red thread. |
