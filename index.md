@@ -1768,15 +1768,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="baxter the beaver and the bedtime dam baxter-the-beaver-and-the-bedtime-dam">
-  <a class="card-art" href="stories/baxter-the-beaver-and-the-bedtime-dam.html" aria-label="Baxter the Beaver and the Bedtime Dam">
+  <a class="card-art" href="stories/baxter-the-beaver-and-the-bedtime-dam.html" aria-label="Baxter The Beaver And The Bedtime Dam">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/baxter-the-beaver-and-the-bedtime-dam/scene-01-cover.webp" alt="Baxter the Beaver and the Bedtime Dam — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/baxter-the-beaver-and-the-bedtime-dam/scene-01-cover.webp" alt="Baxter The Beaver And The Bedtime Dam — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/baxter-the-beaver-and-the-bedtime-dam.html">Baxter the Beaver and the Bedtime Dam</a></h3>
+    <h3><a href="stories/baxter-the-beaver-and-the-bedtime-dam.html">Baxter The Beaver And The Bedtime Dam</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/baxter-the-beaver-and-the-bedtime-dam.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Baxter%20the%20Beaver%20and%20the%20Bedtime%20Dam%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fbaxter-the-beaver-and-the-bedtime-dam.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Baxter%20The%20Beaver%20And%20The%20Bedtime%20Dam%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fbaxter-the-beaver-and-the-bedtime-dam.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -1807,15 +1807,15 @@ title: The Big Bedtime Storybook
   </div>
 </article>
 <article class="story-card" data-search="bella the bilby and the moonlit burrow bella-the-bilby-and-the-moonlit-burrow">
-  <a class="card-art" href="stories/bella-the-bilby-and-the-moonlit-burrow.html" aria-label="Bella the Bilby and the Moonlit Burrow">
+  <a class="card-art" href="stories/bella-the-bilby-and-the-moonlit-burrow.html" aria-label="Bella The Bilby And The Moonlit Burrow">
     <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/bella-the-bilby-and-the-moonlit-burrow/scene-01-cover.webp" alt="Bella the Bilby and the Moonlit Burrow — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/bella-the-bilby-and-the-moonlit-burrow/scene-01-cover.webp" alt="Bella The Bilby And The Moonlit Burrow — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/bella-the-bilby-and-the-moonlit-burrow.html">Bella the Bilby and the Moonlit Burrow</a></h3>
+    <h3><a href="stories/bella-the-bilby-and-the-moonlit-burrow.html">Bella The Bilby And The Moonlit Burrow</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/bella-the-bilby-and-the-moonlit-burrow.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=Bella%20the%20Bilby%20and%20the%20Moonlit%20Burrow%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fbella-the-bilby-and-the-moonlit-burrow.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+      <a class="btn btn-share" href="https://wa.me/?text=Bella%20The%20Bilby%20And%20The%20Moonlit%20Burrow%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fbella-the-bilby-and-the-moonlit-burrow.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
@@ -9277,19 +9277,6 @@ title: The Big Bedtime Storybook
     </div>
   </div>
 </article>
-<article class="story-card" data-search="the horse and the donkey classic-the-horse-and-the-donkey">
-  <a class="card-art" href="stories/classic-the-horse-and-the-donkey.html" aria-label="The Horse and the Donkey">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-horse-and-the-donkey/scene-01-cover.webp" alt="The Horse and the Donkey — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-horse-and-the-donkey.html">The Horse and the Donkey</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-horse-and-the-donkey.html">📖 Read</a>
-      <a class="btn btn-share" href="https://wa.me/?text=The%20Horse%20and%20the%20Donkey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-horse-and-the-donkey.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
-    </div>
-  </div>
-</article>
 <article class="story-card" data-search="the horse and the donkey classic-the-horse-and-the-ass">
   <a class="card-art" href="stories/classic-the-horse-and-the-ass.html" aria-label="The Horse and the Donkey">
     <span class="fallback" aria-hidden="true">🌙</span>
@@ -9300,6 +9287,19 @@ title: The Big Bedtime Storybook
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-horse-and-the-ass.html">📖 Read</a>
       <a class="btn btn-share" href="https://wa.me/?text=The%20Horse%20and%20the%20Donkey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-horse-and-the-ass.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="the horse and the donkey classic-the-horse-and-the-donkey">
+  <a class="card-art" href="stories/classic-the-horse-and-the-donkey.html" aria-label="The Horse and the Donkey">
+    <span class="fallback" aria-hidden="true">🌙</span>
+    <img src="book/colorful-illustrations/classic-the-horse-and-the-donkey/scene-01-cover.webp" alt="The Horse and the Donkey — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-horse-and-the-donkey.html">The Horse and the Donkey</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-horse-and-the-donkey.html">📖 Read</a>
+      <a class="btn btn-share" href="https://wa.me/?text=The%20Horse%20and%20the%20Donkey%20%E2%80%94%20The%20Big%20Bedtime%20Storybook%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos%2Fstories%2Fclassic-the-horse-and-the-donkey.html" target="_blank" rel="noopener" title="Share on WhatsApp" aria-label="Share on WhatsApp">📲</a>
     </div>
   </div>
 </article>
