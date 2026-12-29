@@ -99,3 +99,4 @@ badge on the book's own page before adapting.
 | 2026-12-23 | Leo the Lion and the Tiny Mouse | Aesop, "The Lion and the Mouse" (*Aesop's Fables*, trans. V. S. Vernon Jones, 1912), Project Gutenberg eBook #11339 — public domain |
 | 2026-12-25 | Clara and the Night Before Christmas | Clement Clarke Moore, "A Visit from St. Nicholas" (1823), Project Gutenberg eBook #17135 — public domain |
 | 2026-12-27 | Greta and Mother Holle's Snowy Feather Bed | Jacob Grimm and Wilhelm Grimm, "Mother Holle" (*Grimms' Fairy Tales*, 1812), Project Gutenberg eBook #2591 — public domain |
+| 2026-12-29 | Corin the Crow and the Tall Water Jar | Aesop, "The Crow and the Pitcher" (*Aesop's Fables*, trans. V. S. Vernon Jones, 1912), Project Gutenberg eBook #11339 — public domain |
