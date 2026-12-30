@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Corin the Crow and the Tall Water Jar](stories/2026-12-29-corin-the-crow-and-the-tall-water-jar.md)** — Corin the little crow finds a tall clay jar with cool water shining far below his beak — so, pebble by pebble, plink by plink, he carries the garden path to the jar until the water rises right up to meet him. *Sleep now, little Corin.*
+**[Nellie the Little Lamb and the First Snow](stories/2026-12-30-nellie-the-little-lamb-and-the-first-snow.md)** — Nellie the little lamb wakes to her first snow and is sure the sky is losing its wool — she tries to catch every flake, misses her hidden clover, then builds a snow lamb with Fennel the goat and walks home through a meadow that is different, and beautiful. *Sleep now, little Nellie.*
 
-🎬 [Watch the narrated video](videos/2026-12-29-corin-the-crow-and-the-tall-water-jar.mp4) · 📜 [Narration script](narration-scripts/2026-12-29-corin-the-crow-and-the-tall-water-jar-script.md) · 🎵 [Lullaby](assets/music/2026-12-29-corin-the-crow-and-the-tall-water-jar.mp3)
+🎬 [Watch the narrated video](videos/2026-12-30-nellie-the-little-lamb-and-the-first-snow.mp4) · 📜 [Narration script](narration-scripts/2026-12-30-nellie-the-little-lamb-and-the-first-snow-script.md) · 🎵 [Lullaby](assets/music/2026-12-30-nellie-the-little-lamb-and-the-first-snow.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-30 | [Nellie the Little Lamb and the First Snow](stories/2026-12-30-nellie-the-little-lamb-and-the-first-snow.md) (original) | Nellie the little lamb wakes to her first snow and is sure the sky is losing its wool — she tries to catch every flake, misses her hidden clover, then builds a snow lamb with Fennel the goat and walks home through a meadow that is different, and beautiful. |
 | 2026-12-29 | [Corin the Crow and the Tall Water Jar](stories/2026-12-29-corin-the-crow-and-the-tall-water-jar.md) (adapted — Aesop, "The Crow and the Pitcher", Aesop's Fables, trans. V. S. Vernon Jones, 1912, public domain) | Corin the little crow finds a tall clay jar with cool water shining far below his beak — so, pebble by pebble, plink by plink, he carries the garden path to the jar until the water rises right up to meet him. |
 | 2026-12-28 | [Odette the Little Otter and the Moonlit Raft](stories/2026-12-28-odette-the-little-otter-and-the-moonlit-raft.md) (original) | Odette the little otter races the moon's shining path down the river, splashing faster and faster until her paws are heavy — until Grandpa Moss's quiet raft shows her the golden path travelling right beside her, all the way home. |
 | 2026-12-27 | [Greta and Mother Holle's Snowy Feather Bed](stories/2026-12-27-greta-and-mother-holles-snowy-feather-bed.md) (adapted — Jacob Grimm and Wilhelm Grimm, "Mother Holle", Grimms' Fairy Tales, 1812, public domain) | When Greta's spindle falls into the old stone well, she tumbles gently into a sunny meadow — where she helps the calling bread loaves and the ripe apple tree, and shakes Mother Holle's great feather bed until feathers fly like snow. |
