@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Nellie the Little Lamb and the First Snow](stories/2026-12-30-nellie-the-little-lamb-and-the-first-snow.md)** — Nellie the little lamb wakes to her first snow and is sure the sky is losing its wool — she tries to catch every flake, misses her hidden clover, then builds a snow lamb with Fennel the goat and walks home through a meadow that is different, and beautiful. *Sleep now, little Nellie.*
+**[Lucie and Mrs Tiggy-Winkle's Laundry](stories/2026-12-31-lucie-and-mrs-tiggy-winkles-laundry.md)** — Lucie keeps losing her pocket-handkerchiefs — until a white flutter on the hill leads her to a tiny hillside door, where Mrs Tiggy-Winkle the hedgehog washes and irons for all the animals, and Lucie's three lost handkerchiefs are folded neat as snow. *Sleep now, little Lucie.*
 
-🎬 [Watch the narrated video](videos/2026-12-30-nellie-the-little-lamb-and-the-first-snow.mp4) · 📜 [Narration script](narration-scripts/2026-12-30-nellie-the-little-lamb-and-the-first-snow-script.md) · 🎵 [Lullaby](assets/music/2026-12-30-nellie-the-little-lamb-and-the-first-snow.mp3)
+🎬 [Watch the narrated video](videos/2026-12-31-lucie-and-mrs-tiggy-winkles-laundry.mp4) · 📜 [Narration script](narration-scripts/2026-12-31-lucie-and-mrs-tiggy-winkles-laundry-script.md) · 🎵 [Lullaby](assets/music/2026-12-31-lucie-and-mrs-tiggy-winkles-laundry.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2026-12-31 | [Lucie and Mrs Tiggy-Winkle's Laundry](stories/2026-12-31-lucie-and-mrs-tiggy-winkles-laundry.md) (adapted — Beatrix Potter, "The Tale of Mrs. Tiggy-Winkle", 1905, public domain) | Lucie keeps losing her pocket-handkerchiefs — until a white flutter on the hill leads her to a tiny hillside door, where Mrs Tiggy-Winkle the hedgehog washes and irons for all the animals, and Lucie's three lost handkerchiefs are folded neat as snow. |
 | 2026-12-30 | [Nellie the Little Lamb and the First Snow](stories/2026-12-30-nellie-the-little-lamb-and-the-first-snow.md) (original) | Nellie the little lamb wakes to her first snow and is sure the sky is losing its wool — she tries to catch every flake, misses her hidden clover, then builds a snow lamb with Fennel the goat and walks home through a meadow that is different, and beautiful. |
 | 2026-12-29 | [Corin the Crow and the Tall Water Jar](stories/2026-12-29-corin-the-crow-and-the-tall-water-jar.md) (adapted — Aesop, "The Crow and the Pitcher", Aesop's Fables, trans. V. S. Vernon Jones, 1912, public domain) | Corin the little crow finds a tall clay jar with cool water shining far below his beak — so, pebble by pebble, plink by plink, he carries the garden path to the jar until the water rises right up to meet him. |
 | 2026-12-28 | [Odette the Little Otter and the Moonlit Raft](stories/2026-12-28-odette-the-little-otter-and-the-moonlit-raft.md) (original) | Odette the little otter races the moon's shining path down the river, splashing faster and faster until her paws are heavy — until Grandpa Moss's quiet raft shows her the golden path travelling right beside her, all the way home. |
