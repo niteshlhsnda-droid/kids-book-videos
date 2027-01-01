@@ -30,7 +30,7 @@ That day, Ratan shared his water with a thirsty traveller and spoke gently to ev
 
 Before they left the village, Ratan thanked the people who had helped them and left a small bag of spices for the shepherd boy. The boy grinned and waved until they were far down the road. Ratan waved back, surprised at how good it felt to give.
 
-On the journey home, the two friends shared their food under the stars. Ratan listened to the crickets and smiled. He had learned that a kind word can open doors that shouting never can.
+On the journey home, the two friends shared their food under the stars. Ratan listened to the crickets and smiled. He had learned that a kind word can open doors that shouting never can. Then the two friends lay down on their soft mats and slept peacefully.
 
 The end. 🌙
 

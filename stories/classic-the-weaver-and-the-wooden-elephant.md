@@ -8,7 +8,7 @@ In a small village beside a slow, green river, there lived a kind weaver named A
 
 Arjun loved the village children. They often stopped to watch him work, and he always had a smile and a small story for them. “A thread by itself is thin,” he would say, “but many threads together make a warm blanket.”
 
-One year, the village festival was coming. There would be songs, sweet rice, and lamps along the path. Arjun wanted to give every child a bright scarf, but his cart was broken, and the festival ground was far away.
+That year, the village festival was coming soon. There would be songs, sweet rice, and lamps along the path. Arjun wanted to give every child a bright scarf, but his cart was broken, and the festival ground was far away.
 
 “How will I carry so many gifts?” he wondered. He looked at the smooth pieces of wood near his house. Then his eyes twinkled. “I know,” he said. “I will build something strong and kind to help me.”
 
