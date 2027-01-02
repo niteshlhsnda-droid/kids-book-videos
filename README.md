@@ -12,9 +12,9 @@ A beginner-friendly project template for creating and publishing **original** ch
 
 ## ⭐ Featured story
 
-**[Maren the Little Foal and the First Morning](stories/2027-01-01-maren-the-little-foal-and-the-first-morning.md)** — On the first morning of the new year, Maren the little foal worries everything will be different — until her own hoofprints in the frost, her friends at the pond, and a frozen gate that opens with warm breath show her yesterday has come with her. *Sleep now, little Maren.*
+**[Tom Kitten and the Garden Wall](stories/2027-01-02-tom-kitten-and-the-garden-wall.md)** — Moppet, Mittens and Tom Kitten are dressed in their very best clothes for tea — but the sunny garden wall is too tempting, and three plump white ducks ask to try the fine clothes on, just for a moment. *Sleep now, little Tom Kitten.*
 
-🎬 [Watch the narrated video](videos/2027-01-01-maren-the-little-foal-and-the-first-morning.mp4) · 📜 [Narration script](narration-scripts/2027-01-01-maren-the-little-foal-and-the-first-morning-script.md) · 🎵 [Lullaby](assets/music/2027-01-01-maren-the-little-foal-and-the-first-morning.mp3)
+🎬 [Watch the narrated video](videos/2027-01-02-tom-kitten-and-the-garden-wall.mp4) · 📜 [Narration script](narration-scripts/2027-01-02-tom-kitten-and-the-garden-wall-script.md) · 🎵 [Lullaby](assets/music/2027-01-02-tom-kitten-and-the-garden-wall.mp3)
 
 A new story + narrated video is published here **every day** — alternating between original tales and lovingly adapted public-domain / Creative Commons classics (always credited). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -22,6 +22,7 @@ A new story + narrated video is published here **every day** — alternating bet
 
 | Date | Story | Moral |
 |------|-------|-------|
+| 2027-01-02 | [Tom Kitten and the Garden Wall](stories/2027-01-02-tom-kitten-and-the-garden-wall.md) (adapted — Beatrix Potter, "The Tale of Tom Kitten", 1907, public domain) | Moppet, Mittens and Tom Kitten are dressed in their very best clothes for tea — but the sunny garden wall is too tempting, and three plump white ducks ask to try the fine clothes on, just for a moment. |
 | 2027-01-01 | [Maren the Little Foal and the First Morning](stories/2027-01-01-maren-the-little-foal-and-the-first-morning.md) (original) | On the first morning of the new year, Maren the little foal worries everything will be different — until her own hoofprints in the frost, her friends at the pond, and a frozen gate that opens with warm breath show her yesterday has come with her. |
 | 2026-12-31 | [Lucie and Mrs Tiggy-Winkle's Laundry](stories/2026-12-31-lucie-and-mrs-tiggy-winkles-laundry.md) (adapted — Beatrix Potter, "The Tale of Mrs. Tiggy-Winkle", 1905, public domain) | Lucie keeps losing her pocket-handkerchiefs — until a white flutter on the hill leads her to a tiny hillside door, where Mrs Tiggy-Winkle the hedgehog washes and irons for all the animals, and Lucie's three lost handkerchiefs are folded neat as snow. |
 | 2026-12-30 | [Nellie the Little Lamb and the First Snow](stories/2026-12-30-nellie-the-little-lamb-and-the-first-snow.md) (original) | Nellie the little lamb wakes to her first snow and is sure the sky is losing its wool — she tries to catch every flake, misses her hidden clover, then builds a snow lamb with Fennel the goat and walks home through a meadow that is different, and beautiful. |
