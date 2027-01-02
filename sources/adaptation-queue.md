@@ -101,3 +101,4 @@ badge on the book's own page before adapting.
 | 2026-12-27 | Greta and Mother Holle's Snowy Feather Bed | Jacob Grimm and Wilhelm Grimm, "Mother Holle" (*Grimms' Fairy Tales*, 1812), Project Gutenberg eBook #2591 — public domain |
 | 2026-12-29 | Corin the Crow and the Tall Water Jar | Aesop, "The Crow and the Pitcher" (*Aesop's Fables*, trans. V. S. Vernon Jones, 1912), Project Gutenberg eBook #11339 — public domain |
 | 2026-12-31 | Lucie and Mrs Tiggy-Winkle's Laundry | Beatrix Potter, "The Tale of Mrs. Tiggy-Winkle" (1905), Project Gutenberg eBook #15137 — public domain |
+| 2027-01-02 | Tom Kitten and the Garden Wall | Beatrix Potter, "The Tale of Tom Kitten" (1907), Project Gutenberg eBook #14837 — public domain |
